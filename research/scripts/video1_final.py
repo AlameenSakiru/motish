@@ -54,6 +54,31 @@ Q = [
     ("c-rations vietnam veterans refused to eat", YEAR_VIEWS, "year_by_views", "vietnam_life"),
     ("worst jobs vietnam war soldiers", YEAR_VIEWS, "year_by_views", "vietnam_life"),
     ("what vietnam soldiers carried daily life grunt", MONTH, "month", "vietnam_life"),
+    # veteran-life subjects next to the ones already made
+    ("what basic training was really like army 19", MONTH, "month", "veteran_subject"),
+    ("what basic training was really like", YEAR_VIEWS, "year_by_views", "veteran_subject"),
+    ("marine boot camp parris island 1968 what it was really like", YEAR_VIEWS, "year_by_views", "veteran_subject"),
+    ("things every soldier stationed in west germany cold war", YEAR_VIEWS, "year_by_views", "veteran_subject"),
+    ("things that happened to every soldier desert storm 1991", YEAR_VIEWS, "year_by_views", "veteran_subject"),
+    ("navy boot camp great lakes 1970s what it was like", YEAR_VIEWS, "year_by_views", "veteran_subject"),
+    ("things every soldier knew that are gone today army 1970s 1980s", MONTH, "month", "veteran_subject"),
+    # Army basic training in the 1960s, by training post
+    ("a young american's first 24 hours army basic training 1966", YEAR_VIEWS, "year_by_views", "army_posts"),
+    ("fort polk tigerland 1968 basic training what it was like", YEAR_VIEWS, "year_by_views", "army_posts"),
+    ("fort dix basic training 1960s what it was like", YEAR_VIEWS, "year_by_views", "army_posts"),
+    ("fort ord basic training 1960s what it was like", YEAR_VIEWS, "year_by_views", "army_posts"),
+    ("fort leonard wood fort jackson basic training 1960s", YEAR_VIEWS, "year_by_views", "army_posts"),
+    ("army basic training 1960s draftee", MONTH, "month", "army_posts"),
+    ("army basic training 1966 1968 drill sergeant", MONTH_VIEWS, "month_by_views", "army_posts"),
+    # last subject checks inside the 1960s-service cluster
+    ("best and worst army jobs in vietnam mos ranked", YEAR_VIEWS, "year_by_views", "cluster_subject"),
+    ("army jobs vietnam draftees prayed they would never get", MONTH, "month", "cluster_subject"),
+    ("words every vietnam veteran still uses", MONTH, "month", "cluster_subject"),
+    ("words only navy sailors understand 1960s slang", YEAR_VIEWS, "year_by_views", "cluster_subject"),
+    ("parris island vs san diego hollywood marines who had it worse", YEAR_VIEWS, "year_by_views", "cluster_subject"),
+    ("parris island vs san diego marine boot camp 1960s", MONTH, "month", "cluster_subject"),
+    ("crossing the line shellback ceremony navy 1960s what happened", YEAR_VIEWS, "year_by_views", "cluster_subject"),
+    ("marine boot camp 1960s", MONTH, "month", "cluster_subject"),
 ]
 import os
 DONE = set()

@@ -338,22 +338,22 @@ Most-copied subjects:
 
 ## 7. Every format on the same two measures
 
-All 314 search pages of the video-1 research. English videos of 8 to 60 minutes uploaded in the last 45 days, put into a format by the wording of the title. Left half: videos on pages in YouTube's default order (so the unseen majority is at least partly included). Right half: the accounts created 120 days ago or less that made a video in the format and whose own video list I read; a 10,000+ or 100,000+ video means any video on that account.
+All 336 search pages of the video-1 research. English videos of 8 to 60 minutes uploaded in the last 45 days, put into a format by the wording of the title. Left half: videos on pages in YouTube's default order (so the unseen majority is at least partly included). Right half: the accounts created 120 days ago or less that made a video in the format and whose own video list I read; a 10,000+ or 100,000+ video means any video on that account.
 
-The right half is only filled in where I read at least 60% of the channels found in the format. In the other formats I read mainly the channels that already had a 50,000+ video, so their accounts would look far better than they are.
+The right half is only filled in where I read at least half of the channels found in the format. In the other formats I read mainly the channels that already had a 50,000+ video, so their accounts would look far better than they are.
 
 | Format | Videos | Different channels | Median views | 10,000+ | 100,000+ | Channels found / read | New accounts read | With a 10,000+ video | With a 100,000+ video | Median of each account's median video |
 |---|---|---|---|---|---|---|---|---|---|---|
 | What if / simulation | 30 | 28 | 12,298 | 16 (53%) | 3 (10%) | 51 / 19 | not comparable | – | – | – |
-| Vietnam soldier and veteran life (lists) | 29 | 18 | 519 | 8 (28%) | 2 (7%) | 21 / 10 | not comparable | – | – | – |
+| 1960s and Vietnam-era service life | 82 | 43 | 1,462 | 26 (32%) | 5 (6%) | 62 / 34 | 22 | 16 (73%) | 8 (36%) | 896 |
 | Why is the place still closed / what is still there | 33 | 30 | 243 | 9 (27%) | 6 (18%) | 41 / 10 | not comparable | – | – | – |
-| WWII soldier daily life (lists) | 47 | 37 | 477 | 12 (26%) | 5 (11%) | 45 / 10 | not comparable | – | – | – |
-| Real colour footage | 122 | 74 | 140 | 22 (18%) | 7 (6%) | 92 / 54 | not comparable | – | – | – |
-| Life inside a machine / ranked positions | 74 | 54 | 274 | 13 (18%) | 9 (12%) | 80 / 27 | not comparable | – | – | – |
+| WWII soldier daily life (lists) | 49 | 39 | 477 | 12 (24%) | 5 (10%) | 46 / 19 | not comparable | – | – | – |
+| Real colour footage | 122 | 74 | 140 | 22 (18%) | 7 (6%) | 92 / 55 | 30 | 9 (30%) | 3 (10%) | 212 |
+| Life inside a machine / ranked positions | 74 | 54 | 274 | 13 (18%) | 9 (12%) | 80 / 28 | not comparable | – | – | – |
 | How the machine actually worked | 97 | 69 | 133 | 16 (16%) | 6 (6%) | 95 / 67 | 37 | 11 (30%) | 7 (19%) | 234 |
 | "The real reason X never invaded Y" | 332 | 208 | 66 | 48 (14%) | 19 (6%) | 225 / 37 | not comparable | – | – | – |
-| Captured rations and army food | 50 | 45 | 110 | 6 (12%) | 4 (8%) | 70 / 20 | not comparable | – | – | – |
-| One decision or order | 64 | 55 | 94 | 3 (5%) | 1 (2%) | 101 / 25 | not comparable | – | – | – |
+| Captured rations and army food | 50 | 45 | 110 | 6 (12%) | 4 (8%) | 70 / 27 | not comparable | – | – | – |
+| One decision or order | 64 | 55 | 94 | 3 (5%) | 1 (2%) | 102 / 30 | not comparable | – | – | – |
 
 ## 8. New accounts where most videos do well
 
@@ -366,6 +366,7 @@ Accounts created 120 days ago or less with at least 5 videos of 8+ minutes on th
 | [Azeroth Mapped Out](https://www.youtube.com/channel/UC7avWky_tVbpzztMhXFHYhQ) | 30 | 12,100 | 7 | 7 | 4 | 123,000 | 16 | Other | The State of Azeroth in WoW: Forever – Who Rules What Now? (762,000) |
 | [Barracks Bag](https://www.youtube.com/channel/UCAaaRZ9MlSrFA1E9FduixDg) | 28 | 2,340 | 6 | 6 | 3 | 104,000 | 19 | WWII soldier daily life (lists) | 7 Army Foods WWII Veterans Refused to Eat Ever Again (398,000) |
 | [Lived Inside](https://www.youtube.com/channel/UCD1BasgnltyEaAuaePjEjwA) | 64 | 13,600 | 17 | 16 | 9 | 160,000 | 23 | Life inside a machine / ranked positions | The Real Life Inside a T-34 in the Russian Winter (1,300,000) |
+| [American Air Force Back Then](https://www.youtube.com/channel/UChXXq7_-Zzwm8l6D_HA0tJg) | 41 | 1,080 | 13 | 12 | 0 | 26,000 | 22 | 1960s and Vietnam-era service life | A Young Airman's Six Weeks of Basic Training at Lackland in 1968 (69,000) |
 | [Ampulheta](https://www.youtube.com/channel/UCuxZX3lVzWZPOAbLi5N8ufQ) | 50 | 39,600 | 12 | 11 | 5 | 79,000 | 62 | Other | WORLD WAR II: the complete story (1,700,000) |
 | [InsideWorldWarTwo](https://www.youtube.com/channel/UCzG5opghptFgBPxyTDLys9g) | 116 | 8,620 | 17 | 15 | 3 | 27,000 | 51 | Real colour footage | Battle of Midway in Color: Real Footage John Ford Filmed Under Fire (407,000) |
 | [Coldrange](https://www.youtube.com/channel/UCRJePK5yuppJETMXwVyBbiQ) | 24 | 1,990 | 8 | 7 | 3 | 54,000 | 19 | How the machine actually worked | How the Katana Actually Worked (337,000) |
@@ -380,6 +381,7 @@ Accounts created 120 days ago or less with at least 5 videos of 8+ minutes on th
 | [Where They Stood](https://www.youtube.com/channel/UCUt7wPSxHRObHObdAW-26JQ) | 68 | 4,570 | 19 | 13 | 4 | 24,000 | 23 | Other | Why Can't You Visit Iwo Jima? (4,900,000) |
 | [White House Shadows](https://www.youtube.com/channel/UCEmYNFbgBZ8SCyS2DdJ3T2g) | 26 | 3,120 | 19 | 13 | 2 | 16,000 | 46 | Other | Why President Grant Wept After His Only Daughter's White House Wedding (169,000) |
 | [地形再審](https://www.youtube.com/channel/UCf7ld2_WUmIGszzjNad45vw) | 32 | 1,660 | 18 | 12 | 3 | 24,000 | 18 | Other | 「港を出るだけで4時間半」旅順艦隊はなぜ自分の港から出られなかったのか【旅順港・閉塞作戦・203高地】 (241,000) |
+| [Old Corps Days](https://www.youtube.com/channel/UCQ30JSxjqfGBAHDIbK7jnCw) | 36 | 1,690 | 12 | 8 | 1 | 16,000 | 21 | 1960s and Vietnam-era service life | What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966 (400,000) |
 | [Charter](https://www.youtube.com/channel/UCIv-CNtOXt2CMsBuus0qJLw) | 60 | 800 | 12 | 8 | 1 | 17,500 | 63 | Other | Koniec III Rzeszy w kolorze – Niemcy 1944–1945 w rzadkich nagraniach / Film dokumentalny (127,000) |
 | [Les Deux Camps](https://www.youtube.com/channel/UC1ps3CwTmD6PYm3GzXvIdvg) | 48 | 549 | 11 | 7 | 1 | 10,000 | 10 | Other | Why did Hitler stop his tanks at Dunkirk? (The real reason) (101,000) |
 | [선 넘는 지도](https://www.youtube.com/channel/UCIjtZiIB7wgMjR0cQtgbx5g) | 43 | 1,140 | 16 | 10 | 5 | 15,500 | 15 | Other | 서울도 대전도 뚫렸는데.. 낙동강 방어선은 어떻게 버텼을까? (341,000) |
@@ -402,10 +404,10 @@ Accounts created 120 days ago or less with at least 5 videos of 8+ minutes on th
 | [TEMPUS HISTORIA](https://www.youtube.com/channel/UCIZ5LEum0OwM1LIQUq2jCHQ) | 31 | 1,000 | 9 | 5 | 1 | 19,000 | 43 | Other | El Ascenso De Los Normandos: De Los Vikingos De Francia A La Conquista De Inglaterra En 1066 (105,000) |
 | [Iron Chronicle](https://www.youtube.com/channel/UCEsb82yzTXmogkwOoDGe1Qw) | 52 | 2,030 | 29 | 16 | 3 | 11,000 | 22 | Other | Why Did India Loss the 1962 War With China But Had The Hand Back Most of It? (167,000) |
 | [Frontier Tintype](https://www.youtube.com/channel/UCbKe7Mnb_dc7M6NbOMXDbLw) | 61 | 810 | 13 | 7 | 1 | 10,000 | 21 | Other | The Indians Told Us What Happened to Custer. Nobody Listened. (602,000) |
-| [Forgotten US Military](https://www.youtube.com/channel/UCOLpP7l5Bmne_8M8goAjPqg) | 42 | 1,900 | 30 | 15 | 4 | 9,650 | 12 | Other | The BEST (and Worst) Military Branch to Be in During Vietnam 1968 (581,000) |
+| [Forgotten US Military](https://www.youtube.com/channel/UCOLpP7l5Bmne_8M8goAjPqg) | 42 | 1,900 | 30 | 15 | 4 | 9,650 | 12 | 1960s and Vietnam-era service life | The BEST (and Worst) Military Branch to Be in During Vietnam 1968 (581,000) |
 | [State Dossiers](https://www.youtube.com/channel/UCmC5Q2nJE_xnMchG_UR1elw) | 118 | 11,000 | 20 | 10 | 3 | 9,000 | 26 | "The real reason X never invaded Y" | The Real Reason China Never Invaded Taiwan (1,200,000) |
 | [Why It Happened](https://www.youtube.com/channel/UCug-txiAQ1ydt1SCCUf0Mlw) | 49 | 1,790 | 16 | 8 | 2 | 9,050 | 28 | Other | Why Mongolia Escaped China And Tibet Didn't (177,000) |
-| [Foxhole Files](https://www.youtube.com/channel/UCNw0QY-xjO1vM0bAPCZw_hA) | 58 | 3,260 | 26 | 13 | 2 | 9,950 | 23 | Other | 9 Words Only Vietnam Vets Understood (And Still Use) (173,000) |
+| [Foxhole Files](https://www.youtube.com/channel/UCNw0QY-xjO1vM0bAPCZw_hA) | 58 | 3,260 | 26 | 13 | 2 | 9,950 | 23 | 1960s and Vietnam-era service life | 9 Words Only Vietnam Vets Understood (And Still Use) (173,000) |
 | [昔の人のリアル](https://www.youtube.com/channel/UC3pZpd1v8ywTNC0_4MoM4tg) | 32 | 224 | 8 | 4 | 1 | 5,268 | 11 | Other | What It Was Like to Fight from the Tail Gunner Position of a G4M Bomber, Flying Just 15 Meters Ab... (157,000) |
 | [The Price of Empire](https://www.youtube.com/channel/UCZHDaiXytoQe-I8WzQjZDww) | 43 | 1,480 | 6 | 3 | 1 | 18,650 | 23 | Other | Germany Was Broke So How Did Hitler Pay for His Army? (152,000) |
 | [Les Grands Stratèges](https://www.youtube.com/channel/UCZ7LHsRETbPFYWkvZ-7oPeA) | 45 | 2,410 | 26 | 13 | 1 | 10,200 | 24 | Other | Auerstaedt 1806 : 27 000 Français contre 63 000 Prussiens, le chef-d'œuvre oublié de Davout (223,000) |
@@ -435,14 +437,191 @@ Titles that appear almost word for word on three or more channels in the last 45
 
 ## 10. What video number one does on new accounts
 
-150 accounts created 120 days ago or less whose whole video list I read (4+ videos). These accounts were looked up BECAUSE one of their videos appeared in a search, most of them because it had 50,000+ views, so they are far more successful than a random new channel. Use this only to compare video one with the videos after it.
+174 accounts created 120 days ago or less whose whole video list I read (4+ videos). These accounts were looked up BECAUSE one of their videos appeared in a search, most of them because it had 50,000+ views, so they are far more successful than a random new channel. Use this only to compare video one with the videos after it.
 
 | | Accounts | Share |
 |---|---|---|
-| First video has 100,000+ views | 25 | 17% |
-| First video has 10,000+ views | 46 | 31% |
-| First video has under 1,000 views | 60 | 40% |
-| One of the first four has 100,000+ | 49 | 33% |
-| One of the first four has 10,000+ | 89 | 59% |
+| First video has 100,000+ views | 26 | 15% |
+| First video has 10,000+ views | 50 | 29% |
+| First video has under 1,000 views | 79 | 45% |
+| One of the first four has 100,000+ | 50 | 29% |
+| One of the first four has 10,000+ | 94 | 54% |
 
-Median views of the first video: 2,300.
+Median views of the first video: 1,700.
+
+## 11. The cluster picked for video 1: what military service was like in the 1960s
+
+13 accounts created 120 days ago or less where at least half of the listed videos are in this cluster (boot camp, first days, Vietnam tours, coming home, by branch). 10 of them (77%) have a 10,000+ video and 5 (38%) a 100,000+ video. Together they list 178 cluster videos: median 6,550 views, 74 (42%) with 10,000+, 10 (6%) with 100,000+. These are whole video lists, so the weak videos of each account are included; the accounts themselves were found through search.
+
+| Channel | Account age (days) | Subscribers | Cluster videos listed | 10,000+ | 100,000+ | Median views | Median length (min) | Biggest |
+|---|---|---|---|---|---|---|---|---|
+| [American Air Force Back Then](https://www.youtube.com/channel/UChXXq7_-Zzwm8l6D_HA0tJg) | 41 | 1,080 | 11 | 10 | 0 | 28,000 | 22 | A Young Airman's Six Weeks of Basic Training at Lackland in 1968 (69,000) |
+| [Foxhole Files](https://www.youtube.com/channel/UCNw0QY-xjO1vM0bAPCZw_hA) | 58 | 3,260 | 18 | 11 | 2 | 17,000 | 24 | 9 Words Only Vietnam Vets Understood (And Still Use) (173,000) |
+| [Old Corps Days](https://www.youtube.com/channel/UCQ30JSxjqfGBAHDIbK7jnCw) | 36 | 1,690 | 9 | 7 | 1 | 17,000 | 21 | What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966 (400,000) |
+| [American Navy Back Then](https://www.youtube.com/channel/UCDp6lMNOppeum7fM4RXLU7Q) | 63 | 1,670 | 12 | 8 | 1 | 12,000 | 22 | A Young American’s First 24 Hours at Navy Boot Camp in 1966 (189,000) |
+| [The Lunch Pail Years](https://www.youtube.com/channel/UCFyEIw_XZ2m8Z-Qc4sRvcDw) | 47 | 1,330 | 14 | 7 | 0 | 10,900 | 38 | What Life on a 1960s US Air Force Base Was Really Like (55,000) |
+| [The Service Years](https://www.youtube.com/channel/UC39JvhDidinj2_-3btAhu2Q) | 54 | 2,810 | 24 | 12 | 3 | 9,950 | 13 | 11 Things That Happened to Every Soldier in His Last 72 Hours in Vietnam (392,000) |
+| [Forgotten US Military](https://www.youtube.com/channel/UCOLpP7l5Bmne_8M8goAjPqg) | 42 | 1,900 | 24 | 12 | 3 | 9,650 | 12 | The BEST (and Worst) Military Branch to Be in During Vietnam 1968 (581,000) |
+| [Firebase Journal](https://www.youtube.com/channel/UCDgEG9oN2tM1F2OytC9Odzg) | 39 | 717 | 15 | 4 | 0 | 1,900 | 24 | 9 Army Orders Grunts Quietly Refused to Follow in Vietnam (76,000) |
+| [The Short-Timer's Notebook ](https://www.youtube.com/channel/UCwPS4sDfniSTfm9-GYTSmIw) | 44 | 160 | 20 | 2 | 0 | 998 | 16 | 13 Months in I Corps: 9 Things Every Marine Grunt Went Through in Vietnam (17,000) |
+| [Boonie Journal NRSL](https://www.youtube.com/channel/UC00cYR_Z1y0U52Vd93wfrJQ) | 31 | 18 | 11 | 0 | 0 | 177 | 20 | 9 Grunt Habits in Vietnam That Look Insane Today (786) |
+| [Last Roll Call](https://www.youtube.com/channel/UCXlfV0YjTuF_RskOmxoazXg) | 42 | 167 | 11 | 1 | 0 | 55 | 27 | 20 Things Every 1960s Navy Sailor Lived With That Are Completely Gone Today (35,000) |
+| [GRUNT WORK](https://www.youtube.com/channel/UCReBX0Ka6wMhmbhLikhyHMQ) | 38 | 2 | 6 | 0 | 0 | 16 | 12 | Why No Grunt Wanted the Radio in Vietnam? (36) |
+| [NRSL Boonie Journal](https://www.youtube.com/channel/UCdvBCczFcMLpBeQ6joym3YA) | 43 | 0 | 3 | 0 | 0 | 13 | 19 | 8 Things GIs Faced in Their LAST 48 Hours in Vietnam (31) |
+
+The same videos by when they were uploaded:
+
+| Uploaded | Videos | Median views | 10,000+ | 100,000+ |
+|---|---|---|---|---|
+| In the last 7 days | 18 | 1,090 | 5 (28%) | 1 (6%) |
+| 8 to 14 days ago | 62 | 8,350 | 26 (42%) | 5 (8%) |
+| 15 to 21 days ago | 41 | 6,400 | 16 (39%) | 2 (5%) |
+| 22 to 31 days ago | 57 | 7,800 | 27 (47%) | 2 (4%) |
+
+Every cluster video found in the last 45 days, on search pages or on the lists of the channels read (350 videos), by the branch named in the title:
+
+| Branch | Videos | Different channels | Median views | 10,000+ | 100,000+ |
+|---|---|---|---|---|---|
+| Marines | 38 | 19 | 8,950 | 18 (47%) | 3 (8%) |
+| Navy | 37 | 15 | 2,400 | 14 (38%) | 1 (3%) |
+| Air Force | 19 | 6 | 26,000 | 14 (74%) | 1 (5%) |
+| Army and Vietnam in general | 256 | 59 | 590 | 50 (20%) | 11 (4%) |
+
+Marine boot camp in the 1950s to 1970s, the subject of the pick: 23 videos from 14 channels in the last 45 days, median 5,712 views, 10 (43%) with 10,000+, 2 (9%) with 100,000+.
+
+- 400,288 — What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966 (Old Corps Days)
+- 331,160 — How 1960s Marine Boot Camp Was Different: 12 Things You'll Never See Again (Walt Mercer)
+- 76,937 — Inside a Parris Island Squad Bay in 1968: How Marine Recruits Ate, Slept and Survived Boot Camp (channel not read)
+- 44,530 — 20 Things Marine Drill Instructors Said in the 1960s That Would Get Them Fired Today (Old Corps Days)
+- 31,639 — 12 Things Marines Experienced in 1960s Boot Camp That Recruits Will Never See Today (The Untold War Files)
+- 21,712 — What 1960s Marine Corps Boot Camp Was Really Like (The Lunch Pail Years)
+- 21,608 — What Parris Island Did to a Recruit Who Tried to Quit in 1966 (Old Corps Days)
+- 16,579 — A Young American’s First 24 Hours at Marine Corps Boot Camp in 1966 (Old Corps Days)
+- 16,531 — 15 Things Every 1960s Marine Recruit Remembers That Are Gone Today (Old Corps Days)
+- 11,535 — Army Basic vs. Marine Boot Camp in the 1960s: Who Had it Worse? (Forgotten US Military)
+- 6,018 — 1960s Marine Boot Camp Quiz: How Much Do You Still Remember? (Simulation) (channel not read)
+- 5,712 — How HARD Was Marine Boot Camp in the 1960s? (Forgotten US Military)
+- 1,623 — What Marine Boot Camp Was REALLY Like in 1966 (The Old Neighborhood)
+- 1,597 — 1962 Marine Boot Camp: 20 Things Every Recruit Did That Are Gone (channel not read)
+- 1,200 — What Parris Island Drill Instructors Got Away With in 1966 (Walt Mercer)
+- 1,070 — Inside a 1968 Parris Island Squad Bay: What Recruits Never Forgot (The Untold War Files)
+- 308 — What Marine Boot Camp Was REALLY Like in the 1960s 15 Things Gone Forever (channel not read)
+- 126 — How Difficult Was Marine Boot Camp in the 1960s? (channel not read)
+- 30 — 20 Things About 1960s Marine Boot Camp That Are Completely Gone Today (Last Roll Call)
+- 26 — 12 Things Marines Experienced in 1960s Boot Camp That Recruits Will Never (channel not read)
+- 14 — 15 Things Every 1960s Marine Recruit Knew That Are Gone Today (channel not read)
+- 13 — Army Basic vs Marine Boot Camp in the 1960s - Who Had It WORSE (channel not read)
+- 0 — Your First 24 Hours at 1960s Marine Boot Camp (Hour by Hour) (channel not read)
+
+Comparison titles inside the cluster ("X vs. Y", "who had it worse", "best and worst", "how hard was each"): 35 videos, median 11,000, 18 (51%) with 10,000+, 3 (9%) with 100,000+.
+
+- 581,000 — The BEST (and Worst) Military Branch to Be in During Vietnam 1968 (Forgotten US Military)
+- 249,000 — Drafted vs. Enlisted in Vietnam: 11 Differences That Decided Your Odds (Forgotten US Military)
+- 189,000 — Army vs. Marines in Vietnam: Who Had it Worse? (Forgotten US Military)
+- 86,000 — The BEST (and Worst) Year to Be Drafted During Vietnam 1965 - 1972 (Forgotten US Military)
+- 75,419 — How HARD Was Each 1960s U.S. Military Boot Camp? (Forgotten US Military)
+- 64,000 — The BEST (and Worst) Navy Rating You Could Have in Vietnam (Forgotten US Military)
+- 51,408 — How HARD Was Each 1960s U.S. Military Boot Camp (channel not read)
+- 43,045 — The BEST (and Worst) Military Job to Have in Vietnam 1968 (Forgotten US Military)
+- 32,897 — Every American C-Ration of the Vietnam War Ranked — From DISGUSTING to DELICIOUS! (AWM Vietnam )
+- 27,445 — Every Weapon Grunts Carried in Vietnam, Ranked by How Much They Trusted It (Firebase Journal)
+- 25,897 — The Best (and Worst) Military Branch to Be In During the 1960s (The Lunch Pail Years)
+- 24,000 — Every Vietnam War Rifle Ranked — WORST to BEST (Hollis Explains)
+- 21,004 — 19 vs 300: How Israel Won the Six-Day War Before Breakfast (1967) (channel not read)
+- 21,000 — Every Place the Army Sent Grunts in Vietnam, Ranked by How Many Never Came Home (Firebase Journal)
+- 19,362 — Every American C-Ration of the Vietnam War Ranked From DISGUSTING to DELICIOUS (channel not read)
+- 15,000 — The BEST (and Worst) Air Force Jobs to Have in Vietnam (Forgotten US Military)
+- 11,535 — Army Basic vs. Marine Boot Camp in the 1960s: Who Had it Worse? (Forgotten US Military)
+- 11,000 — The BEST (and Worst) Marine Job You Could Have in Vietnam (Forgotten US Military)
+- 9,730 — C-Rations vs K-Rations: What GIs Really Ate From WW2 to Vietnam (Camp USA Files)
+- 8,300 — Coming Home From Vietnam in 1966 vs. 1969 (Forgotten US Military)
+- 6,200 — The Best and Worst Places to Serve in Vietnam, Ranked (According to the Men Who Were There) (The Service Years)
+- 3,500 — Every Grunt Job in Vietnam Ranked From Safest to Deadliest (Firebase Journal)
+- 2,300 — 1960s Marine vs. 2020s Marine: Who Had it Worse? (Forgotten US Military)
+- 1,500 — The BEST (and Worst) Army Job to Have During Vietnam (Forgotten US Military)
+- 1,463 — 1960s Military Boot Camps Ranked From Worst to Best (Army vs. Navy vs. Air Force vs. Marines) (The Lunch Pail Years)
+- 1,303 — BEST vs WORST Boot Camp to Go Through During Vietnam 1968 (Forgotten US Military)
+- 766 — The BEST (and Worst) Month to Serve in Vietnam 1968 (Forgotten US Military)
+- 537 — The BEST and Worst Military Job to Have in Vietnam 1968 (channel not read)
+- 378 — The BEST (and Worst) Job a Grunt Could Get in Vietnam (Vietnam War Chronicles)
+- 121 — Army Basic Training: 1967 vs Today — Real Film, Side by Side (channel not read)
+- 54 — The Best and Worst Jobs to Have in Vietnam, by the Casualty Records (The Forgotten Front)
+- 53 — How HARD Was Each U.S. Boot Camp in the 1960s, From Easiest to Hardest? (channel not read)
+- 22 — Drafted vs. Enlisted in the 1960s: 20 Differences That Decided Your Odds (The Lunch Pail Years)
+- 13 — Army Basic vs Marine Boot Camp in the 1960s - Who Had It WORSE (channel not read)
+- 12 — Every Vietnam Combat Job Ranked From Safest to Deadliest (Why No One Wanted to Be a Tunnel Rat) (Inked Ages)
+
+## 12. Subjects checked one by one before choosing
+
+One search page per line. Videos are English and 5+ minutes. "Sorted by views" pages show the biggest videos first, so a short list there means few videos exist.
+
+| Area | Search | Order | Videos shown | Uploaded in the last 45 days | Best video | Under 1,000 views |
+|---|---|---|---|---|---|---|
+| Machine explainers | Rolls-Royce Merlin engine | month by views | 18 | 18 | 127,546 — How a Poor Paperboy Created ROLLS-ROYCE: A Multi-Billion Dollar Empire (Campeones – Historias) | 0 |
+| Machine explainers | how the merlin engine worked | month | 20 | 20 | 4,640 — Rolls-Royce Merlin engine MkXX rebuild, Episode 22: More test runs and a review of origina (Historic Aero Engines) | 19 |
+| Machine explainers | merlin engine spitfire mustang explained | year by views | 6 | 1 | 2,785,153 — Inside the Spitfire (Blue Paw Print) | 4 |
+| Machine explainers | how the proximity fuze worked | month by views | 19 | 19 | 160,828 — Airburst Munitions. Part I (Канал Правда Жизни) | 13 |
+| Machine explainers | how the bazooka worked | month by views | 2 | 2 | 57 — Germany Copied the Bazooka and Made a Deadly Mistake / Panzerschreck Explained (Frontline history) | 2 |
+| Machine explainers | packard merlin engine p-51 | month | 19 | 19 | 15,630 — Battle of the Engines: P-51 Merlin, Fw 190 & Birth of the Jet Age (DroneScapes) | 16 |
+| WWII soldier daily life | what ww2 veterans refused to eat | month | 19 | 19 | 502,839 — Why So Many German Soldiers Joined the French Foreign Legion After WW2 (History Inside) | 15 |
+| WWII soldier daily life | things ww2 soldiers hated most | month | 20 | 20 | 356,041 — What American Soldiers Found When They Opened Captured German Rations (WW2 Uncover Truth) | 10 |
+| WWII soldier daily life | what ww2 veterans never talked about | month | 18 | 18 | 398,686 — 7 Army Foods WWII Veterans Refused to Eat Ever Again (Barracks Bag) | 7 |
+| WWII soldier daily life | army jobs ww2 soldiers | month | 17 | 17 | 165,165 — 7 Army Jobs WWII Soldiers Prayed They Would Never Get (Barracks Bag) | 12 |
+| WWII soldier daily life | what american soldiers ate ww2 rations | month by views | 20 | 20 | 1,968,930 — Feeding the German Wehrmacht of World War 2 (Tasting History with Max Mille) | 5 |
+| WWII soldier daily life | ww2 veterans soldiers daily life | month by views | 19 | 19 | 148,378 — Remembrance Day / Special coverage (CBC News) | 16 |
+| Life inside a machine | life inside higgins boat d-day what it was like | year by views | 3 | 2 | 3,023 — What 36 American Soldiers Endured Inside a D-Day Landing Craft Before the Ramp Dropped (Life at the Front and Inside t) | 2 |
+| Life inside a machine | life aboard ww2 troopship queen mary soldiers crossing | year by views | 4 | 4 | 553 — "Max. Occupants 13": 63 Men in One Cabin on the Queen Mary (Off Duty Tales) | 4 |
+| Life inside a machine | life inside ww2 aircraft carrier uss enterprise crew | year by views | 3 | 0 | 62,538 — Life on an Aircraft Carrier in WW2 was Miserable (Hidden History) | 1 |
+| Life inside a machine | life inside battleship bismarck crew | year by views | 5 | 2 | 226,499 — Life on a Bismarck was Worse than Hell (GlimmerGlimpses) | 2 |
+| Life inside a machine | life inside battleship yamato crew | year by views | 6 | 1 | 50,988 — The Terrifying Reality of Living Inside The WW2 Battleship Yamato (Xtreme War Engineering) | 3 |
+| Life inside a machine | life inside ww2 us submarine gato crew pacific | year by views | 10 | 7 | 1,542 — Life Inside a US Gato-Class Submarine — 60 Days on Patrol / Pacific / Naval Sleep Document (Pillows of the Past) | 9 |
+| Life inside a machine | life inside b-24 liberator crew | year by views | 13 | 10 | 1,033,540 — The Insane Engineering of the B-24 Liberator (NO AI) (Deconstructed and Airspeed) | 8 |
+| Life inside a machine | life inside liberty ship crew ww2 | year by views | 1 | 1 | 54 — How 60 Men Ate, Slept & Survived Inside a Liberty Ship on the Murmansk Run (Whoockey) | 1 |
+| Life inside a machine | life inside lst landing ship tank ww2 | year by views | 1 | 0 | 517 — Inside USS LST-325: WWII D-Day Landing Ship Tour in 4K (Ian Arsenault) | 1 |
+| Life inside a machine | life inside pt boat ww2 crew | year by views | 15 | 9 | 229,606 — The Real Life Inside a WWII Flying Boat (Lived Inside) | 7 |
+| Life inside a machine | life inside panzer iv crew | year by views | 20 | 9 | 6,167,750 — Inside the T-34-85 (Blue Paw Print) | 13 |
+| Life inside a machine | life inside titan missile silo crew | year by views | 2 | 2 | 33 — Inside a Titan II Silo: How Crews Ate, Slept and Held the Keys to the End of the World (4K (Lunch Pail History) | 2 |
+| Life inside a machine | life inside iowa class battleship crew | year by views | 7 | 1 | 423,305 — Being on a Battleship During WW2 was Hell (Hidden History) | 5 |
+| Life inside a machine | what it was like inside p-51 mustang escort mission | year by views | 5 | 2 | 1,601 — What It Was Like to Fight Inside a P-51 Mustang Cockpit at 30,000 Feet (The Crews) | 4 |
+| WWII soldier daily life | soviet soldiers american spam lend-lease food second front | year by views | 13 | 6 | 56,155 — Soviet Soldiers Called American Spam the “Second Front.” Khrushchev Said the Army Couldn’t (The Silent Union) | 9 |
+| WWII soldier daily life | what british soldiers thought of american rations food ww2 | year by views | 2 | 2 | 356,041 — What American Soldiers Found When They Opened Captured German Rations (WW2 Uncover Truth) | 1 |
+| WWII soldier daily life | what japanese soldiers thought of american rations food | month by views | 1 | 1 | 2 — What Shocked Japanese Soldiers in Captured US Rations (Thoughts of Oleh Miller) | 1 |
+| WWII soldier daily life | why american soldiers could not go home after ww2 points system | year by views | 6 | 5 | 5,138 — 7 Things the Army Took From American GIs on Their Last Day in WWII (GI Field Notes and Forgotten A) | 5 |
+| WWII soldier daily life | what ww2 submarine crews ate food best in the navy | year by views | 4 | 1 | 4,942 — 25 CRAZY Meals German U-Boat Crews ACTUALLY Ate Trapped Underwater in WWI (America Off the Menu and Vinta) | 3 |
+| WWII soldier daily life | how much were ww2 soldiers paid army pay | year by views | 14 | 10 | 229,672 — How Much Were WW2 Soldiers Paid? (Mark Felton Productions) | 10 |
+| WWII soldier daily life | what ww2 soldiers carried in their pack | month by views | 10 | 10 | 648 — 10 Pieces of WWII Gear Soldiers Didn't Want to Carry — And Why (TheWarExplained and 2 more) | 10 |
+| WWII soldier daily life | ww2 navy ice cream barge | year by views | 20 | 6 | 38,458 — North Korean Tank Commanders React to America’s WWII Ice Cream Ship (DimpleVideo and The NK Guys) | 10 |
+| WWII soldier daily life | ww2 army rations food soldiers | month by views | 20 | 20 | 1,968,981 — Feeding the German Wehrmacht of World War 2 (Tasting History with Max Mille) | 0 |
+| WWII soldier daily life | ww2 army rations food soldiers | month | 20 | 20 | 1,968,981 — Feeding the German Wehrmacht of World War 2 (Tasting History with Max Mille) | 13 |
+| Captured rations, Japan and America | japanese soldiers captured american rations shocked | year by views | 10 | 4 | 19,937 — Japanese Civilians Shocked as U.S. Marines Distributed Food After Island Battles (WW TWO) | 9 |
+| Captured rations, Japan and America | what marines found captured japanese rations guadalcanal | year by views | 9 | 9 | 596 — What American Soldiers Found When They Opened Captured Japanese Rations (WW2 Uncover Truth) | 9 |
+| Captured rations, Japan and America | things japanese soldiers found shocking american | month | 20 | 20 | 556,332 — Why Is Japan Still Digging Up Iwo Jima? (Hallowed Ground Today) | 13 |
+| Captured rations, Japan and America | captured rations ww2 soldiers found shocking | month | 19 | 19 | 616,620 — 7 Things German Soldiers Found Shocking in Captured American Rations (Legacy of Steel) | 16 |
+| Captured rations, Japan and America | japanese soldiers american food ww2 | month by views | 20 | 20 | 247,951 — Japan Expected MacArthur to Let Them Starve. Then He Sent a Telegram to Washington. (WWII Box) | 12 |
+| Vietnam soldier life | things every soldier vietnam war veterans | month by views | 20 | 20 | 392,867 — 11 Things That Happened to Every Soldier in His Last 72 Hours in Vietnam (The Service Years) | 0 |
+| Vietnam soldier life | things vietnam veterans soldiers | month | 19 | 19 | 301,489 — 11 Things That Happened to Every Vietnam Veteran in His First Week Back Home (The Service Years) | 9 |
+| Vietnam soldier life | c-rations vietnam veterans refused to eat | year by views | 4 | 3 | 6,598 — 7 Foods Vietnam Veterans Refuse to Eat Ever Again (Forgotten US Military) | 2 |
+| Vietnam soldier life | worst jobs vietnam war soldiers | year by views | 0 | 0 | none | 0 |
+| Vietnam soldier life | what vietnam soldiers carried daily life grunt | month | 20 | 20 | 76,490 — 9 Army Orders Grunts Quietly Refused to Follow in Vietnam (Firebase Journal) | 11 |
+| 1960s service life | what basic training was really like army 19 | month | 18 | 18 | 293,556 — What Army Basic Training Was REALLY Like in 1969 (The Old Neighborhood) | 11 |
+| 1960s service life | what basic training was really like | year by views | 20 | 4 | 6,274,854 — US Army Bullies Didn’t Know the Japanese Karate Boy Was a Master / KENJI SATO (BRUTAL TV) | 0 |
+| 1960s service life | marine boot camp parris island 1968 what it was really like | year by views | 9 | 9 | 331,160 — How 1960s Marine Boot Camp Was Different: 12 Things You'll Never See Again (Walt Mercer) | 0 |
+| 1960s service life | things every soldier stationed in west germany cold war | year by views | 2 | 1 | 75 — Stationed in West Germany in 1975: The Cold War Life No One Talks About (ONE HITCH) | 2 |
+| 1960s service life | things that happened to every soldier desert storm 1991 | year by views | 0 | 0 | none | 0 |
+| 1960s service life | navy boot camp great lakes 1970s what it was like | year by views | 14 | 12 | 390,404 — What U.S. Navy Recruits Really Go Through at Recruit Training Command / Great Lakes (StrikeTheory) | 4 |
+| 1960s service life | things every soldier knew that are gone today army 1970s 1980s | month | 18 | 18 | 389,026 — Nine Men (1943) (Foxhole Features) | 10 |
+| Army basic training by post | a young american's first 24 hours army basic training 1966 | year by views | 7 | 7 | 189,076 — A Young American’s First 24 Hours at Navy Boot Camp in 1966 (American Navy Back Then) | 2 |
+| Army basic training by post | fort polk tigerland 1968 basic training what it was like | year by views | 4 | 4 | 1,303 — BEST vs WORST Boot Camp to Go Through During Vietnam 1968 (Forgotten US Military) | 3 |
+| Army basic training by post | fort dix basic training 1960s what it was like | year by views | 5 | 4 | 293,556 — What Army Basic Training Was REALLY Like in 1969 (The Old Neighborhood) | 2 |
+| Army basic training by post | fort ord basic training 1960s what it was like | year by views | 6 | 5 | 293,556 — What Army Basic Training Was REALLY Like in 1969 (The Old Neighborhood) | 3 |
+| Army basic training by post | fort leonard wood fort jackson basic training 1960s | year by views | 5 | 5 | 293,556 — What Army Basic Training Was REALLY Like in 1969 (The Old Neighborhood) | 3 |
+| Army basic training by post | army basic training 1960s draftee | month | 20 | 20 | 293,556 — What Army Basic Training Was REALLY Like in 1969 (The Old Neighborhood) | 8 |
+| Army basic training by post | army basic training 1966 1968 drill sergeant | month by views | 8 | 8 | 400,277 — What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966 (Old Corps Days) | 3 |
+| 1960s service life | best and worst army jobs in vietnam mos ranked | year by views | 3 | 3 | 43,045 — The BEST (and Worst) Military Job to Have in Vietnam 1968 (Forgotten US Military) | 1 |
+| 1960s service life | army jobs vietnam draftees prayed they would never get | month | 0 | 0 | none | 0 |
+| 1960s service life | words every vietnam veteran still uses | month | 19 | 19 | 261,530 — 13 Words Every Vietnam Veteran Still Uses That Nobody Back Home Understood (The Service Years) | 5 |
+| 1960s service life | words only navy sailors understand 1960s slang | year by views | 0 | 0 | none | 0 |
+| 1960s service life | parris island vs san diego hollywood marines who had it worse | year by views | 0 | 0 | none | 0 |
+| 1960s service life | parris island vs san diego marine boot camp 1960s | month | 20 | 20 | 400,288 — What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966 (Old Corps Days) | 5 |
+| 1960s service life | crossing the line shellback ceremony navy 1960s what happened | year by views | 2 | 2 | 4,656 — Wog to Shellback: The Line-Crossing Ceremony Every 1960s Sailor Survived (Reveille & Taps) | 1 |
+| 1960s service life | marine boot camp 1960s | month | 20 | 20 | 90,015 — How 1970s Marine Boot Camp Was Different: 12 Things You'll Never See Again (Walt Mercer) | 7 |

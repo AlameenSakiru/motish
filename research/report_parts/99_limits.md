@@ -19,3 +19,19 @@
 - **The proposed device failed its first live check.** My sample had no channel running "command decisions", but a live search found many small channels doing it this month with very few views. The sample finds channels that ranked for my keywords; it does not show how many near-identical channels exist for a given idea. The same could be true of other gaps this report appears to show.
 - **The video ideas are untested.** They follow the shapes that worked in the sample, but no one can measure a video that does not exist. The historical facts in them are from memory and must be checked against sources before scripting.
 - **Policy enforcement is not predictable from the rules.** The rules are quoted from YouTube's pages; how they are applied to a given AI-voice channel is YouTube's decision, and at least one AI-voice channel was demonetized in error and reinstated in November 2026 (reported by Dexerto; I could not open the article).
+
+### Limits of the video 1 research
+
+- **It cannot name a video that will get 100,000 views.** The same title on ten channels gets anything from 0 to 2,000,000. Whatever separates them (thumbnail, first minute, how long people watch, luck, what YouTube tested that day) is not visible from outside.
+- **The odds I give for video 1 are my estimate.** They rest on four small counts (2 of 23, 3 of 35, 1 of 13, 10 of 178) taken from videos and channels that search chose to show. The true odds for a channel nobody has seen yet are lower, and I cannot say by how much.
+- **The pick has not been tested.** Nobody in the data made this exact comparison, which is the reason for choosing it and also means there is no result for it.
+- **A search cannot prove a video does not exist.** "Not found" means not on the pages I read on 4 December 2026. Someone may publish the same idea before you do.
+- **Formats change week by week.** The 1960s cluster is five to eight weeks old. The one format where I could measure decay went from 17% of videos reaching 100,000 to 1% in about three weeks. I cannot tell when this one will fill.
+- **Views are as of one day.** Videos from the last week are still gaining views, so recent rows look worse than they will end up.
+- **The format comparison is uneven.** Formats I searched more deeply show lower medians because more of their weak videos surfaced. The account-level comparison is fairer but covers only three formats, with 22, 30 and 37 accounts.
+- **Videos are sorted into formats and branches by the wording of their titles.** Some are misfiled (a video about railroad workers in the 1960s counts in the service cluster; a video on the Six-Day War counts as a comparison).
+- **Channel pages round views** (17,000 rather than 16,579), and long video lists are cut at about 30, so older videos of busy channels are missing.
+- **I did not watch any video.** I cannot say which channels use real footage, which use AI pictures, or which of the "one recruit" stories are true.
+- **I cannot see who watches.** That the audience is veterans of the 1960s is my reading of the titles and of the failure of the same titles about other decades.
+- **The facts suggested for the script are from memory.** None of them was checked in this research.
+- **Ad suitability of the cluster is unmeasured.** I read the guidelines, not the earnings of any channel.

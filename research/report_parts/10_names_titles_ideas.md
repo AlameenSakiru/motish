@@ -1,5 +1,7 @@
 ## Channel names, title rules and 10 first videos
 
+**Read this first: the device, the channel names and the ten titles in this section are withdrawn.** The later research for video 1 (next section) measured the command-decision format directly: 3 of 64 recent videos have 10,000 views or more and 1 has 100,000. The title rules, the format rules and the checkpoints below still stand. The first video, the kind of channel it starts and new channel names are in the next section.
+
 ### The device
 
 Every new military account that won has a device that makes its videos recognisably its own (day by day, analyzed like chess, simulations, what captured generals said). Generic battle summaries and copies of the ENTIRE-history titles are what failed.

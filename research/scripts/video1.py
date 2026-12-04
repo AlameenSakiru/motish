@@ -288,7 +288,11 @@ if os.path.exists(pp):
 # ---- 7. every format on the same two measures
 FILES = ["video1_search.jsonl", "video1_formats.jsonl", "video1_pairs.jsonl", "video1_colour.jsonl", "video1_machines.jsonl", "video1_final_checks.jsonl"]
 FORMATS = [  # first match wins
-    ("Vietnam soldier and veteran life (lists)", r"vietnam|grunts?\b", r"^\d+ (more )?\w+|every (soldier|vietnam|grunt|new guy)|grunts? |c-rations?|first (24 hours|week)|actually do all day"),
+    ("1960s and Vietnam-era service life", r"196\d|1960s|vietnam|\bnam\b|grunts?\b|parris island|lackland",
+     r"boot camp|basic training|recruits?|drill (instructor|sergeant)|first (24 hours|week|day|night|year)|last (72 hours|day|3 days)|"
+     r"every (soldier|vietnam|grunt|new guy|marine|sailor|airman)|^\d+ (more )?\w+|words|who had it worse|best \(?and worst|how hard|"
+     r"young (american|sailor|airman|marine)|veterans?|vets?\b|grunts? |c-rations?|actually do all day|really like|was different|draft|"
+     r"stationed|living (in|aboard)|coming home|after duty|squad bay"),
     ("Captured rations and army food", None, r"\brations?\b|\bfoods?\b|\bate\b|\beat\b|k-ration|c-ration|\bspam\b|refused to eat"),
     ("WWII soldier daily life (lists)", r"ww2|wwii|world war|\bgis?\b|veterans?|soldiers?", r"^\d+ (army |more )?(things|jobs|habits|mistakes|words|foods)|veterans? (never|refused|hated|brought|still|kept)|soldiers? (were forbidden|prayed|hated|carried|never)|what scared|turned away|were paid|actually do all day"),
     ('"The real reason X never invaded Y"', None, r"real reason.{0,70}never|never (invaded|annexed|conquered|attacked)"),
@@ -338,7 +342,7 @@ md.append(f"All {npages} search pages of the video-1 research. English videos of
           "Left half: videos on pages in YouTube's default order (so the unseen majority is at least partly included). "
           "Right half: the accounts created 120 days ago or less that made a video in the format and whose own video list I read; "
           "a 10,000+ or 100,000+ video means any video on that account.\n")
-md.append("The right half is only filled in where I read at least 60% of the channels found in the format. In the other formats I read mainly the channels "
+md.append("The right half is only filled in where I read at least half of the channels found in the format. In the other formats I read mainly the channels "
           "that already had a 50,000+ video, so their accounts would look far better than they are.\n")
 md.append("| Format | Videos | Different channels | Median views | 10,000+ | 100,000+ | Channels found / read | New accounts read | With a 10,000+ video | With a 100,000+ video | Median of each account's median video |")
 md.append("|---|---|---|---|---|---|---|---|---|---|---|")
@@ -359,7 +363,7 @@ for name, _, _ in FORMATS:
                   f"{sum(x['views'] >= 10000 for x in vs)} ({sum(x['views'] >= 10000 for x in vs) / len(vs):.0%}) | "
                   f"{sum(x['views'] >= HIT for x in vs)} ({sum(x['views'] >= HIT for x in vs) / len(vs):.0%}) | {len(found)} / {len(read)} | "
                   + (f"{len(newc)} | {a10} ({a10 / len(newc):.0%}) | {a100} ({a100 / len(newc):.0%}) | {st.median(meds):,.0f} |"
-                     if newc and len(read) >= 0.6 * len(found) else "not comparable | – | – | – |")))
+                     if newc and len(read) >= 0.5 * len(found) else "not comparable | – | – | – |")))
 for _, row in sorted(rows7, reverse=True):
     md.append(row)
 
@@ -443,6 +447,107 @@ if full:
                     ("One of the first four has 100,000+", sum(x >= HIT for x in best4)), ("One of the first four has 10,000+", sum(x >= 10000 for x in best4))]:
         md.append(f"| {name} | {k} | {k / len(full):.0%} |")
     md.append(f"\nMedian views of the first video: {st.median(firsts):,.0f}.")
+
+
+# ---- 11. the cluster picked for video 1
+CLUSTER = "1960s and Vietnam-era service life"
+BR = [("Marines", r"marines?\b|parris island|\bcorps\b|drill instructor"), ("Navy", r"navy|sailors?\b|destroyer|carrier|subic|westpac|tin can"),
+      ("Air Force", r"air force|airm[ae]n|lackland|\bsac\b|air base|flight line"), ("Army and Vietnam in general", r".")]
+
+
+def branch(t):
+    for n_, rx in BR:
+        if re.search(rx, t, re.I):
+            return n_
+
+
+cl_acc = {}
+for cid, vs in lists.items():
+    c = chan.get(cid) or {}
+    if c.get("acct") is None or c["acct"] > 120 or len(vs) < 3:
+        continue
+    m = [v for v in vs if fmt_of(v["title"]) == CLUSTER]
+    if len(m) * 2 >= len(vs):
+        cl_acc[cid] = m
+md.append("\n## 11. The cluster picked for video 1: what military service was like in the 1960s\n")
+if cl_acc:
+    allm = [v for m in cl_acc.values() for v in m]
+    a10 = sum(any(v["views_approx"] >= 10000 for v in m) for m in cl_acc.values())
+    a100 = sum(any(v["views_approx"] >= HIT for v in m) for m in cl_acc.values())
+    md.append(f"{len(cl_acc)} accounts created 120 days ago or less where at least half of the listed videos are in this cluster "
+              f"(boot camp, first days, Vietnam tours, coming home, by branch). {a10} of them ({a10 / len(cl_acc):.0%}) have a 10,000+ video and "
+              f"{a100} ({a100 / len(cl_acc):.0%}) a 100,000+ video. Together they list {len(allm)} cluster videos: median {st.median(v['views_approx'] for v in allm):,.0f} views, "
+              f"{sum(v['views_approx'] >= 10000 for v in allm)} ({sum(v['views_approx'] >= 10000 for v in allm) / len(allm):.0%}) with 10,000+, "
+              f"{sum(v['views_approx'] >= HIT for v in allm)} ({sum(v['views_approx'] >= HIT for v in allm) / len(allm):.0%}) with 100,000+. "
+              "These are whole video lists, so the weak videos of each account are included; the accounts themselves were found through search.\n")
+    md.append("| Channel | Account age (days) | Subscribers | Cluster videos listed | 10,000+ | 100,000+ | Median views | Median length (min) | Biggest |")
+    md.append("|---|---|---|---|---|---|---|---|---|")
+    for cid, m in sorted(cl_acc.items(), key=lambda t: -st.median(v["views_approx"] for v in t[1])):
+        c = chan[cid]
+        b = max(m, key=lambda v: v["views_approx"])
+        md.append(f"| [{c['name']}](https://www.youtube.com/channel/{cid}) | {c['acct']:.0f} | {c['subs'] or 0:,.0f} | {len(m)} | {sum(v['views_approx'] >= 10000 for v in m)} | "
+                  f"{sum(v['views_approx'] >= HIT for v in m)} | {st.median(v['views_approx'] for v in m):,.0f} | {st.median(v['length_s'] for v in m) / 60:.0f} | "
+                  f"{b['title'].replace('|', '/')} ({b['views_approx']:,.0f}) |")
+    md.append("\nThe same videos by when they were uploaded:\n")
+    md.append("| Uploaded | Videos | Median views | 10,000+ | 100,000+ |")
+    md.append("|---|---|---|---|---|")
+    for lo, hi, name in [(-1, 7, "In the last 7 days"), (7, 14, "8 to 14 days ago"), (14, 21, "15 to 21 days ago"), (21, 31, "22 to 31 days ago"), (31, 999, "Over a month ago")]:
+        g = [v for v in allm if v.get("age_days") is not None and lo < v["age_days"] <= hi]
+        if g:
+            md.append(f"| {name} | {len(g)} | {st.median(v['views_approx'] for v in g):,.0f} | {sum(v['views_approx'] >= 10000 for v in g)} ({sum(v['views_approx'] >= 10000 for v in g) / len(g):.0%}) | "
+                      f"{sum(v['views_approx'] >= HIT for v in g)} ({sum(v['views_approx'] >= HIT for v in g) / len(g):.0%}) |")
+    # every cluster video found anywhere, by branch
+    evid = {}
+    for r in anyp[CLUSTER].values():
+        evid[r["video_id"]] = (r["title"], r["views"], r["channel_id"])
+    for cid, vs in lists.items():
+        for v in vs:
+            if fmt_of(v["title"]) == CLUSTER and (v.get("age_days") is None or v["age_days"] <= 45):
+                evid.setdefault(v["video_id"], (v["title"], v["views_approx"], cid))
+    md.append(f"\nEvery cluster video found in the last 45 days, on search pages or on the lists of the channels read ({len(evid)} videos), by the branch named in the title:\n")
+    md.append("| Branch | Videos | Different channels | Median views | 10,000+ | 100,000+ |")
+    md.append("|---|---|---|---|---|---|")
+    bb = defaultdict(list)
+    for t, v_, c_ in evid.values():
+        bb[branch(t)].append((v_, c_))
+    for n_, _ in BR:
+        g = bb.get(n_) or []
+        if g:
+            md.append(f"| {n_} | {len(g)} | {len({c_ for _, c_ in g})} | {st.median(v_ for v_, _ in g):,.0f} | {sum(v_ >= 10000 for v_, _ in g)} ({sum(v_ >= 10000 for v_, _ in g) / len(g):.0%}) | "
+                      f"{sum(v_ >= HIT for v_, _ in g)} ({sum(v_ >= HIT for v_, _ in g) / len(g):.0%}) |")
+    MB = r"(marine|parris island).{0,60}(boot camp|recruit|drill instructor|squad bay)|(boot camp|recruit|drill instructor).{0,60}(marine|parris island)|what parris island"
+    g = sorted([(v_, t, c_) for t, v_, c_ in evid.values() if re.search(MB, t, re.I)], reverse=True)
+    if g:
+        md.append(f"\nMarine boot camp in the 1950s to 1970s, the subject of the pick: {len(g)} videos from {len({c_ for _, _, c_ in g})} channels in the last 45 days, "
+                  f"median {st.median(v_ for v_, _, _ in g):,.0f} views, {sum(v_ >= 10000 for v_, _, _ in g)} ({sum(v_ >= 10000 for v_, _, _ in g) / len(g):.0%}) with 10,000+, "
+                  f"{sum(v_ >= HIT for v_, _, _ in g)} ({sum(v_ >= HIT for v_, _, _ in g) / len(g):.0%}) with 100,000+.\n")
+        for v_, t, c_ in g:
+            md.append(f"- {v_:,} — {t.replace('|', '/')} ({(chan.get(c_) or {}).get('name') or 'channel not read'})")
+    CMP = r"\bvs\.?\b|who had it worse|best \(?and worst|how hard was each|ranked"
+    g = sorted([(v_, t, c_) for t, v_, c_ in evid.values() if re.search(CMP, t, re.I)], reverse=True)
+    if g:
+        md.append(f"\nComparison titles inside the cluster (\"X vs. Y\", \"who had it worse\", \"best and worst\", \"how hard was each\"): {len(g)} videos, "
+                  f"median {st.median(v_ for v_, _, _ in g):,.0f}, {sum(v_ >= 10000 for v_, _, _ in g)} ({sum(v_ >= 10000 for v_, _, _ in g) / len(g):.0%}) with 10,000+, "
+                  f"{sum(v_ >= HIT for v_, _, _ in g)} ({sum(v_ >= HIT for v_, _, _ in g) / len(g):.0%}) with 100,000+.\n")
+        for v_, t, c_ in g:
+            md.append(f"- {v_:,} — {t.replace('|', '/')} ({(chan.get(c_) or {}).get('name') or 'channel not read'})")
+
+# ---- 12. every subject checked for video 1
+pfc = os.path.join(D, "video1_final_checks.jsonl")
+if os.path.exists(pfc):
+    GN = {"inside_subject": "Life inside a machine", "soldier_subject": "WWII soldier daily life", "pick_check": "Captured rations, Japan and America",
+          "veteran_subject": "1960s service life", "army_posts": "Army basic training by post", "cluster_subject": "1960s service life", None: "Machine explainers",
+          "vietnam_life": "Vietnam soldier life", "soldier_life": "WWII soldier daily life"}
+    md.append("\n## 12. Subjects checked one by one before choosing\n")
+    md.append("One search page per line. Videos are English and 5+ minutes. \"Sorted by views\" pages show the biggest videos first, so a short list there means few videos exist.\n")
+    md.append("| Area | Search | Order | Videos shown | Uploaded in the last 45 days | Best video | Under 1,000 views |")
+    md.append("|---|---|---|---|---|---|---|")
+    for l in open(pfc, encoding="utf-8"):
+        pg = json.loads(l)
+        rs = [r for r in pg["results"] if r["views"] is not None and english(r["title"]) and (r["length_s"] or 0) >= 300]
+        b = max(rs, key=lambda r: r["views"]) if rs else None
+        md.append(f"| {GN.get(pg.get('group'), pg.get('group'))} | {pg['query']} | {pg['sp'].replace('_', ' ')} | {len(rs)} | {sum((r['age_days'] or 999) <= 45 for r in rs)} | "
+                  + (f"{b['views']:,} — {b['title'].replace('|', '/')[:90]} ({b['channel_name'][:30]})" if b else "none") + f" | {sum(r['views'] < 1000 for r in rs)} |")
 
 open(os.path.join(BASE, "out", "video1_tables.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 print(len(V), "videos;", len(hits), "hits;", Counter(v["kind"] for v in hits))

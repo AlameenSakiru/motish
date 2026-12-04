@@ -500,6 +500,43 @@ for ln in LANES:
     md.append(f"| {ln} | {len(cs)} | {len(sm)} | {len(bo)} | {pct(len(bo), len(sm))} | {len(nw)} | {len(hit)} | "
               f"{len(strug)} | {pct(len(hit), len(nw))} | {rtxt} ({len(r)}) | {btxt} | {len({b[0] for b in big})} |")
 md.append("")
+# ------------------------------------------------------------------ early views
+md.append("## Early views: what a long video on a small channel has after 3 to 14 days\n")
+md.append("Videos over 8 minutes, uploaded 3 to 14 days before the snapshot, on channels under 20,000 subscribers. "
+          "This is the closest direct measure of what a new upload gets inside a 14-day window.\n")
+md.append("| Group | Videos | Channels | Median views | Share 10k+ | Share 50k+ | Share 100k+ |")
+md.append("|---|---|---|---|---|---|---|")
+
+
+def early(cs):
+    vs, chans = [], set()
+    for c in cs:
+        if (c.get("subscribers") or 10**9) >= SMALL:
+            continue
+        for v in c["long"]:
+            if 3 <= v["age_days"] <= 14 and v["age_hi"] <= 14.5:
+                vs.append(v["views"]); chans.add(c["channel_id"])
+    return vs, chans
+
+
+def early_row(name, cs):
+    vs, chans = early(cs)
+    if len(vs) >= 15:
+        md.append(f"| {name} | {len(vs)} | {len(chans)} | {st.median(vs):,.0f} | {pct(sum(v >= 10000 for v in vs), len(vs))} | "
+                  f"{pct(sum(v >= 50000 for v in vs), len(vs))} | {pct(sum(v >= 100000 for v in vs), len(vs))} |")
+
+
+early_row("**All small channels**", channels)
+early_row("**New channels only**", [c for c in channels if is_new(c)])
+for ln in LANES:
+    early_row("Lane: " + ln, lane_groups.get(ln, []))
+allby = defaultdict(list)
+for c in channels:
+    allby[c["niche"]].append(c)
+for n in sorted(allby, key=lambda n: -(st.median(early(allby[n])[0]) if early(allby[n])[0] else 0)):
+    early_row("Found under: " + n, allby[n])
+md.append("")
+
 ld = ["# Channels by content lane\n"]
 for ln in LANES:
     cs = sorted(lane_groups.get(ln, []), key=lambda c: (not is_new(c), -(c["max_views"] or 0)))

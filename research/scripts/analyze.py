@@ -208,6 +208,9 @@ with open(os.path.join(DATA, "channel_videos.csv"), "w", newline="", encoding="u
                         f"https://www.youtube.com/watch?v={v['video_id']}", v["title"], v["views"],
                         v["views_source"], v["age_days"], v["published"], v["length_s"]])
 
+# Round 3 (format and length follow-up) is analysed in decide.py. The CSVs above hold every round;
+# the tables below stay on rounds 1 and 2 so the report's Steps 2 to 7 describe one fixed sample.
+channels = [c for c in channels if c["round"] <= 2]
 md = []
 niches = sorted({c["niche"] for c in channels if c["round"] == 1})
 by = defaultdict(list)       # every channel found under the niche
@@ -221,6 +224,7 @@ for c in channels:
 
 # ------------------------------------------------------------------ sample summary
 pages = [json.loads(l) for l in open(os.path.join(DATA, "search_results.jsonl"), encoding="utf-8")]
+pages = [p for p in pages if ROUND.get(p["keyword"], 1) <= 2]
 r1 = [c for c in channels if c["round"] == 1]
 md.append(f"- Round 1 (145 keywords, 32 niches): {len(r1)} channels. Round 2 (42 extra keywords in 7 leading "
           f"lanes): {len(channels) - len(r1)} more channels. Per-niche tables use round 1 only; the content-lane "

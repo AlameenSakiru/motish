@@ -95,6 +95,19 @@ TOPIC = {
     "true_crime": r"crime|murder|\bcase|killer|unsolved|missing|detective",
     "finance": r"financ|invest|stock|money|budget|retire|wealth",
     "ai_tools": r"\bai\b|chatgpt|tool|claude|gemini|prompt",
+    "everyday_life": r"life|lived|surviv|winter|famil|ordinary|daily|people|poor|depression|peasant|\bhome",
+}
+
+# Content lanes for the finalists: a channel belongs to a lane when at least 30% of its own titles
+# match, wherever it was found. Tighter than TOPIC, and independent of the search keyword.
+LANES = {
+    "Great Lakes and inland waters": r"great lakes?|\blakes?\b|freighter|fitzgerald|mackinac|drained|niagara|superior|\bhuron|\berie\b",
+    "Railroads": r"\brail|locomotive|\btrains?\b|steam engine|amtrak",
+    "Military history": r"ww2|wwii|ww1|world war|battle|\barmy|soldier|wehrmacht|luftwaffe|\bwar\b|troops|\bnavy|d-day",
+    "Nostalgia / vanished America": r"19[4-9]0s|vanish|disappear|remember|we (still )?miss|never see again|defunct|nostalg|boomer|forgotten (american |scottish |british )?(brand|compan|store|restaurant|shop|food|toy|car)",
+    "Physics / science explainers": r"physic|quantum|einstein|relativity|\batoms?\b|electron|photon|speed of light|gravity|entropy|space-?time|million years|planck|proton",
+    "Everyday life in the past": r"what (life|winter|it|your life) was (really |actually )?like|how (people|families|they|ordinary|the poor) .*(lived|survived|stayed|kept)|if you were|born in \d|used to|before (electric|refriger|plumb|food stamps)|life in the",
+    "Company / brand history": r"rise and fall|what happened to|bankrupt|\bcompan|\bbrands?\b|went wrong|collapse of|\bceo\b",
 }
 
 
@@ -103,6 +116,8 @@ def fmt(n):
 
 
 # ------------------------------------------------------------------ load
+ROUND = {r["keyword"]: int(r.get("round") or 1) for r in csv.DictReader(
+    open(os.path.join(DATA, "keywords.csv"), encoding="utf-8"))}
 channels = []
 for line in open(os.path.join(DATA, "channels_raw.jsonl"), encoding="utf-8"):
     c = json.loads(line)
@@ -128,6 +143,7 @@ for line in open(os.path.join(DATA, "channels_raw.jsonl"), encoding="utf-8"):
                      "views_source": src, "age_days": age, "age_hi": hi, "published": pub,
                      "length_s": v["length_s"]})
     c["v"] = vids
+    c["round"] = ROUND.get(c["found_keyword"], 1)
     c["long"] = [v for v in vids if (v["length_s"] or 0) > LONG]
     created = rss.get("channel_created")
     c["created"] = created[:10] if created else None
@@ -148,6 +164,12 @@ for line in open(os.path.join(DATA, "channels_raw.jsonl"), encoding="utf-8"):
     rx = TOPIC.get(c["niche"])
     c["topic_share"] = (sum(bool(re.search(rx, v["title"], re.I)) for v in vids) / len(vids)) if rx and vids else 0
     c["on_topic"] = c["topic_share"] >= 0.30
+    c["lane"] = None
+    if vids:
+        shares = {ln: sum(bool(re.search(rx, v["title"], re.I)) for v in vids) / len(vids) for ln, rx in LANES.items()}
+        best = max(shares, key=shares.get)
+        if shares[best] >= 0.30:
+            c["lane"] = best
     channels.append(c)
 
 print(f"channels with usable data: {len(channels)}")
@@ -161,7 +183,8 @@ with open(os.path.join(DATA, "channels.csv"), "w", newline="", encoding="utf-8")
                 "first_upload_age_days_if_all_listed", "has_shorts_tab", "median_views_long_videos",
                 "max_views_listed", "sum_views_listed", "median_length_min", "long_videos_last_6mo",
                 "max_views_last_6mo", "other_niches_seen_in", "share_of_titles_on_niche_topic", "on_topic",
-                "uploads_per_week_if_all_listed", "title_template_share", "account_older_than_first_upload_by_1y"])
+                "uploads_per_week_if_all_listed", "title_template_share", "account_older_than_first_upload_by_1y",
+                "content_lane", "sample_round"])
     for c in channels:
         recent = [v for v in c["long"] if v["age_days"] <= SIX_MONTHS]
         allrecent = [v for v in c["v"] if v["age_days"] <= SIX_MONTHS]
@@ -173,7 +196,7 @@ with open(os.path.join(DATA, "channels.csv"), "w", newline="", encoding="utf-8")
                     c["visible_views"], round(c["median_len_min"], 1), len(recent),
                     max((v["views"] for v in allrecent), default=""), ";".join(others),
                     round(c["topic_share"], 2), c["on_topic"],
-                    "" if c["per_week"] is None else round(c["per_week"], 1), round(c["template"], 2), c["restarted"]])
+                    "" if c["per_week"] is None else round(c["per_week"], 1), round(c["template"], 2), c["restarted"], c["lane"] or "", c["round"]])
 
 with open(os.path.join(DATA, "channel_videos.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
@@ -186,16 +209,22 @@ with open(os.path.join(DATA, "channel_videos.csv"), "w", newline="", encoding="u
                         v["views_source"], v["age_days"], v["published"], v["length_s"]])
 
 md = []
-niches = sorted({c["niche"] for c in channels})
+niches = sorted({c["niche"] for c in channels if c["round"] == 1})
 by = defaultdict(list)       # every channel found under the niche
 by_core = defaultdict(list)  # only channels whose own titles are on the niche topic
 for c in channels:
+    if c["round"] != 1:
+        continue  # round 2 deepens the finalist lanes only; keep the cross-niche comparison on round 1
     by[c["niche"]].append(c)
     if c["on_topic"]:
         by_core[c["niche"]].append(c)
 
 # ------------------------------------------------------------------ sample summary
 pages = [json.loads(l) for l in open(os.path.join(DATA, "search_results.jsonl"), encoding="utf-8")]
+r1 = [c for c in channels if c["round"] == 1]
+md.append(f"- Round 1 (145 keywords, 32 niches): {len(r1)} channels. Round 2 (42 extra keywords in 7 leading "
+          f"lanes): {len(channels) - len(r1)} more channels. Per-niche tables use round 1 only; the content-lane "
+          f"table and Steps 4, 5 (totals) and 7 use both.")
 md.append("## Sample\n")
 md.append(f"- Search pages read: {len(pages)} across {len({p['keyword'] for p in pages})} keywords "
           f"and {len({p['niche'] for p in pages})} niches")
@@ -430,7 +459,13 @@ for name, n, k, r, lift, (lo, hi) in sorted(rows, key=lambda r: -r[3]):
 md.append("")
 md.append("### Biggest breakouts on small channels, by niche (word for word)\n")
 for n in promising:
-    ts = sorted([t for t in titles if t["niche"] == n and t["breakout"]], key=lambda t: -t["views"])[:15]
+    seen = Counter()
+    ts = []
+    for t in sorted([t for t in titles if t["niche"] == n and t["breakout"]], key=lambda t: -t["views"]):
+        seen[t["channel"]] += 1
+        if seen[t["channel"]] <= 3:  # at most three per channel so one channel cannot fill the list
+            ts.append(t)
+    ts = ts[:15]
     if not ts:
         continue
     md.append(f"**{n}**\n")
@@ -438,6 +473,49 @@ for n in promising:
         md.append(f"- [{t['title']}]({t['video']}) — {t['views']:,} views, {t['ratio']:.0f}x median, "
                   f"[{t['channel']}]({t['link']})")
     md.append("")
+
+# ------------------------------------------------------------------ content lanes
+md.append("## Content lanes (channels grouped by what their own titles are about)\n")
+md.append("A channel is in a lane when 30%+ of its listed titles match the lane's words, wherever it was found. "
+          "Small active, breakout, new, hit and struggling are defined as in Steps 3 and 6.\n")
+md.append("| Lane | Channels | Small active | With 50k+ video | Share | New channels | With a hit | Struggling | Hit share | Median subs per 100 views (n) | Median length of 50k+ videos (min) | Channels behind those 50k+ videos |")
+md.append("|---|---|---|---|---|---|---|---|---|---|---|---|")
+lane_groups = defaultdict(list)
+for c in channels:
+    if c["lane"]:
+        lane_groups[c["lane"]].append(c)
+for ln in LANES:
+    cs = lane_groups.get(ln, [])
+    sm = [c for c in cs if small_active(c)]
+    bo = [c for c in sm if breakout(c)]
+    nw = [c for c in cs if is_new(c)]
+    hit = [c for c in nw if c["max_views"] > 30000]
+    strug = [c for c in nw if c["max_views"] <= 30000 and (med([v["views"] for v in c["v"]]) or 0) < 1000]
+    r = [100 * c["subscribers"] / c["visible_views"] for c in cs
+         if c["all_listed"] and c.get("subscribers") and c["visible_views"] >= 10000]
+    big = [(c["channel_id"], v["length_s"] / 60) for c in cs if (c.get("subscribers") or 10**9) < SMALL
+           for v in c["long"] if v["age_days"] <= SIX_MONTHS and v["views"] >= 50000]
+    rtxt = f"{st.median(r):.2f}" if r else ""
+    btxt = f"{st.median([b[1] for b in big]):.0f}" if big else ""
+    md.append(f"| {ln} | {len(cs)} | {len(sm)} | {len(bo)} | {pct(len(bo), len(sm))} | {len(nw)} | {len(hit)} | "
+              f"{len(strug)} | {pct(len(hit), len(nw))} | {rtxt} ({len(r)}) | {btxt} | {len({b[0] for b in big})} |")
+md.append("")
+ld = ["# Channels by content lane\n"]
+for ln in LANES:
+    cs = sorted(lane_groups.get(ln, []), key=lambda c: (not is_new(c), -(c["max_views"] or 0)))
+    ld.append(f"## {ln} ({len(cs)})\n")
+    ld.append("| Channel | New | First upload (days, upper bound) | Account created | Videos listed | Per week | Subscribers | Median views | Best video views | Template share | Median length (min) | Best title |")
+    ld.append("|---|---|---|---|---|---|---|---|---|---|---|---|")
+    for c in cs:
+        best = max(c["v"], key=lambda v: v["views"])
+        fu = "" if c["first_upload_hi"] is None else round(c["first_upload_hi"])
+        pw = "" if c["per_week"] is None else round(c["per_week"], 1)
+        ld.append(f"| [{c.get('title')}]({c['link']}) | {'yes' if is_new(c) else ''} | {fu} | {c['created']} | "
+                  f"{len(c['v'])} | {pw} | {fmt(c.get('subscribers'))} | {fmt(c['median_views'])} | "
+                  f"{best['views']:,} | {100 * c['template']:.0f}% | {c['median_len_min']:.0f} | "
+                  f"{best['title'][:90].replace('|', '/')} |")
+    ld.append("")
+open(os.path.join(OUT, "channels_by_lane.md"), "w", encoding="utf-8").write("\n".join(ld) + "\n")
 
 # ------------------------------------------------------------------ extra: pace, templates, lengths
 md.append("## Extra. Upload pace, title templates and video length among new channels\n")

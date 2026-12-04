@@ -1,146 +1,188 @@
-niche,keyword
-history_general,forgotten history documentary
-history_general,medieval history explained
-history_general,ancient civilizations documentary
-history_general,what life was like in the 1800s
-history_general,history of everyday life
-history_general,victorian era documentary
-us_places_towns,abandoned towns in america history
-us_places_towns,ghost towns history documentary
-us_places_towns,forgotten places in america
-us_places_towns,why this town was abandoned
-us_places_towns,lost towns under lakes
-us_places_towns,small town america history
-geography,geography explained
-geography,why nobody lives here
-geography,strangest borders explained
-geography,remote islands documentary
-geography,why this country is so empty
-geography,us states geography explained
-great_lakes,great lakes history
-great_lakes,great lakes shipwrecks
-great_lakes,lake superior history
-great_lakes,lake michigan documentary
-great_lakes,great lakes freighters
-maritime,shipwreck documentary
-maritime,ocean liner history
-maritime,maritime history documentary
-maritime,cargo ships explained
-maritime,lighthouse history
-maritime,naval history documentary
-railroads,railroad history documentary
-railroads,abandoned railroads
-railroads,steam locomotive history
-railroads,lost railways history
-railroads,train stations history
-roads_infrastructure,interstate highway history
-roads_infrastructure,abandoned highway history
-roads_infrastructure,bridge history documentary
-roads_infrastructure,tunnel construction history
-roads_infrastructure,infrastructure explained
-roads_infrastructure,dam history documentary
-canals_rivers,canal history documentary
-canals_rivers,erie canal history
-canals_rivers,mississippi river history
-canals_rivers,river history documentary
-old_trades_machines,old trades that disappeared
-old_trades_machines,forgotten jobs history
-old_trades_machines,vintage machines history
-old_trades_machines,how things were made in the past
-old_trades_machines,old tools explained
-old_trades_machines,how people survived winter history
-industry_mining,mining history documentary
-industry_mining,abandoned mines history
-industry_mining,steel industry history
-industry_mining,coal town history
-industry_mining,oil boom history
-industry_mining,logging history documentary
-industry_mining,factory history documentary
-disasters,engineering disasters documentary
-disasters,disaster documentary
-disasters,bridge collapse explained
-disasters,dam failure documentary
-engineering,engineering explained
-engineering,megaprojects documentary
-engineering,how it was built
-engineering,failed megaprojects
-engineering,ancient engineering explained
-nostalgia,things that disappeared from america
-nostalgia,1970s life in america
-nostalgia,1980s nostalgia
-nostalgia,defunct restaurant chains
-nostalgia,dead malls history
-nostalgia,forgotten brands history
-nostalgia,old stores that no longer exist
-science,science documentary
-science,physics explained
-science,geology documentary
-science,earth history documentary
-science,ocean science documentary
-space,space documentary
-space,universe documentary
-space,nasa mission history
-space,planets explained
-aviation,aviation history documentary
-aviation,aircraft history
-aviation,airline history
-aviation,abandoned airports
-military_history,ww2 documentary
-military_history,cold war documentary
-military_history,forgotten battles history
-military_history,military history explained
-cars_trucks,car history documentary
-cars_trucks,forgotten car brands
-cars_trucks,truck history
-cities_architecture,city history documentary
-cities_architecture,why american cities
-cities_architecture,skyscraper history
-cities_architecture,lost architecture
-cities_architecture,urban planning explained
-farming_rural,farming history
-farming_rural,tractor history
-farming_rural,how pioneers survived
-farming_rural,homestead history
-old_west_frontier,old west history
-old_west_frontier,frontier life history
-old_west_frontier,gold rush history
-old_west_frontier,native american history documentary
-business_history,company history documentary
-business_history,rise and fall of company
-business_history,business history explained
-business_history,why did this company fail
-nature_weather,volcano documentary
-nature_weather,storm history documentary
-nature_weather,national parks history
-nature_weather,natural wonders explained
-archaeology,archaeology documentary
-archaeology,lost civilizations documentary
-archaeology,ancient ruins explained
-energy_power,power plant history
-energy_power,nuclear history documentary
-energy_power,electric grid explained
-food_history,food history documentary
-food_history,what people ate in the past
-sleep_history,boring history for sleep
-sleep_history,history to fall asleep to
-us_regions,appalachia history
-us_regions,rust belt history
-us_regions,alaska history documentary
-us_regions,texas history documentary
-us_regions,michigan history
-us_regions,new england history
-us_regions,ohio history documentary
-canada_uk_aus,canada history documentary
-canada_uk_aus,british history documentary
-canada_uk_aus,australian history documentary
-canada_uk_aus,abandoned britain
-canada_uk_aus,lost london history
-true_crime,true crime documentary
-true_crime,cold case documentary
-true_crime,unsolved mysteries documentary
-finance,personal finance explained
-finance,investing for beginners
-finance,stock market explained
-ai_tools,ai tools tutorial
-ai_tools,chatgpt tutorial
-ai_tools,best ai tools
+niche,keyword,round
+history_general,forgotten history documentary,1
+history_general,medieval history explained,1
+history_general,ancient civilizations documentary,1
+history_general,what life was like in the 1800s,1
+history_general,history of everyday life,1
+history_general,victorian era documentary,1
+us_places_towns,abandoned towns in america history,1
+us_places_towns,ghost towns history documentary,1
+us_places_towns,forgotten places in america,1
+us_places_towns,why this town was abandoned,1
+us_places_towns,lost towns under lakes,1
+us_places_towns,small town america history,1
+geography,geography explained,1
+geography,why nobody lives here,1
+geography,strangest borders explained,1
+geography,remote islands documentary,1
+geography,why this country is so empty,1
+geography,us states geography explained,1
+great_lakes,great lakes history,1
+great_lakes,great lakes shipwrecks,1
+great_lakes,lake superior history,1
+great_lakes,lake michigan documentary,1
+great_lakes,great lakes freighters,1
+maritime,shipwreck documentary,1
+maritime,ocean liner history,1
+maritime,maritime history documentary,1
+maritime,cargo ships explained,1
+maritime,lighthouse history,1
+maritime,naval history documentary,1
+railroads,railroad history documentary,1
+railroads,abandoned railroads,1
+railroads,steam locomotive history,1
+railroads,lost railways history,1
+railroads,train stations history,1
+roads_infrastructure,interstate highway history,1
+roads_infrastructure,abandoned highway history,1
+roads_infrastructure,bridge history documentary,1
+roads_infrastructure,tunnel construction history,1
+roads_infrastructure,infrastructure explained,1
+roads_infrastructure,dam history documentary,1
+canals_rivers,canal history documentary,1
+canals_rivers,erie canal history,1
+canals_rivers,mississippi river history,1
+canals_rivers,river history documentary,1
+old_trades_machines,old trades that disappeared,1
+old_trades_machines,forgotten jobs history,1
+old_trades_machines,vintage machines history,1
+old_trades_machines,how things were made in the past,1
+old_trades_machines,old tools explained,1
+old_trades_machines,how people survived winter history,1
+industry_mining,mining history documentary,1
+industry_mining,abandoned mines history,1
+industry_mining,steel industry history,1
+industry_mining,coal town history,1
+industry_mining,oil boom history,1
+industry_mining,logging history documentary,1
+industry_mining,factory history documentary,1
+disasters,engineering disasters documentary,1
+disasters,disaster documentary,1
+disasters,bridge collapse explained,1
+disasters,dam failure documentary,1
+engineering,engineering explained,1
+engineering,megaprojects documentary,1
+engineering,how it was built,1
+engineering,failed megaprojects,1
+engineering,ancient engineering explained,1
+nostalgia,things that disappeared from america,1
+nostalgia,1970s life in america,1
+nostalgia,1980s nostalgia,1
+nostalgia,defunct restaurant chains,1
+nostalgia,dead malls history,1
+nostalgia,forgotten brands history,1
+nostalgia,old stores that no longer exist,1
+science,science documentary,1
+science,physics explained,1
+science,geology documentary,1
+science,earth history documentary,1
+science,ocean science documentary,1
+space,space documentary,1
+space,universe documentary,1
+space,nasa mission history,1
+space,planets explained,1
+aviation,aviation history documentary,1
+aviation,aircraft history,1
+aviation,airline history,1
+aviation,abandoned airports,1
+military_history,ww2 documentary,1
+military_history,cold war documentary,1
+military_history,forgotten battles history,1
+military_history,military history explained,1
+cars_trucks,car history documentary,1
+cars_trucks,forgotten car brands,1
+cars_trucks,truck history,1
+cities_architecture,city history documentary,1
+cities_architecture,why american cities,1
+cities_architecture,skyscraper history,1
+cities_architecture,lost architecture,1
+cities_architecture,urban planning explained,1
+farming_rural,farming history,1
+farming_rural,tractor history,1
+farming_rural,how pioneers survived,1
+farming_rural,homestead history,1
+old_west_frontier,old west history,1
+old_west_frontier,frontier life history,1
+old_west_frontier,gold rush history,1
+old_west_frontier,native american history documentary,1
+business_history,company history documentary,1
+business_history,rise and fall of company,1
+business_history,business history explained,1
+business_history,why did this company fail,1
+nature_weather,volcano documentary,1
+nature_weather,storm history documentary,1
+nature_weather,national parks history,1
+nature_weather,natural wonders explained,1
+archaeology,archaeology documentary,1
+archaeology,lost civilizations documentary,1
+archaeology,ancient ruins explained,1
+energy_power,power plant history,1
+energy_power,nuclear history documentary,1
+energy_power,electric grid explained,1
+food_history,food history documentary,1
+food_history,what people ate in the past,1
+sleep_history,boring history for sleep,1
+sleep_history,history to fall asleep to,1
+us_regions,appalachia history,1
+us_regions,rust belt history,1
+us_regions,alaska history documentary,1
+us_regions,texas history documentary,1
+us_regions,michigan history,1
+us_regions,new england history,1
+us_regions,ohio history documentary,1
+canada_uk_aus,canada history documentary,1
+canada_uk_aus,british history documentary,1
+canada_uk_aus,australian history documentary,1
+canada_uk_aus,abandoned britain,1
+canada_uk_aus,lost london history,1
+true_crime,true crime documentary,1
+true_crime,cold case documentary,1
+true_crime,unsolved mysteries documentary,1
+finance,personal finance explained,1
+finance,investing for beginners,1
+finance,stock market explained,1
+ai_tools,ai tools tutorial,1
+ai_tools,chatgpt tutorial,1
+ai_tools,best ai tools,1
+military_history,ww2 history explained,2
+military_history,entire history of war,2
+military_history,battle explained day by day,2
+military_history,vietnam war documentary,2
+military_history,american civil war documentary,2
+military_history,world war 1 documentary,2
+science,physics explained simply,2
+science,quantum physics documentary,2
+science,how the universe works explained,2
+science,einstein relativity explained,2
+science,what happens inside an atom,2
+science,chemistry explained,2
+nostalgia,things that vanished from america,2
+nostalgia,what happened to restaurant chains,2
+nostalgia,1960s life in america,2
+nostalgia,companies that disappeared,2
+nostalgia,things boomers remember,2
+nostalgia,life in the 1950s america,2
+great_lakes,edmund fitzgerald documentary,2
+great_lakes,lake erie history,2
+great_lakes,lake huron shipwreck,2
+great_lakes,mackinac bridge history,2
+great_lakes,great lakes storm history,2
+great_lakes,what is at the bottom of lake superior,2
+railroads,abandoned railroad america history,2
+railroads,pennsylvania railroad history,2
+railroads,union pacific history,2
+railroads,british railway history documentary,2
+railroads,locomotive explained,2
+railroads,railroad towns history,2
+everyday_life,what life was really like history,2
+everyday_life,how ordinary people lived history,2
+everyday_life,life in the great depression,2
+everyday_life,how people lived in the middle ages,2
+everyday_life,daily life in the 1900s,2
+everyday_life,how families survived history,2
+business_history,entire history of company,2
+business_history,what happened to brand,2
+business_history,rise and fall documentary,2
+business_history,history of american brands,2
+business_history,why it failed company,2
+business_history,forgotten american companies,2

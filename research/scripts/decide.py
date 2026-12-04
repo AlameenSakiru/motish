@@ -321,3 +321,42 @@ for t in sorted(T, key=lambda t: -t["views"]):
 with open(os.path.join(BASE, "out", "decision_tables.md"), "a", encoding="utf-8") as fh:
     fh.write("\n".join(out) + "\n")
 print(len(out), "more lines (military sections)")
+
+
+# ------------------------------------------------------------------ the first four videos
+def first_hit(c, th):
+    """Position (1 = first upload) of the first video that now has th views or more."""
+    idx = list(enumerate(c["v"]))
+    idx.sort(key=lambda t: (-(f(t[1]["upload_age_days"]) or 0), -t[0]))  # oldest first
+    for i, (_, x) in enumerate(idx, 1):
+        if (f(x["views"]) or 0) >= th:
+            return i
+    return None
+
+
+e4 = [c for c in new if c["all_long_videos_listed"] == "True" and c["n_videos"] >= 4]
+groups4 = [("All new accounts", e4),
+           ("Military (30% or more war titles)", [c for c in e4 if c in mil_new]),
+           ("Military, median video 15 minutes or more", [c for c in e4 if c in mil_new and c["len"] >= 15]),
+           ("Military, median video 15 to 25 minutes", [c for c in e4 if c in mil_new and 15 <= c["len"] < 25])]
+o4 = ["\n## 10. The first four videos: how often one of them has a hit\n",
+      f"New accounts with every video listed and at least 4 videos ({len(e4)} accounts). Views are today's views, "
+      "so a first video that only took off after a later one did still counts.\n",
+      "| Group | Accounts | 10,000+ video in the first 4 | 95% interval | 50,000+ video in the first 4 | 95% interval | 10,000+ on the very first video |",
+      "|---|---|---|---|---|---|---|"]
+for name, g in groups4:
+    k10 = sum(1 for c in g if (first_hit(c, 10000) or 99) <= 4)
+    k50 = sum(1 for c in g if (first_hit(c, 50000) or 99) <= 4)
+    k1 = sum(1 for c in g if first_hit(c, 10000) == 1)
+    a, b = wilson(k10, len(g)); a2, b2 = wilson(k50, len(g))
+    o4.append(f"| {name} | {len(g)} | {share(k10, len(g))} | {a:.0%}–{b:.0%} | {share(k50, len(g))} | {a2:.0%}–{b2:.0%} | {share(k1, len(g))} |")
+o4 += ["\n**What the first four videos say about the rest:**\n",
+       "| Group | 10,000+ video in the first 4? | Accounts | Reached 1,000 subscribers |", "|---|---|---|---|"]
+for name, g in groups4[:2]:
+    yes = [c for c in g if (first_hit(c, 10000) or 99) <= 4]
+    no = [c for c in g if c not in yes]
+    o4.append(f"| {name} | Yes | {len(yes)} | {share(sum(c['sane1k'] for c in yes), len(yes))} |")
+    o4.append(f"| {name} | No | {len(no)} | {share(sum(c['sane1k'] for c in no), len(no))} |")
+with open(os.path.join(BASE, "out", "decision_tables.md"), "a", encoding="utf-8") as fh:
+    fh.write("\n".join(o4) + "\n")
+print(len(o4), "more lines (first four videos)")

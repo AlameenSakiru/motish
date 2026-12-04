@@ -379,3 +379,23 @@ The 12 that reached 1,000 subscribers: median account age 44 days, median 16 vid
 - [Why Japan Underestimated Americans During WWII](https://www.youtube.com/watch?v=SurtvpTI68k) — 126,000 views, 77 min, 16x median, [WWII: Untold Stories](https://www.youtube.com/channel/UCc0wu1kDnKVP8ag8qJwJXHg)
 - [How Sherman Spent His Final Years — The Battles He Faced After the Civil War](https://www.youtube.com/watch?v=EzU5kA04D6I) — 114,407 views, 12 min, 4x median, [The Civil War Archive](https://www.youtube.com/channel/UCDHByN_U4H-XdfU4GHcZToA)
 - [The War in Afghanistan Explained in 17 Minutes](https://www.youtube.com/watch?v=WZSGmI1m-GI) — 111,055 views, 18 min, 5x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
+
+## 10. The first four videos: how often one of them has a hit
+
+New accounts with every video listed and at least 4 videos (394 accounts). Views are today's views, so a first video that only took off after a later one did still counts.
+
+| Group | Accounts | 10,000+ video in the first 4 | 95% interval | 50,000+ video in the first 4 | 95% interval | 10,000+ on the very first video |
+|---|---|---|---|---|---|---|
+| All new accounts | 394 | 90 (23%) | 19%–27% | 54 (14%) | 11%–17% | 45 (11%) |
+| Military (30% or more war titles) | 32 | 12 (38%) | 23%–55% | 7 (22%) | 11%–39% | 5 (16%) |
+| Military, median video 15 minutes or more | 25 | 11 (44%) | 27%–63% | 6 (24%) | 11%–43% | 5 (20%) |
+| Military, median video 15 to 25 minutes | 10 | 6 (60%) | 31%–83% | 4 (40%) | 17%–69% | 3 (30%) |
+
+**What the first four videos say about the rest:**
+
+| Group | 10,000+ video in the first 4? | Accounts | Reached 1,000 subscribers |
+|---|---|---|---|
+| All new accounts | Yes | 90 | 47 (52%) |
+| All new accounts | No | 304 | 6 (2%) |
+| Military (30% or more war titles) | Yes | 12 | 9 (75%) |
+| Military (30% or more war titles) | No | 20 | 2 (10%) |

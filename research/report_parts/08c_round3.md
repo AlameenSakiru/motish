@@ -56,6 +56,17 @@ The same families split by length:
 
 - **Military history leads for a fast start:** 6 of 19 accounts aged 15 to 45 days already had 1,000 subscribers, against 29 of 255 overall.
 
+### The first four videos
+
+Here a hit is a video that now has 10,000 views or more (or 50,000).
+
+{{DT:10.}}
+
+- **About 4 in 10 new military accounts have a 10,000+ video among their first four** (12 of 32), and about 2 in 10 a 50,000+ one (7 of 32). For all new accounts it is 23% and 14%.
+- **These are ceilings, not your odds.** Every account here had already ranked in search, and a first video that grew later counts as an early hit. The real chance is lower and I cannot measure by how much.
+- **The first four videos predict the rest strongly.** Without a 10,000+ video in the first four, 6 of 304 accounts reached 1,000 subscribers (2 of 20 in military). With one, 47 of 90 did (9 of 12 in military).
+- The 15 to 25 minute military row rests on 10 accounts; treat it as a hint only.
+
 ### Inside military history
 
 {{DT:7.}}

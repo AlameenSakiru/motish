@@ -91,6 +91,9 @@ I kept D-Day and Inchon in the list because a decision angle differs from the su
 - **Before launch:** finish four videos so the first week does not depend on production speed.
 - **Publish every 2 days:** days 1, 3, 5, 7, 9, 11 and 13 give seven videos in 14 days and ten by day 19.
 - **Expect a quiet start.** No account in the sample had 1,000 subscribers within 14 days. Among accounts 15 to 45 days old, 48% still have under 1,000 total views.
-- **The yardstick:** a 15 to 25 minute military video on a small channel has a median of 1,839 views. The 12 winners have a median of 9,624 views per video. If none of your first ten passes about 2,000 views within two weeks of upload, you are below the lane's median: change the titles, thumbnails and first minute before making more. If one passes 50,000, make the next three as close to it as you can.
-- **Do not judge before video 10.** That threshold is my judgment from the table above, not a tested rule.
+- **The yardstick:** a 15 to 25 minute military video on a small channel has a median of 1,839 views. The 12 winners have a median of 9,624 views per video.
+- **Video 4 is the first real checkpoint.** Of new military accounts, 12 of 32 have a 10,000+ video among their first four, and 9 of those 12 reached 1,000 subscribers. Of the 20 without one, 2 did. So if nothing in your first four passes 10,000 views, the odds have dropped sharply: change the titles, thumbnails and first minute straight away rather than making six more of the same.
+- **Video 10 is the second.** The two military accounts that recovered got their first 10,000+ video at video 6 and video 7. If nothing has passed 10,000 by video 10, the format is not working; change the device, or move to the second choice.
+- **If one passes 50,000,** make the next three as close to it as you can.
+- These checkpoints come from 32 accounts and from today's views, so they are a guide, not a rule.
 - **Apply for monetization as soon as you qualify,** and before 1 February 2027, when the watch-hour requirement for new applicants doubles to 8,000.

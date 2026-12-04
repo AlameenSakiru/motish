@@ -687,6 +687,33 @@ The same families split by length:
 
 - **Military history leads for a fast start:** 6 of 19 accounts aged 15 to 45 days already had 1,000 subscribers, against 29 of 255 overall.
 
+### The first four videos
+
+Here a hit is a video that now has 10,000 views or more (or 50,000).
+
+New accounts with every video listed and at least 4 videos (394 accounts). Views are today's views, so a first video that only took off after a later one did still counts.
+
+| Group | Accounts | 10,000+ video in the first 4 | 95% interval | 50,000+ video in the first 4 | 95% interval | 10,000+ on the very first video |
+|---|---|---|---|---|---|---|
+| All new accounts | 394 | 90 (23%) | 19%–27% | 54 (14%) | 11%–17% | 45 (11%) |
+| Military (30% or more war titles) | 32 | 12 (38%) | 23%–55% | 7 (22%) | 11%–39% | 5 (16%) |
+| Military, median video 15 minutes or more | 25 | 11 (44%) | 27%–63% | 6 (24%) | 11%–43% | 5 (20%) |
+| Military, median video 15 to 25 minutes | 10 | 6 (60%) | 31%–83% | 4 (40%) | 17%–69% | 3 (30%) |
+
+**What the first four videos say about the rest:**
+
+| Group | 10,000+ video in the first 4? | Accounts | Reached 1,000 subscribers |
+|---|---|---|---|
+| All new accounts | Yes | 90 | 47 (52%) |
+| All new accounts | No | 304 | 6 (2%) |
+| Military (30% or more war titles) | Yes | 12 | 9 (75%) |
+| Military (30% or more war titles) | No | 20 | 2 (10%) |
+
+- **About 4 in 10 new military accounts have a 10,000+ video among their first four** (12 of 32), and about 2 in 10 a 50,000+ one (7 of 32). For all new accounts it is 23% and 14%.
+- **These are ceilings, not your odds.** Every account here had already ranked in search, and a first video that grew later counts as an early hit. The real chance is lower and I cannot measure by how much.
+- **The first four videos predict the rest strongly.** Without a 10,000+ video in the first four, 6 of 304 accounts reached 1,000 subscribers (2 of 20 in military). With one, 47 of 90 did (9 of 12 in military).
+- The 15 to 25 minute military row rests on 10 accounts; treat it as a hint only.
+
 ### Inside military history
 
 47 new accounts; 12 reached 1,000 subscribers. (7 of them sit in another family in table 2 because another topic is stronger.)
@@ -1011,8 +1038,11 @@ I kept D-Day and Inchon in the list because a decision angle differs from the su
 - **Before launch:** finish four videos so the first week does not depend on production speed.
 - **Publish every 2 days:** days 1, 3, 5, 7, 9, 11 and 13 give seven videos in 14 days and ten by day 19.
 - **Expect a quiet start.** No account in the sample had 1,000 subscribers within 14 days. Among accounts 15 to 45 days old, 48% still have under 1,000 total views.
-- **The yardstick:** a 15 to 25 minute military video on a small channel has a median of 1,839 views. The 12 winners have a median of 9,624 views per video. If none of your first ten passes about 2,000 views within two weeks of upload, you are below the lane's median: change the titles, thumbnails and first minute before making more. If one passes 50,000, make the next three as close to it as you can.
-- **Do not judge before video 10.** That threshold is my judgment from the table above, not a tested rule.
+- **The yardstick:** a 15 to 25 minute military video on a small channel has a median of 1,839 views. The 12 winners have a median of 9,624 views per video.
+- **Video 4 is the first real checkpoint.** Of new military accounts, 12 of 32 have a 10,000+ video among their first four, and 9 of those 12 reached 1,000 subscribers. Of the 20 without one, 2 did. So if nothing in your first four passes 10,000 views, the odds have dropped sharply: change the titles, thumbnails and first minute straight away rather than making six more of the same.
+- **Video 10 is the second.** The two military accounts that recovered got their first 10,000+ video at video 6 and video 7. If nothing has passed 10,000 by video 10, the format is not working; change the device, or move to the second choice.
+- **If one passes 50,000,** make the next three as close to it as you can.
+- These checkpoints come from 32 accounts and from today's views, so they are a guide, not a rule.
 - **Apply for monetization as soon as you qualify,** and before 1 February 2027, when the watch-hour requirement for new applicants doubles to 8,000.
 
 ## What this research cannot tell you
@@ -1032,6 +1062,7 @@ I kept D-Day and Inchon in the list because a decision angle differs from the su
 - **"More videos" is partly survivorship.** Channels that are working keep uploading and channels that are not stop. The link between 20 or more videos and 1,000 subscribers does not prove that uploading more causes it.
 - **Round 3 was aimed.** Its 60 keywords were chosen after seeing rounds 1 and 2, to look harder at the families that led. That makes those families better measured, not fairly sampled against the rest.
 - **Watch hours are an assumption.** The 4,000-hour figures assume 30% of each video is watched. At 20% or 40% the count of qualifying accounts moves by one, but for any single channel the real figure could be far off.
+- **"By video 4" uses today's views.** I cannot see how many views a video had when the fourth one went up. A first video that only grew after a later one took off counts as an early hit, so the first-four shares are too high.
 - **The proposed device is untested.** No channel in the sample runs "command decisions" as its format. The evidence supports its parts (named commanders, 15 to 25 minutes, own format), not the whole.
 - **The video ideas are untested.** They follow the shapes that worked in the sample, but no one can measure a video that does not exist. The historical facts in them are from memory and must be checked against sources before scripting.
 - **Policy enforcement is not predictable from the rules.** The rules are quoted from YouTube's pages; how they are applied to a given AI-voice channel is YouTube's decision, and at least one AI-voice channel was demonetized in error and reinstated in November 2026 (reported by Dexerto; I could not open the article).

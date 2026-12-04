@@ -300,3 +300,38 @@ Search pages in YouTube's default order for videos uploaded in the last month, s
 - [What If America's Super Tank Fought at the Battle of the Bulge?](https://www.youtube.com/watch?v=BqDOCWDhdtM) — 101,429 views, 9 min, 11d ago, Designs of War (1,550 subs, account 3995 days old). *What if / simulation*
 - [Why did Hitler stop his tanks at Dunkirk? (The real reason)](https://www.youtube.com/watch?v=LSMen7UGvhc) — 101,104 views, 8 min, 2w ago, Les Deux Camps (549 subs, account 48 days old). *One decision, order or turning point*
 - [Custer's Trumpeter  Part2 Finally Tells What He Saw at Little Bighorn ](https://www.youtube.com/watch?v=pMJQqJ1H74A) — 100,040 views, 12 min, 1mo ago, Retold History Lines (216 subs, account 230 days old). *Other*
+
+## 6. How fast a winning format fills up: "The real reason X never invaded Y"
+
+397 videos of 8+ minutes in this title pattern uploaded in the last 60 days (340 of them on pages in YouTube's default order, used for the first table).
+
+| Uploaded | Videos | Different channels | Median views | 10,000+ | 100,000+ |
+|---|---|---|---|---|---|
+| In the last 7 days | 96 | 65 | 22 | 3 (3%) | 1 (1%) |
+| 8 to 14 days ago | 153 | 110 | 54 | 19 (12%) | 4 (3%) |
+| 15 to 21 days ago | 39 | 27 | 301 | 13 (33%) | 6 (15%) |
+| 22 to 60 days ago | 52 | 40 | 235 | 14 (27%) | 9 (17%) |
+
+43 subjects (for example Hitler and Sweden) have two or more videos:
+
+| Video | Videos | Median views | 10,000+ | 100,000+ |
+|---|---|---|---|---|
+| The first video on a subject | 43 | 13,090 | 22 (51%) | 16 (37%) |
+| Every later video on the same subject | 259 | 55 | 28 (11%) | 8 (3%) |
+
+Most-copied subjects:
+
+| Subject | Videos | First video | Median of the later ones | Best later one |
+|---|---|---|---|---|
+| Hitler never invaded Turkey | 21 | 714,604 (State Dossiers) | 53 | 370,298 |
+| Hitler never invaded Sweden | 19 | 658,671 (Markets of the Past) | 120 | 22,688 |
+| Japan never invaded Hawaii | 18 | 34,388 (Forgotten Front) | 34 | 386 |
+| Stalin never invaded Yugoslavia | 17 | 2,597 (Borders of Power) | 163 | 14,851 |
+| Napoleon never invaded Britain | 17 | 958 (STROM Vehicle) | 3 | 452 |
+| Hitler never invaded Switzerland | 16 | 2,083,969 (Markets of the Past) | 76 | 127,428 |
+| Hitler never invaded Ireland | 14 | 146,229 (Unbox History) | 426 | 71,563 |
+| Japan never invaded Soviet Union | 14 | 27 (History verified War stories) | 29 | 4,806 |
+| Hitler never invaded Malta | 14 | 7,784 (Who Gets Paid) | 47 | 1,229 |
+| Hitler never invaded Spain | 13 | 337,795 (Markets of the Past) | 330 | 78,963 |
+| America never invaded Canada | 13 | 1,186 (State Dossiers) | 45 | 29,430 |
+| Stalin never invaded Japan | 12 | 203 (Never Crossed) | 19 | 442 |

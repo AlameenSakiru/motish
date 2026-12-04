@@ -220,5 +220,69 @@ md.append("\n## 5. Every hit this month on a new account or small channel\n")
 for v in sorted(ns, key=lambda v: -v["views"]):
     md.append(f"- {link(v)} — {v['views']:,.0f} views, {v['min']:.0f} min, {v['published_text']}, {chdesc(v)}. *{v['angle']}*")
 
+# ---- how fast a winning title format fills up: "The real reason X never invaded Y"
+pp = os.path.join(D, "video1_pairs.jsonl")
+if os.path.exists(pp):
+    RX = r"real reason.{0,70}never|never (invaded|annexed|conquered|attacked)"
+
+    def loadv(paths, sps=None):
+        out = {}
+        for q in paths:
+            for l in open(q, encoding="utf-8"):
+                pg = json.loads(l)
+                if sps and pg.get("sp") and pg["sp"] not in sps:
+                    continue
+                for r in pg["results"]:
+                    if (r["views"] is not None and r["video_id"] and english(r["title"]) and (r["length_s"] or 0) >= 480
+                            and r["age_days"] is not None and r["age_days"] <= 60 and re.search(RX, r["title"], re.I)):
+                        out.setdefault(r["video_id"], r)
+        return out
+    every = loadv([pp, os.path.join(D, "video1_formats.jsonl"), os.path.join(D, "video1_search.jsonl")])
+    dflt = loadv([pp, os.path.join(D, "video1_formats.jsonl")], sps={"month", "year"})
+    md.append('\n## 6. How fast a winning format fills up: "The real reason X never invaded Y"\n')
+    md.append(f"{len(every)} videos of 8+ minutes in this title pattern uploaded in the last 60 days ({len(dflt)} of them on pages in YouTube's default order, used for the first table).\n")
+    md.append("| Uploaded | Videos | Different channels | Median views | 10,000+ | 100,000+ |")
+    md.append("|---|---|---|---|---|---|")
+    for lo, hi, name in [(-1, 7, "In the last 7 days"), (7, 14, "8 to 14 days ago"), (14, 21, "15 to 21 days ago"), (21, 60, "22 to 60 days ago")]:
+        g = [v for v in dflt.values() if lo < v["age_days"] <= hi]
+        if g:
+            md.append(f"| {name} | {len(g)} | {len({v['channel_id'] for v in g})} | {st.median(v['views'] for v in g):,.0f} | "
+                      f"{sum(v['views'] >= 10000 for v in g)} ({sum(v['views'] >= 10000 for v in g) / len(g):.0%}) | "
+                      f"{sum(v['views'] >= HIT for v in g)} ({sum(v['views'] >= HIT for v in g) / len(g):.0%}) |")
+    ACT = r"hitler|germany|nazi|stalin|soviets?|ussr|soviet union|russia|japan|america|united states|u\.?s\.?a?\b|china|mao|britain|napoleon|iran|castro|brezhnev|allies|spain|greece|north korea"
+    ALIAS = {"germany": "hitler", "nazi": "hitler", "soviets": "stalin", "soviet": "stalin", "ussr": "stalin", "soviet union": "stalin",
+             "united states": "america", "us": "america", "usa": "america", "u.s.": "america"}
+
+    def subject(t):
+        m = re.search(r"(?:the )?(" + ACT + r")[^,]{0,25}? never (?:tried to |launched a ground invasion of )?(?:invaded|attacked|annexed|took|retake|conquered|landed on|kept|became part of)"
+                      r"\s+(?:the |all of |mainland |tito's |castro's )?([A-Za-z ]{3,30})", t, re.I)
+        if not m:
+            return None
+        a_ = ALIAS.get(m.group(1).lower(), m.group(1).lower())
+        b_ = re.split(r" in \d| after| from| — | - | again|\(| it ", m.group(2).lower())[0].strip()
+        return a_, {"the soviet union": "soviet union", "great britain": "britain", "hokkaido": "japan"}.get(b_, b_)
+    grp = defaultdict(list)
+    for v in every.values():
+        k = subject(v["title"])
+        if k:
+            grp[k].append(v)
+    first, later = [], []
+    for g in grp.values():
+        g.sort(key=lambda v: (-v["age_days"], -v["views"]))
+        if len(g) >= 2:
+            first.append(g[0])
+            later += g[1:]
+    md.append(f"\n{len(first)} subjects (for example Hitler and Sweden) have two or more videos:\n")
+    md.append("| Video | Videos | Median views | 10,000+ | 100,000+ |")
+    md.append("|---|---|---|---|---|")
+    for name, g in [("The first video on a subject", first), ("Every later video on the same subject", later)]:
+        md.append(f"| {name} | {len(g)} | {st.median(v['views'] for v in g):,.0f} | {sum(v['views'] >= 10000 for v in g)} ({sum(v['views'] >= 10000 for v in g) / len(g):.0%}) | "
+                  f"{sum(v['views'] >= HIT for v in g)} ({sum(v['views'] >= HIT for v in g) / len(g):.0%}) |")
+    md.append("\nMost-copied subjects:\n")
+    md.append("| Subject | Videos | First video | Median of the later ones | Best later one |")
+    md.append("|---|---|---|---|---|")
+    for k, g in sorted(grp.items(), key=lambda t: -len(t[1]))[:12]:
+        md.append(f"| {k[0].title()} never invaded {k[1].title()} | {len(g)} | {g[0]['views']:,} ({g[0]['channel_name']}) | {st.median(v['views'] for v in g[1:]):,.0f} | {max(v['views'] for v in g[1:]):,} |")
+
 open(os.path.join(BASE, "out", "video1_tables.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 print(len(V), "videos;", len(hits), "hits;", Counter(v["kind"] for v in hits))

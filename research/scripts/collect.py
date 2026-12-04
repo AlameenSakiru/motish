@@ -287,7 +287,8 @@ def parse_rss(xml):
 
 
 def phase3(picked):
-    path = os.path.join(DATA, "channels_raw.jsonl")
+    # WORK_DIR lets a long run write outside the repository; copy the file into data/ when it is finished
+    path = os.path.join(os.environ.get("WORK_DIR", DATA), "channels_raw.jsonl")
     done = set()
     if os.path.exists(path):
         for line in open(path, encoding="utf-8"):

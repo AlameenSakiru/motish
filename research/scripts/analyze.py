@@ -59,6 +59,45 @@ def template_share(titles):
     return max(Counter(keys).values()) / len(keys) if keys else 0
 
 
+# Words that mark a title as belonging to the niche its channel was found under. A channel is
+# "on topic" when at least 30% of its listed titles match; off-topic channels (found by a keyword
+# but mostly about something else) are left out of the per-niche tables.
+TOPIC = {
+    "history_general": r"histor|medieval|ancient|victorian|centur|\b1[0-8]\d\d|empire|\bking|queen|roman|life was|peasant|civiliz|middle ages",
+    "us_places_towns": r"town|abandon|village|\bcity|cities|county|places?\b|america",
+    "geography": r"geograph|border|island|countr|\bmap|nobody lives|empty|population|continent|\bstates?\b|desert|mountain",
+    "great_lakes": r"great lakes?|\blakes?\b|superior|freighter|fitzgerald|mackinac|michigan|huron|erie\b|ontario",
+    "maritime": r"ship|wreck|liner|vessel|naval|navy|submarine|lighthouse|titanic|\bsea|ocean|maritime|sail|cargo|\bport|harbor|boat",
+    "railroads": r"rail|locomotive|train|steam|station|depot|subway|tram",
+    "roads_infrastructure": r"highway|interstate|\broads?\b|route|bridge|tunnel|\bdam|infrastructure|freeway|turnpike",
+    "canals_rivers": r"canal|river|mississippi|erie|\block|waterway|flood",
+    "old_trades_machines": r"trade|\bjobs?\b|machine|tool|craft|made|blacksmith|surviv|winter|worker|how (they|people)|used to",
+    "industry_mining": r"\bmin(e|es|ing|er|ers)\b|steel|coal|\boil|logging|lumber|factor|\bmill|industr|plant|\biron|copper|\bgold",
+    "disasters": r"disaster|collaps|fail|explo|catastroph|traged|flood|crash|\bfire|deadl",
+    "engineering": r"engineer|megaproject|built|build|construct|project|structure|skyscraper|bridge|tunnel|\bdam",
+    "nostalgia": r"19[3-9]0s|19[3-9]\d|nostalg|remember|disappear|vanish|defunct|\bmalls?\b|brand|restaurant|store|chain|childhood|retro|boomer|forgotten|miss\b",
+    "science": r"scien|physic|quantum|geolog|earth|ocean|atom|light|gravity|universe|evolution|energy|particle|einstein|time",
+    "space": r"space|universe|nasa|planet|galax|\bstars?\b|moon|mars|apollo|solar|black hole|cosmos|astronaut|telescope",
+    "aviation": r"aviation|aircraft|plane|airline|airport|\bjets?\b|flight|pilot|boeing|airbus|flying|\bair\b",
+    "military_history": r"ww2|wwii|world war|\bwar|battle|army|soldier|military|german|soviet|navy|tank|troops",
+    "cars_trucks": r"\bcars?\b|truck|ford|chev|automobile|engine|motor|pickup|vehicle",
+    "cities_architecture": r"\bcity|cities|skyscraper|architect|building|urban|downtown|mansion|house|tower",
+    "farming_rural": r"farm|tractor|pioneer|homestead|harvest|barn|rural|settler",
+    "old_west_frontier": r"west|frontier|gold rush|native|cowboy|outlaw|indian|pioneer|tribe",
+    "business_history": r"compan|business|brand|rise and fall|bankrupt|fail|\bceo|empire|billion|corporat|collapse",
+    "nature_weather": r"volcano|storm|hurricane|tornado|national park|natur|earthquake|weather|mountain|canyon",
+    "archaeology": r"archaeolog|civiliz|ancient|ruins|lost cit|pyramid|tomb|egypt|maya|excavat|discover",
+    "energy_power": r"power|nuclear|\bgrid|electric|energy|reactor|plant|\bdam",
+    "food_history": r"food|\bate\b|\beat|meal|recipe|dinner|cook|kitchen|diet",
+    "sleep_history": r"sleep|boring|relax|asleep|calm",
+    "us_regions": r"appalachia|rust belt|alaska|texas|michigan|new england|ohio|midwest|pennsylvania|america|\bstates?\b",
+    "canada_uk_aus": r"canad|brit|england|london|\buk\b|austral|scot|wales|ireland|ontario",
+    "true_crime": r"crime|murder|\bcase|killer|unsolved|missing|detective",
+    "finance": r"financ|invest|stock|money|budget|retire|wealth",
+    "ai_tools": r"\bai\b|chatgpt|tool|claude|gemini|prompt",
+}
+
+
 def fmt(n):
     return "" if n is None else f"{n:,.0f}"
 
@@ -106,6 +145,9 @@ for line in open(os.path.join(DATA, "channels_raw.jsonl"), encoding="utf-8"):
     c["visible_views"] = sum(v["views"] for v in vids)
     c["median_len_min"] = (med([v["length_s"] for v in c["long"]]) or 0) / 60
     c["has_shorts"] = "Shorts" in (c.get("tabs") or [])
+    rx = TOPIC.get(c["niche"])
+    c["topic_share"] = (sum(bool(re.search(rx, v["title"], re.I)) for v in vids) / len(vids)) if rx and vids else 0
+    c["on_topic"] = c["topic_share"] >= 0.30
     channels.append(c)
 
 print(f"channels with usable data: {len(channels)}")
@@ -118,7 +160,8 @@ with open(os.path.join(DATA, "channels.csv"), "w", newline="", encoding="utf-8")
                 "channel_created_date", "channel_created_age_days", "oldest_listed_video_age_days",
                 "first_upload_age_days_if_all_listed", "has_shorts_tab", "median_views_long_videos",
                 "max_views_listed", "sum_views_listed", "median_length_min", "long_videos_last_6mo",
-                "max_views_last_6mo", "other_niches_seen_in"])
+                "max_views_last_6mo", "other_niches_seen_in", "share_of_titles_on_niche_topic", "on_topic",
+                "uploads_per_week_if_all_listed", "title_template_share", "account_older_than_first_upload_by_1y"])
     for c in channels:
         recent = [v for v in c["long"] if v["age_days"] <= SIX_MONTHS]
         allrecent = [v for v in c["v"] if v["age_days"] <= SIX_MONTHS]
@@ -128,7 +171,9 @@ with open(os.path.join(DATA, "channels.csv"), "w", newline="", encoding="utf-8")
                     len(c["v"]), c["all_listed"], c["created"], c["created_age"], c["oldest_listed_age"],
                     c["first_upload_age"], c["has_shorts"], c["median_views"], c["max_views"],
                     c["visible_views"], round(c["median_len_min"], 1), len(recent),
-                    max((v["views"] for v in allrecent), default=""), ";".join(others)])
+                    max((v["views"] for v in allrecent), default=""), ";".join(others),
+                    round(c["topic_share"], 2), c["on_topic"],
+                    "" if c["per_week"] is None else round(c["per_week"], 1), round(c["template"], 2), c["restarted"]])
 
 with open(os.path.join(DATA, "channel_videos.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
@@ -142,9 +187,12 @@ with open(os.path.join(DATA, "channel_videos.csv"), "w", newline="", encoding="u
 
 md = []
 niches = sorted({c["niche"] for c in channels})
-by = defaultdict(list)
+by = defaultdict(list)       # every channel found under the niche
+by_core = defaultdict(list)  # only channels whose own titles are on the niche topic
 for c in channels:
     by[c["niche"]].append(c)
+    if c["on_topic"]:
+        by_core[c["niche"]].append(c)
 
 # ------------------------------------------------------------------ sample summary
 pages = [json.loads(l) for l in open(os.path.join(DATA, "search_results.jsonl"), encoding="utf-8")]
@@ -156,6 +204,8 @@ md.append(f"- Channels measured: {len(channels)}; videos recorded: {sum(len(c['v
 subs_known = [c for c in channels if c.get("subscribers") is not None]
 md.append(f"- Channels with a public subscriber count: {len(subs_known)}; "
           f"under 20,000 subscribers: {sum(c['subscribers'] < SMALL for c in subs_known)}")
+md.append(f"- On-topic channels (30%+ of titles match the niche they were found under): "
+          f"{sum(c['on_topic'] for c in channels)}. Steps 3 and 6 are shown for all channels and again for these only.")
 md.append("")
 
 # ------------------------------------------------------------------ search-page demand
@@ -186,23 +236,33 @@ def breakout(c, thr=50000):
 md.append("## Step 3. Where small channels break out\n")
 md.append("Small = under 20,000 subscribers with at least 3 videos over 8 minutes in the last 6 months. "
           "Breakout = at least one video with 50,000+ views in that time. Interval = 95% Wilson interval.\n")
-md.append("| Niche | Channels | 100k+ subs | Small active | With 50k+ video | Share | 95% interval | With 100k+ video |")
-md.append("|---|---|---|---|---|---|---|---|")
-s3 = []
-for n in niches:
-    cs = by[n]
-    sm = [c for c in cs if small_active(c)]
-    bo = [c for c in sm if breakout(c)]
-    bo100 = [c for c in sm if breakout(c, 100000)]
-    big = sum((c.get("subscribers") or 0) >= 100000 for c in cs)
-    s3.append((n, len(cs), big, len(sm), len(bo), len(bo100)))
-for n, tot, big, sm, bo, bo100 in sorted(s3, key=lambda r: -(r[4] / r[3] if r[3] else 0)):
-    lo, hi = wilson(bo, sm)
-    md.append(f"| {n} | {tot} | {big} ({pct(big, tot)}) | {sm} | {bo} | {pct(bo, sm)} | "
-              f"{100 * lo:.0f}-{100 * hi:.0f}% | {bo100} |")
-allsm = sum(r[3] for r in s3); allbo = sum(r[4] for r in s3)
-md.append(f"| **All** | {len(channels)} | | {allsm} | {allbo} | {pct(allbo, allsm)} | | |")
-md.append("")
+
+
+def step3(groups, label):
+    md.append(f"**{label}**\n")
+    md.append("| Niche | Channels | 100k+ subs | Small active | With 50k+ video | Share | 95% interval | With 100k+ video |")
+    md.append("|---|---|---|---|---|---|---|---|")
+    s3 = []
+    for n in niches:
+        cs = groups.get(n, [])
+        sm = [c for c in cs if small_active(c)]
+        if not sm:
+            continue
+        bo = [c for c in sm if breakout(c)]
+        bo100 = [c for c in sm if breakout(c, 100000)]
+        big = sum((c.get("subscribers") or 0) >= 100000 for c in cs)
+        s3.append((n, len(cs), big, len(sm), len(bo), len(bo100)))
+    for n, tot, big, sm, bo, bo100 in sorted(s3, key=lambda r: (-(r[4] / r[3]), -r[3])):
+        lo, hi = wilson(bo, sm)
+        md.append(f"| {n} | {tot} | {big} ({pct(big, tot)}) | {sm} | {bo} | {pct(bo, sm)} | "
+                  f"{100 * lo:.0f}-{100 * hi:.0f}% | {bo100} |")
+    allsm = sum(r[3] for r in s3); allbo = sum(r[4] for r in s3)
+    md.append(f"| **All** | {sum(r[1] for r in s3)} | | {allsm} | {allbo} | {pct(allbo, allsm)} | | |")
+    md.append("")
+
+
+step3(by, "All channels found under each niche")
+step3(by_core, "On-topic channels only (30%+ of their titles match the niche)")
 
 
 # ------------------------------------------------------------------ Step 4 / 6 helpers
@@ -285,19 +345,29 @@ if newr:
 md.append("## Step 6. How crowded each lane is right now\n")
 md.append("New channel = first listed upload at most 92 days ago, 30 or fewer videos, all visible. "
           "Hit = a video over 30,000 views. Struggling = no hit and median video under 1,000 views.\n")
-md.append("| Niche | New channels | With a hit | Struggling | In between | Hit share | Struggling share |")
-md.append("|---|---|---|---|---|---|---|")
-s6 = []
-for n in niches:
-    cs = [c for c in by[n] if is_new(c)]
-    hit = [c for c in cs if c["max_views"] > 30000]
-    strug = [c for c in cs if c["max_views"] <= 30000 and (med([v["views"] for v in c["v"]]) or 0) < 1000]
-    s6.append((n, len(cs), len(hit), len(strug)))
-for n, k, h, s in sorted(s6, key=lambda r: -(r[2] / r[1] if r[1] else 0)):
-    md.append(f"| {n} | {k} | {h} | {s} | {k - h - s} | {pct(h, k)} | {pct(s, k)} |")
-k = sum(r[1] for r in s6); h = sum(r[2] for r in s6); s = sum(r[3] for r in s6)
-md.append(f"| **All** | {k} | {h} | {s} | {k - h - s} | {pct(h, k)} | {pct(s, k)} |")
-md.append("")
+
+
+def step6(groups, label):
+    md.append(f"**{label}**\n")
+    md.append("| Niche | New channels | With a hit | Struggling | In between | Hit share | Struggling share |")
+    md.append("|---|---|---|---|---|---|---|")
+    s6 = []
+    for n in niches:
+        cs = [c for c in groups.get(n, []) if is_new(c)]
+        if not cs:
+            continue
+        hit = [c for c in cs if c["max_views"] > 30000]
+        strug = [c for c in cs if c["max_views"] <= 30000 and (med([v["views"] for v in c["v"]]) or 0) < 1000]
+        s6.append((n, len(cs), len(hit), len(strug)))
+    for n, k, h, s_ in sorted(s6, key=lambda r: (-(r[2] / r[1]), -r[1])):
+        md.append(f"| {n} | {k} | {h} | {s_} | {k - h - s_} | {pct(h, k)} | {pct(s_, k)} |")
+    k = sum(r[1] for r in s6); h = sum(r[2] for r in s6); s_ = sum(r[3] for r in s6)
+    md.append(f"| **All** | {k} | {h} | {s_} | {k - h - s_} | {pct(h, k)} | {pct(s_, k)} |")
+    md.append("")
+
+
+step6(by, "All channels found under each niche")
+step6(by_core, "On-topic channels only")
 
 # ------------------------------------------------------------------ Step 7
 promising = sys.argv[1].split(",") if len(sys.argv) > 1 else niches
@@ -317,7 +387,7 @@ FEATURES = {
     "number in title": r"\b\d+\b",
     "America / American / US": r"\b(america|american|u\.?s\.?a?|united states)\b",
 }
-small_ch = [c for c in channels if c["niche"] in promising and c.get("subscribers") is not None
+small_ch = [c for c in channels if c["on_topic"] and c["niche"] in promising and c.get("subscribers") is not None
             and c["subscribers"] < SMALL and len(c["long"]) >= 5]
 titles = []
 for c in small_ch:

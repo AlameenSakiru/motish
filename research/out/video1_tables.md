@@ -125,7 +125,7 @@ Search pages in YouTube's default order for videos uploaded in the last month, s
 | [Still Inside](https://www.youtube.com/channel/UC8kCQ7F8KwX1R2wMYZkzjYw) | 1,930 | 35 | 1 | [They Tore Down a Building on Tarawa After 75 Years — 30 Marines Were Still Under It](https://www.youtube.com/watch?v=W1-_j9Fu0WQ) | 216,283 | 16 | What remains today (wrecks, sites, remains, closed islands) |
 | [Logistics of Victory](https://www.youtube.com/channel/UCX464G6-BkK9RhfW-9oro6Q) | 1,180 | 43 | 1 | [How 175 Fletcher-Class Destroyers Were Built, and Why They Became the Pacific's Workhorse](https://www.youtube.com/watch?v=2NjGvJLPXqI) | 207,662 | 20 | Other |
 | [Both Wars](https://www.youtube.com/channel/UC4ezgkhZQugcvDVrw-khT2Q) | 1,150 | 42 | 2 | [Why Didn't Britain Just Make Peace With Hitler?](https://www.youtube.com/watch?v=pC0YZWvorHQ) | 205,829 | 14 | One decision, order or turning point |
-| [InsideWorldWarTwo](https://www.youtube.com/channel/UCzG5opghptFgBPxyTDLys9g) | 8,550 | 115 | 2 | [Iwo Jima in Color: Rare Footage Filmed by the Marines](https://www.youtube.com/watch?v=op3Ld8fauGw) | 202,553 | 46 | Real colour or rare footage |
+| [InsideWorldWarTwo](https://www.youtube.com/channel/UCzG5opghptFgBPxyTDLys9g) | 8,620 | 116 | 2 | [Iwo Jima in Color: Rare Footage Filmed by the Marines](https://www.youtube.com/watch?v=op3Ld8fauGw) | 202,553 | 46 | Real colour or rare footage |
 | [Archive in Minutes](https://www.youtube.com/channel/UCFp0Rk-ad8JD78Qw9nEJ29w) | 28,800 | 65 | 1 | [The ENTIRE History of the Third Reich in 16 Minutes](https://www.youtube.com/watch?v=g9Pkf2xxJm8) | 198,212 | 16 | Whole story in N minutes / day by day / explained |
 | [WW2 CLUB](https://www.youtube.com/channel/UC1RUlIS7fglyzjRub-wqa5w) | 1,430 | 61 | 1 | [German POWs Reached Illinois at 11 PM in a Thunderstorm. Nobody Believed What Was Behind the Gate.](https://www.youtube.com/watch?v=zr-LN8O5S5E) | 192,076 | 9 | Prisoner-of-war stories set in America |
 | [Battle Hypothesis](https://www.youtube.com/channel/UCfSAikJVOhD4bfoaOWnrtlw) | 291 | 8 | 1 | [What If 25 Maus Tanks Defended Berlin?](https://www.youtube.com/watch?v=Fuv5A6Pqquk) | 191,017 | 12 | What if / simulation |
@@ -238,7 +238,7 @@ Search pages in YouTube's default order for videos uploaded in the last month, s
 - [Bloodiest Battle You've Never Heard Of: Yeghevard 1735 - Napoleon of Iran](https://www.youtube.com/watch?v=hodNfeOgEg8) — 204,582 views, 17 min, 3w ago, THE WAY OF WAR (2,500 subs, account 339 days old). *Other*
 - [Why Roosevelt Fired Admiral Kimmel — The Commander Blamed for Pearl Harbor](https://www.youtube.com/watch?v=CuCweh2mm48) — 203,607 views, 29 min, 3w ago, War Command Files (1,170 subs, account 3191 days old). *One decision, order or turning point*
 - [What Happened to Erwin Rommel's Family After WW2?](https://www.youtube.com/watch?v=bKX4zPLt1Vg) — 203,576 views, 20 min, 3w ago, History Hits Different (1,350 subs, account 7513 days old). *Other*
-- [Iwo Jima in Color: Rare Footage Filmed by the Marines](https://www.youtube.com/watch?v=op3Ld8fauGw) — 202,553 views, 46 min, 3w ago, InsideWorldWarTwo (8,550 subs, account 115 days old). *Real colour or rare footage*
+- [Iwo Jima in Color: Rare Footage Filmed by the Marines](https://www.youtube.com/watch?v=op3Ld8fauGw) — 202,553 views, 46 min, 3w ago, InsideWorldWarTwo (8,620 subs, account 116 days old). *Real colour or rare footage*
 - [The ENTIRE History of the Third Reich in 16 Minutes](https://www.youtube.com/watch?v=g9Pkf2xxJm8) — 198,212 views, 16 min, 4w ago, Archive in Minutes (28,800 subs, account 65 days old). *Whole story in N minutes / day by day / explained*
 - [11 Things That Happened to Every German Soldier Who Came Home 10 Years After WWII](https://www.youtube.com/watch?v=X5IUvbyu_wc) — 197,215 views, 18 min, 9d ago, History Hangover (17,500 subs, account 486 days old). *Numbered list*
 - [German POWs Reached Illinois at 11 PM in a Thunderstorm. Nobody Believed What Was Behind the Gate.](https://www.youtube.com/watch?v=zr-LN8O5S5E) — 192,076 views, 9 min, 3w ago, WW2 CLUB (1,430 subs, account 61 days old). *Prisoner-of-war stories set in America*
@@ -275,7 +275,7 @@ Search pages in YouTube's default order for videos uploaded in the last month, s
 - [Why the Japanese Let the Americans Escape in the Biggest Naval Battle in History](https://www.youtube.com/watch?v=-NwQG1cKwBY) — 134,009 views, 49 min, 13d ago, The Far Front (3,390 subs, account 2085 days old). *One decision, order or turning point*
 - [German Boy POWs Expected a Firing Squad. Then America Shipped Them Across the Sea.](https://www.youtube.com/watch?v=8gBzlWzUktY) — 132,597 views, 15 min, 3w ago, Captive Witness (1,590 subs, account 5112 days old). *Prisoner-of-war stories set in America*
 - [How Every Country Teaches the American Civil War](https://www.youtube.com/watch?v=PXxJwAfk354) — 129,981 views, 17 min, 3w ago, History Miscalculated (4,550 subs, account 70 days old). *Other*
-- [Okinawa 1945: 82 Days of the Pacific War's Bloodiest Battle in Color](https://www.youtube.com/watch?v=wcgwSwwFXA8) — 127,733 views, 46 min, 3w ago, InsideWorldWarTwo (8,550 subs, account 115 days old). *Real colour or rare footage*
+- [Okinawa 1945: 82 Days of the Pacific War's Bloodiest Battle in Color](https://www.youtube.com/watch?v=wcgwSwwFXA8) — 127,733 views, 46 min, 3w ago, InsideWorldWarTwo (8,620 subs, account 116 days old). *Real colour or rare footage*
 - [How the Most Feared Submarine of WWII Actually Worked](https://www.youtube.com/watch?v=477WSclfyQc) — 124,723 views, 21 min, 4w ago, Histories of Humanity (14,400 subs, account 274 days old). *Life inside / ranked positions*
 - [What If the Allies Invaded Germany in 1939?](https://www.youtube.com/watch?v=EKguK7HWipU) — 121,598 views, 14 min, 2w ago, Both Wars (1,150 subs, account 42 days old). *What if / simulation*
 - [Captured German Nurses Arrived at an American Hospital in 1944. Who Was Lying in Those Beds?](https://www.youtube.com/watch?v=V_6A6EVWWqE) — 121,521 views, 12 min, 3w ago, WW2 PUB (1,510 subs, account 66 days old). *Prisoner-of-war stories set in America*
@@ -335,3 +335,114 @@ Most-copied subjects:
 | Hitler never invaded Spain | 13 | 337,795 (Markets of the Past) | 330 | 78,963 |
 | America never invaded Canada | 13 | 1,186 (State Dossiers) | 45 | 29,430 |
 | Stalin never invaded Japan | 12 | 203 (Never Crossed) | 19 | 442 |
+
+## 7. Every format on the same two measures
+
+All 314 search pages of the video-1 research. English videos of 8 to 60 minutes uploaded in the last 45 days, put into a format by the wording of the title. Left half: videos on pages in YouTube's default order (so the unseen majority is at least partly included). Right half: the accounts created 120 days ago or less that made a video in the format and whose own video list I read; a 10,000+ or 100,000+ video means any video on that account.
+
+The right half is only filled in where I read at least 60% of the channels found in the format. In the other formats I read mainly the channels that already had a 50,000+ video, so their accounts would look far better than they are.
+
+| Format | Videos | Different channels | Median views | 10,000+ | 100,000+ | Channels found / read | New accounts read | With a 10,000+ video | With a 100,000+ video | Median of each account's median video |
+|---|---|---|---|---|---|---|---|---|---|---|
+| What if / simulation | 30 | 28 | 12,298 | 16 (53%) | 3 (10%) | 51 / 19 | not comparable | – | – | – |
+| Vietnam soldier and veteran life (lists) | 29 | 18 | 519 | 8 (28%) | 2 (7%) | 21 / 10 | not comparable | – | – | – |
+| Why is the place still closed / what is still there | 33 | 30 | 243 | 9 (27%) | 6 (18%) | 41 / 10 | not comparable | – | – | – |
+| WWII soldier daily life (lists) | 47 | 37 | 477 | 12 (26%) | 5 (11%) | 45 / 10 | not comparable | – | – | – |
+| Real colour footage | 122 | 74 | 140 | 22 (18%) | 7 (6%) | 92 / 54 | not comparable | – | – | – |
+| Life inside a machine / ranked positions | 74 | 54 | 274 | 13 (18%) | 9 (12%) | 80 / 27 | not comparable | – | – | – |
+| How the machine actually worked | 97 | 69 | 133 | 16 (16%) | 6 (6%) | 95 / 67 | 37 | 11 (30%) | 7 (19%) | 234 |
+| "The real reason X never invaded Y" | 332 | 208 | 66 | 48 (14%) | 19 (6%) | 225 / 37 | not comparable | – | – | – |
+| Captured rations and army food | 50 | 45 | 110 | 6 (12%) | 4 (8%) | 70 / 20 | not comparable | – | – | – |
+| One decision or order | 64 | 55 | 94 | 3 (5%) | 1 (2%) | 101 / 25 | not comparable | – | – | – |
+
+## 8. New accounts where most videos do well
+
+Accounts created 120 days ago or less with at least 5 videos of 8+ minutes on their own list, where at least half of those videos have 10,000+ views. Views on channel pages are rounded by YouTube.
+
+| Channel | Account age (days) | Subscribers | Videos listed | 10,000+ | 100,000+ | Median views | Median length (min) | Most common format | Biggest video |
+|---|---|---|---|---|---|---|---|---|---|
+| [Server History](https://www.youtube.com/channel/UCPNM87OtiN07VjBLbyJ4cIw) | 88 | 37,700 | 11 | 11 | 11 | 365,000 | 15 | Other | IF WW2 WAS A DISCORD CHAT (HISTORICALLY ACCURATE) (3,200,000) |
+| [The War They Filmed](https://www.youtube.com/channel/UCtJ0DuSqk9r6utUA7Fwoa4Q) | 43 | 10,200 | 9 | 9 | 8 | 585,000 | 30 | Real colour footage | Pearl Harbor: The Film They Shot That Morning / WW2 Documentary (1,400,000) |
+| [Azeroth Mapped Out](https://www.youtube.com/channel/UC7avWky_tVbpzztMhXFHYhQ) | 30 | 12,100 | 7 | 7 | 4 | 123,000 | 16 | Other | The State of Azeroth in WoW: Forever – Who Rules What Now? (762,000) |
+| [Barracks Bag](https://www.youtube.com/channel/UCAaaRZ9MlSrFA1E9FduixDg) | 28 | 2,340 | 6 | 6 | 3 | 104,000 | 19 | WWII soldier daily life (lists) | 7 Army Foods WWII Veterans Refused to Eat Ever Again (398,000) |
+| [Lived Inside](https://www.youtube.com/channel/UCD1BasgnltyEaAuaePjEjwA) | 64 | 13,600 | 17 | 16 | 9 | 160,000 | 23 | Life inside a machine / ranked positions | The Real Life Inside a T-34 in the Russian Winter (1,300,000) |
+| [Ampulheta](https://www.youtube.com/channel/UCuxZX3lVzWZPOAbLi5N8ufQ) | 50 | 39,600 | 12 | 11 | 5 | 79,000 | 62 | Other | WORLD WAR II: the complete story (1,700,000) |
+| [InsideWorldWarTwo](https://www.youtube.com/channel/UCzG5opghptFgBPxyTDLys9g) | 116 | 8,620 | 17 | 15 | 3 | 27,000 | 51 | Real colour footage | Battle of Midway in Color: Real Footage John Ford Filmed Under Fire (407,000) |
+| [Coldrange](https://www.youtube.com/channel/UCRJePK5yuppJETMXwVyBbiQ) | 24 | 1,990 | 8 | 7 | 3 | 54,000 | 19 | How the machine actually worked | How the Katana Actually Worked (337,000) |
+| [Long After The Guns](https://www.youtube.com/channel/UCXIMjn_vXy3W2_hb2c25HJw) | 41 | 4,610 | 13 | 11 | 5 | 58,000 | 16 | Other | Why Is Wake Island Still Closed to Americans? (1,400,000) |
+| [Okeanos History](https://www.youtube.com/channel/UC27jt1GaL9V7-WVW4_0zq7Q) | 45 | 9,100 | 30 | 25 | 11 | 45,500 | 29 | "The real reason X never invaded Y" | The Real Reason Castro Never Tried to Retake Guantanamo Bay from America (717,000) |
+| [Вырезанный кадр](https://www.youtube.com/channel/UCfeuAS91F034nfYcW3pTqWQ) | 36 | 5,150 | 27 | 22 | 7 | 31,000 | 32 | Other | Настоящая причина, почему Япония напала на Пёрл Харбор (457,000) |
+| [Archive in Minutes](https://www.youtube.com/channel/UCFp0Rk-ad8JD78Qw9nEJ29w) | 65 | 28,800 | 30 | 24 | 10 | 45,500 | 18 | Other | The ENTIRE History of the SS in 16 Minutes (949,000) |
+| [Branchline History](https://www.youtube.com/channel/UCkeSh3mzNz-XnFKEOJ0BbkQ) | 50 | 5,380 | 20 | 16 | 4 | 43,500 | 34 | What if / simulation | What If Hitler Had Made NO Mistakes? (471,000) |
+| [The Diaspora Files](https://www.youtube.com/channel/UCv6bso6LBxTM60Ro2bCnwCQ) | 33 | 42,900 | 12 | 9 | 7 | 106,000 | 23 | Other | Why Did Hitler Hate the Jews? Explained (663,000) |
+| [As Japan Recorded It](https://www.youtube.com/channel/UCru4Q3LNyNB5t_uIONV8J-Q) | 55 | 3,960 | 29 | 21 | 2 | 28,000 | 30 | Other | Why Didn't Japan Invade Hawaii? (Japanese Records) (141,000) |
+| [불량 세계사](https://www.youtube.com/channel/UC9PuAevoHUOu-Re6TPAHlWA) | 87 | 2,770 | 14 | 10 | 4 | 40,000 | 20 | Other | 500km in 3 Weeks... The Red Army's Dash for Berlin / 1945, Vistula–Oder (169,000) |
+| [Where They Stood](https://www.youtube.com/channel/UCUt7wPSxHRObHObdAW-26JQ) | 68 | 4,570 | 19 | 13 | 4 | 24,000 | 23 | Other | Why Can't You Visit Iwo Jima? (4,900,000) |
+| [White House Shadows](https://www.youtube.com/channel/UCEmYNFbgBZ8SCyS2DdJ3T2g) | 26 | 3,120 | 19 | 13 | 2 | 16,000 | 46 | Other | Why President Grant Wept After His Only Daughter's White House Wedding (169,000) |
+| [地形再審](https://www.youtube.com/channel/UCf7ld2_WUmIGszzjNad45vw) | 32 | 1,660 | 18 | 12 | 3 | 24,000 | 18 | Other | 「港を出るだけで4時間半」旅順艦隊はなぜ自分の港から出られなかったのか【旅順港・閉塞作戦・203高地】 (241,000) |
+| [Charter](https://www.youtube.com/channel/UCIv-CNtOXt2CMsBuus0qJLw) | 60 | 800 | 12 | 8 | 1 | 17,500 | 63 | Other | Koniec III Rzeszy w kolorze – Niemcy 1944–1945 w rzadkich nagraniach / Film dokumentalny (127,000) |
+| [Les Deux Camps](https://www.youtube.com/channel/UC1ps3CwTmD6PYm3GzXvIdvg) | 48 | 549 | 11 | 7 | 1 | 10,000 | 10 | Other | Why did Hitler stop his tanks at Dunkirk? (The real reason) (101,000) |
+| [선 넘는 지도](https://www.youtube.com/channel/UCIjtZiIB7wgMjR0cQtgbx5g) | 43 | 1,140 | 16 | 10 | 5 | 15,500 | 15 | Other | 서울도 대전도 뚫렸는데.. 낙동강 방어선은 어떻게 버텼을까? (341,000) |
+| [StewyVerse](https://www.youtube.com/channel/UCkWWuhVYSllbJQAFp0P-VEw) | 20 | 1,780 | 29 | 18 | 0 | 13,000 | 10 | What if / simulation | What If You Were Born With Every Superpower? (91,000) |
+| [History Miscalculated](https://www.youtube.com/channel/UC-cd39W3COnh4ZXSlM2_0rA) | 70 | 4,550 | 26 | 16 | 5 | 12,000 | 20 | Other | How Every Country Teaches World War II (450,000) |
+| [Shaft Alley](https://www.youtube.com/channel/UC2CF-5q0NxY0bYlT18cyQTw) | 32 | 2,640 | 13 | 8 | 4 | 38,000 | 33 | Other | Why Is a 1953 Coal-Burning Steamship Still Carrying Cars Across Lake Michigan? (228,000) |
+| [Still Inside](https://www.youtube.com/channel/UC8kCQ7F8KwX1R2wMYZkzjYw) | 35 | 1,930 | 13 | 8 | 2 | 11,000 | 17 | Why is the place still closed / what is still there | Workers Dug a Power Line Trench in Germany After 78 Years — An American Soldier Was Still There (403,000) |
+| [WW2 Lost Chronicles](https://www.youtube.com/channel/UCXkWqjbJG4SHWzUwcC_Jcgg) | 20 | 1,270 | 10 | 6 | 0 | 20,500 | 52 | Other | A German POW Expected to Dig His Own Grave. What Happened Next Will Shock You. (72,000) |
+| [Unmarched](https://www.youtube.com/channel/UClCk0KUVpJVWdYSkZCkwcEQ) | 31 | 928 | 5 | 3 | 0 | 20,000 | 60 | What if / simulation | What If Hitler Had Invaded Britain Instead of Russia? (Full Movie) (85,000) |
+| [Theatre of Power](https://www.youtube.com/channel/UCO2HsJPEJS_z7mYa_onyDew) | 60 | 3,080 | 22 | 13 | 6 | 16,000 | 13 | Other | The Last Time Moscow Did This, the Soviet Union Collapsed (499,000) |
+| [WWII PUB](https://www.youtube.com/channel/UC-_Sizph_twcBUAlaXqtiWQ) | 77 | 3,630 | 29 | 17 | 5 | 13,000 | 10 | Other | They Asked Ribbentrop Why Germany Declared War on America. He Used One Word. (204,000) |
+| [The Iron Decades](https://www.youtube.com/channel/UCbeTZSHW2ISgvNRKKQ1JeZg) | 58 | 2,470 | 12 | 7 | 1 | 21,500 | 112 | Other | Iraq Thought the Sandstorm Saved Them — They Didn’t Expect 9 Abrams (170,000) |
+| [Reverse Slope](https://www.youtube.com/channel/UCk7IjRuYStx9w-7od80q8IQ) | 38 | 2,780 | 26 | 15 | 4 | 11,000 | 10 | Other | Why 2,000 Couldn't Overrun 450 Men at LZ X-Ray (We Were Soldiers) (558,000) |
+| [AWM Cold War](https://www.youtube.com/channel/UCSXgV7_wwR2KcQoMAoopcrg) | 16 | 6,200 | 14 | 8 | 4 | 19,000 | 31 | Other | When Did the Soviet Generals Realize They Had Lost the Cold War to America? (255,000) |
+| [Keystone TV](https://www.youtube.com/channel/UC4Lxv1dR-eElF9J94R29NSw) | 43 | 970 | 7 | 4 | 2 | 24,000 | 15 | Other | What’s Actually Inside the Tomb of China’s First Emperor, in 3D (240,000) |
+| [Hidden Warworks](https://www.youtube.com/channel/UCgFBk95Tg_ElJ9yXOv8BADQ) | 67 | 2,280 | 23 | 13 | 7 | 13,000 | 26 | Other | What It Was Like to Fly a Fighter With Its Engine Behind Your Back (P-39 Airacobra WW2) (416,000) |
+| [Behind The Armor](https://www.youtube.com/channel/UC8Ha-lPxrH1y8JObB0TIDSA) | 35 | 1,680 | 23 | 13 | 3 | 15,000 | 19 | Life inside a machine / ranked positions | Every Compartment Inside a WW2 U-Boat Ranked From Safest to Deadliest (268,000) |
+| [Terrain Walk](https://www.youtube.com/channel/UCWyV0p2443fy_EDxDcA6IJw) | 60 | 9,870 | 18 | 10 | 6 | 21,000 | 9 | Other | How 9 Tanks Beat 50 in a Sandstorm (Desert Storm, 73 Easting) (2,500,000) |
+| [Never Invaded](https://www.youtube.com/channel/UCQvVJGl04S9iBlmtUCOg9lg) | 34 | 5,840 | 18 | 10 | 2 | 11,500 | 75 | Other | What Happened to the Shah of Iran’s Children After He Was Overthrown? / History For Sleep (162,000) |
+| [TEMPUS HISTORIA](https://www.youtube.com/channel/UCIZ5LEum0OwM1LIQUq2jCHQ) | 31 | 1,000 | 9 | 5 | 1 | 19,000 | 43 | Other | El Ascenso De Los Normandos: De Los Vikingos De Francia A La Conquista De Inglaterra En 1066 (105,000) |
+| [Iron Chronicle](https://www.youtube.com/channel/UCEsb82yzTXmogkwOoDGe1Qw) | 52 | 2,030 | 29 | 16 | 3 | 11,000 | 22 | Other | Why Did India Loss the 1962 War With China But Had The Hand Back Most of It? (167,000) |
+| [Frontier Tintype](https://www.youtube.com/channel/UCbKe7Mnb_dc7M6NbOMXDbLw) | 61 | 810 | 13 | 7 | 1 | 10,000 | 21 | Other | The Indians Told Us What Happened to Custer. Nobody Listened. (602,000) |
+| [Forgotten US Military](https://www.youtube.com/channel/UCOLpP7l5Bmne_8M8goAjPqg) | 42 | 1,900 | 30 | 15 | 4 | 9,650 | 12 | Other | The BEST (and Worst) Military Branch to Be in During Vietnam 1968 (581,000) |
+| [State Dossiers](https://www.youtube.com/channel/UCmC5Q2nJE_xnMchG_UR1elw) | 118 | 11,000 | 20 | 10 | 3 | 9,000 | 26 | "The real reason X never invaded Y" | The Real Reason China Never Invaded Taiwan (1,200,000) |
+| [Why It Happened](https://www.youtube.com/channel/UCug-txiAQ1ydt1SCCUf0Mlw) | 49 | 1,790 | 16 | 8 | 2 | 9,050 | 28 | Other | Why Mongolia Escaped China And Tibet Didn't (177,000) |
+| [Foxhole Files](https://www.youtube.com/channel/UCNw0QY-xjO1vM0bAPCZw_hA) | 58 | 3,260 | 26 | 13 | 2 | 9,950 | 23 | Other | 9 Words Only Vietnam Vets Understood (And Still Use) (173,000) |
+| [昔の人のリアル](https://www.youtube.com/channel/UC3pZpd1v8ywTNC0_4MoM4tg) | 32 | 224 | 8 | 4 | 1 | 5,268 | 11 | Other | What It Was Like to Fight from the Tail Gunner Position of a G4M Bomber, Flying Just 15 Meters Ab... (157,000) |
+| [The Price of Empire](https://www.youtube.com/channel/UCZHDaiXytoQe-I8WzQjZDww) | 43 | 1,480 | 6 | 3 | 1 | 18,650 | 23 | Other | Germany Was Broke So How Did Hitler Pay for His Army? (152,000) |
+| [Les Grands Stratèges](https://www.youtube.com/channel/UCZ7LHsRETbPFYWkvZ-7oPeA) | 45 | 2,410 | 26 | 13 | 1 | 10,200 | 24 | Other | Auerstaedt 1806 : 27 000 Français contre 63 000 Prussiens, le chef-d'œuvre oublié de Davout (223,000) |
+| [Vanished Crown](https://www.youtube.com/channel/UC4vIW_sAuYfz0tQ4whQW9CQ) | 25 | 666 | 10 | 5 | 0 | 8,200 | 16 | Other | A Battle of Britain Pilot Vanished in 1940. He Was Found Inside His Hurricane 52 Years Later. (58,000) |
+
+## 9. The same title on many channels
+
+Titles that appear almost word for word on three or more channels in the last 45 days (first seven words, ignoring numbers and punctuation).
+
+| Title (as first found) | Channels | Best | Second best | Median of the rest | Under 1,000 views |
+|---|---|---|---|---|---|
+| The Real Reason Hitler Never Invaded Turkey | 18 | 714,604 (State Dossiers) | 370,298 | 50 | 13 of 17 |
+| The Real Reason Hitler Never Invaded Sweden | 17 | 658,689 (Markets of the Past) | 22,688 | 128 | 15 of 16 |
+| The Real Reason the Soviet Union Never Annexed Finland | 16 | 224,029 (Okeanos History) | 71,336 | 43 | 13 of 15 |
+| The Real Reason Napoleon Never Invaded Britain | 16 | 958 (STROM Vehicle) | 797 | 3 | 15 of 15 |
+| The Real Reason Japan Never Invaded Hawaii | 14 | 386 (The Witnessed Years) | 303 | 34 | 13 of 13 |
+| The Real Reason Japan Never Invaded the Soviet Union | 12 | 4,815 (BORDER DOSSIER) | 1,494 | 29 | 10 of 11 |
+| The Real Reason Hitler Never Invaded Ireland | 12 | 146,232 (Unbox History) | 71,563 | 420 | 7 of 11 |
+| The Real Reason Stalin Never Invaded Yugoslavia | 11 | 14,851 (Quiet Frontiers) | 2,597 | 164 | 9 of 10 |
+| What It Was Like to Fight Inside the Cramped Cockpit of a Bf 109 | 10 | 104,601 (Where He Sat) | 95,359 | 742 | 5 of 9 |
+| The Real Reason the United States Never Annexed All of Mexico | 10 | 339,453 (Okeanos History) | 304,459 | 29,430 | 4 of 9 |
+| The Real Reason Hitler Never Invaded Switzerland | 10 | 2,083,969 (Markets of the Past) | 842 | 76 | 9 of 9 |
+| The Real Reason Hitler Never Invaded Spain | 10 | 337,795 (Markets of the Past) | 78,963 | 222 | 6 of 9 |
+| The Real Reason Hitler Never Invaded Malta | 10 | 7,784 (Who Gets Paid) | 1,229 | 77 | 8 of 9 |
+| The Real Reason Hitler Never Took Gibraltar | 9 | 1,065 (Truong Nguyen) | 388 | 20 | 8 of 8 |
+| 7 Things German Soldiers Found Strange About American Paratroopers | 8 | 201,254 (The Explainator) | 44,221 | 477 | 4 of 7 |
+
+## 10. What video number one does on new accounts
+
+150 accounts created 120 days ago or less whose whole video list I read (4+ videos). These accounts were looked up BECAUSE one of their videos appeared in a search, most of them because it had 50,000+ views, so they are far more successful than a random new channel. Use this only to compare video one with the videos after it.
+
+| | Accounts | Share |
+|---|---|---|
+| First video has 100,000+ views | 25 | 17% |
+| First video has 10,000+ views | 46 | 31% |
+| First video has under 1,000 views | 60 | 40% |
+| One of the first four has 100,000+ | 49 | 33% |
+| One of the first four has 10,000+ | 89 | 59% |
+
+Median views of the first video: 2,300.

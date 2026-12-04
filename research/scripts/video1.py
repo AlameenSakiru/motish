@@ -284,5 +284,165 @@ if os.path.exists(pp):
     for k, g in sorted(grp.items(), key=lambda t: -len(t[1]))[:12]:
         md.append(f"| {k[0].title()} never invaded {k[1].title()} | {len(g)} | {g[0]['views']:,} ({g[0]['channel_name']}) | {st.median(v['views'] for v in g[1:]):,.0f} | {max(v['views'] for v in g[1:]):,} |")
 
+
+# ---- 7. every format on the same two measures
+FILES = ["video1_search.jsonl", "video1_formats.jsonl", "video1_pairs.jsonl", "video1_colour.jsonl", "video1_machines.jsonl", "video1_final_checks.jsonl"]
+FORMATS = [  # first match wins
+    ("Vietnam soldier and veteran life (lists)", r"vietnam|grunts?\b", r"^\d+ (more )?\w+|every (soldier|vietnam|grunt|new guy)|grunts? |c-rations?|first (24 hours|week)|actually do all day"),
+    ("Captured rations and army food", None, r"\brations?\b|\bfoods?\b|\bate\b|\beat\b|k-ration|c-ration|\bspam\b|refused to eat"),
+    ("WWII soldier daily life (lists)", r"ww2|wwii|world war|\bgis?\b|veterans?|soldiers?", r"^\d+ (army |more )?(things|jobs|habits|mistakes|words|foods)|veterans? (never|refused|hated|brought|still|kept)|soldiers? (were forbidden|prayed|hated|carried|never)|what scared|turned away|were paid|actually do all day"),
+    ('"The real reason X never invaded Y"', None, r"real reason.{0,70}never|never (invaded|annexed|conquered|attacked)"),
+    ("Real colour footage", None, r"colou?r footage|in colou?r|real colou?r|colou?r film"),
+    ("How the machine actually worked", None, r"actually work|how .{0,60}\bwork(s|ed)\b|^inside the .{0,40}(bomb|gun|engine|turret)"),
+    ("Life inside a machine / ranked positions", None, r"lived inside|life (inside|aboard|on)|(months|year|night|hours) inside|what it was like|every (position|compartment)|ranked from safest|terrifying reality|being on a"),
+    ("Why is the place still closed / what is still there", None, r"still (closed|there|off.limits|digging|inside|under|at the bottom)|can'?t you visit|why can'?t|drained|what.s still"),
+    ("What if / simulation", None, r"^what if|simulat|every outcome"),
+    ("One decision or order", None, r"decision|\border(ed|s)?\b|refused|ignored|almost gave up|fired|why .{0,45}(stop|stopped|halted)"),
+]
+
+
+def fmt_of(t):
+    for name, need, rx in FORMATS:
+        if (need is None or re.search(need, t, re.I)) and re.search(rx, t, re.I):
+            return name
+    return None
+
+
+lists = {}   # channel id -> its own video list, from the lookups
+for l in open(os.path.join(D, "video1_channels.jsonl"), encoding="utf-8"):
+    r = json.loads(l)
+    if r.get("videos"):
+        lists[r["channel_id"]] = [v for v in r["videos"] if (v.get("length_s") or 0) >= 480 and v.get("views_approx") is not None]
+dfl, anyp = defaultdict(dict), defaultdict(dict)
+npages = 0
+for fn in FILES:
+    q = os.path.join(D, fn)
+    if not os.path.exists(q):
+        continue
+    for l in open(q, encoding="utf-8"):
+        pg = json.loads(l)
+        npages += 1
+        default_order = fn == "video1_formats.jsonl" or pg.get("sp") in ("month", "year")
+        for r in pg["results"]:
+            if not (r["views"] is not None and r["video_id"] and english(r["title"]) and 480 <= (r["length_s"] or 0) <= 3600 and not r["live"]
+                    and "Streamed" not in (r["published_text"] or "") and r["age_days"] is not None and r["age_days"] <= 45):
+                continue
+            k = fmt_of(r["title"])
+            if not k:
+                continue
+            anyp[k][r["video_id"]] = r
+            if default_order:
+                dfl[k][r["video_id"]] = r
+md.append("\n## 7. Every format on the same two measures\n")
+md.append(f"All {npages} search pages of the video-1 research. English videos of 8 to 60 minutes uploaded in the last 45 days, put into a format by the wording of the title. "
+          "Left half: videos on pages in YouTube's default order (so the unseen majority is at least partly included). "
+          "Right half: the accounts created 120 days ago or less that made a video in the format and whose own video list I read; "
+          "a 10,000+ or 100,000+ video means any video on that account.\n")
+md.append("The right half is only filled in where I read at least 60% of the channels found in the format. In the other formats I read mainly the channels "
+          "that already had a 50,000+ video, so their accounts would look far better than they are.\n")
+md.append("| Format | Videos | Different channels | Median views | 10,000+ | 100,000+ | Channels found / read | New accounts read | With a 10,000+ video | With a 100,000+ video | Median of each account's median video |")
+md.append("|---|---|---|---|---|---|---|---|---|---|---|")
+rows7 = []
+for name, _, _ in FORMATS:
+    vs = list(dfl[name].values())
+    if not vs:
+        continue
+    newc = {r["channel_id"] for r in anyp[name].values()
+            if r["channel_id"] in lists and (chan.get(r["channel_id"]) or {}).get("acct") is not None and chan[r["channel_id"]]["acct"] <= 120}
+    found = {r["channel_id"] for r in anyp[name].values()}
+    read = {c for c in found if c in lists or c in chan}
+    a10 = sum(any(v["views_approx"] >= 10000 for v in lists[c]) for c in newc)
+    a100 = sum(any(v["views_approx"] >= HIT for v in lists[c]) for c in newc)
+    meds = [st.median(v["views_approx"] for v in lists[c]) for c in newc if lists[c]]
+    rows7.append((sum(x["views"] >= 10000 for x in vs) / len(vs),
+                  f"| {name} | {len(vs)} | {len({x['channel_id'] for x in vs})} | {st.median(x['views'] for x in vs):,.0f} | "
+                  f"{sum(x['views'] >= 10000 for x in vs)} ({sum(x['views'] >= 10000 for x in vs) / len(vs):.0%}) | "
+                  f"{sum(x['views'] >= HIT for x in vs)} ({sum(x['views'] >= HIT for x in vs) / len(vs):.0%}) | {len(found)} / {len(read)} | "
+                  + (f"{len(newc)} | {a10} ({a10 / len(newc):.0%}) | {a100} ({a100 / len(newc):.0%}) | {st.median(meds):,.0f} |"
+                     if newc and len(read) >= 0.6 * len(found) else "not comparable | – | – | – |")))
+for _, row in sorted(rows7, reverse=True):
+    md.append(row)
+
+# ---- 8. the new accounts that keep winning
+md.append("\n## 8. New accounts where most videos do well\n")
+md.append("Accounts created 120 days ago or less with at least 5 videos of 8+ minutes on their own list, where at least half of those videos have 10,000+ views. "
+          "Views on channel pages are rounded by YouTube.\n")
+md.append("| Channel | Account age (days) | Subscribers | Videos listed | 10,000+ | 100,000+ | Median views | Median length (min) | Most common format | Biggest video |")
+md.append("|---|---|---|---|---|---|---|---|---|---|")
+rows8 = []
+for cid, vs in lists.items():
+    c = chan.get(cid) or {}
+    if c.get("acct") is None or c["acct"] > 120 or len(vs) < 5:
+        continue
+    k10 = sum(v["views_approx"] >= 10000 for v in vs)
+    if k10 * 2 < len(vs):
+        continue
+    fm = Counter(fmt_of(v["title"]) or "Other" for v in vs).most_common(1)[0][0]
+    b = max(vs, key=lambda v: v["views_approx"])
+    rows8.append((k10 / len(vs), sum(v["views_approx"] >= HIT for v in vs),
+                  f"| [{c['name']}](https://www.youtube.com/channel/{cid}) | {c['acct']:.0f} | {c['subs'] or 0:,.0f} | {len(vs)} | {k10} | {sum(v['views_approx'] >= HIT for v in vs)} | "
+                  f"{st.median(v['views_approx'] for v in vs):,.0f} | {st.median(v['length_s'] for v in vs) / 60:.0f} | {fm} | {b['title'].replace('|', '/')} ({b['views_approx']:,.0f}) |"))
+for _, _, row in sorted(rows8, reverse=True):
+    md.append(row)
+
+# ---- 9. the same title, many channels
+md.append("\n## 9. The same title on many channels\n")
+md.append("Titles that appear almost word for word on three or more channels in the last 45 days (first seven words, ignoring numbers and punctuation).\n")
+md.append("| Title (as first found) | Channels | Best | Second best | Median of the rest | Under 1,000 views |")
+md.append("|---|---|---|---|---|---|")
+allv = {}
+for d_ in anyp.values():
+    allv.update(d_)
+for v in vid.values():
+    allv.setdefault(v["video_id"], v)
+
+
+def key9(t):
+    w = re.sub(r"[^a-z ]", " ", t.lower()).split()
+    return " ".join(w[:7])
+
+
+g9 = defaultdict(list)
+for v in allv.values():
+    g9[key9(v["title"])].append(v)
+rows9 = []
+for k, g in g9.items():
+    ch = {}
+    for v in g:
+        if v["channel_id"] not in ch or v["views"] > ch[v["channel_id"]]["views"]:
+            ch[v["channel_id"]] = v
+    g = sorted(ch.values(), key=lambda v: -v["views"])
+    if len(g) >= 3:
+        rest = [v["views"] for v in g[1:]]
+        rows9.append((len(g), f"| {g[0]['title'].replace('|', '/')} | {len(g)} | {g[0]['views']:,} ({g[0]['channel_name']}) | {g[1]['views']:,} | {st.median(rest):,.0f} | {sum(x < 1000 for x in rest)} of {len(rest)} |"))
+for _, row in sorted(rows9, reverse=True)[:15]:
+    md.append(row)
+
+# ---- 10. what the first video of a new account does
+md.append("\n## 10. What video number one does on new accounts\n")
+full = []
+for cid, vs in lists.items():
+    c = chan.get(cid) or {}
+    r_ = None
+    if c.get("acct") is None or c["acct"] > 120 or not c.get("videos"):
+        continue
+    allvs = vs
+    if len(allvs) < 4 or len(allvs) < 0.8 * c["videos"]:   # need (nearly) the whole list to know which video was first
+        continue
+    full.append((cid, allvs))
+if full:
+    firsts = [vs[-1]["views_approx"] for _, vs in full]
+    best4 = [max(v["views_approx"] for v in vs[-4:]) for _, vs in full]
+    md.append(f"{len(full)} accounts created 120 days ago or less whose whole video list I read (4+ videos). These accounts were looked up BECAUSE one of their videos "
+              "appeared in a search, most of them because it had 50,000+ views, so they are far more successful than a random new channel. "
+              "Use this only to compare video one with the videos after it.\n")
+    md.append("| | Accounts | Share |")
+    md.append("|---|---|---|")
+    for name, k in [("First video has 100,000+ views", sum(x >= HIT for x in firsts)), ("First video has 10,000+ views", sum(x >= 10000 for x in firsts)),
+                    ("First video has under 1,000 views", sum(x < 1000 for x in firsts)),
+                    ("One of the first four has 100,000+", sum(x >= HIT for x in best4)), ("One of the first four has 10,000+", sum(x >= 10000 for x in best4))]:
+        md.append(f"| {name} | {k} | {k / len(full):.0%} |")
+    md.append(f"\nMedian views of the first video: {st.median(firsts):,.0f}.")
+
 open(os.path.join(BASE, "out", "video1_tables.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 print(len(V), "videos;", len(hits), "hits;", Counter(v["kind"] for v in hits))

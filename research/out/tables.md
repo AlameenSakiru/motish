@@ -223,52 +223,52 @@ New channels in the sample (first listed upload at most 92 days ago, all videos 
 
 ### Direct test of the 14-day target
 
-- Channels whose first upload was 14 days ago or less: 92. Median total views 154; with 40,000+ total views: 12 (13%); with 100,000+: 6; with 1,000+ subscribers: 3.
-- Channels whose first upload was 21 days ago or less: 160. Median total views 282; with 40,000+ total views: 23 (14%); with 100,000+: 15; with 1,000+ subscribers: 8.
-- Channels whose first upload was 31 days ago or less: 241. Median total views 423; with 40,000+ total views: 40 (17%); with 100,000+: 29; with 1,000+ subscribers: 22.
+- Channels whose first upload was 14 days ago or less: 92. Median total views 154; with 40,000+ total views: 12 (13%); with 100,000+: 6; with 1,000+ subscribers that their visible views can account for: 2, of which on an account created in the last 92 days: 0.
+- Channels whose first upload was 21 days ago or less: 160. Median total views 282; with 40,000+ total views: 23 (14%); with 100,000+: 15; with 1,000+ subscribers that their visible views can account for: 6, of which on an account created in the last 92 days: 4.
+- Channels whose first upload was 31 days ago or less: 241. Median total views 423; with 40,000+ total views: 40 (17%); with 100,000+: 29; with 1,000+ subscribers that their visible views can account for: 16, of which on an account created in the last 92 days: 11.
 
-| Channel | Found under | First upload (days ago) | Videos | Subscribers | Total visible views |
-|---|---|---|---|---|---|
-| [Ethan Cowboy History](https://www.youtube.com/channel/UCkI-YlyqLjBSRi80xnMEyvw) | farming_rural | 13 | 4 | 5,800 | 2,576,067 |
-| [Battle Calendar](https://www.youtube.com/channel/UCJvS3kGOHsyej5OP9qunupg) | military_history | 16 | 5 | 2,160 | 911,557 |
-| [Ember History](https://www.youtube.com/channel/UCqYisXeiTkfOi-hlYnMH65A) | military_history | 21 | 7 | 1,960 | 478,869 |
-| [The Sterling Archive](https://www.youtube.com/channel/UCyX6ev3e3JFuZg1NEad8iPg) | aviation | 11 | 11 | 2,260 | 296,127 |
-| [Way Back Then Stories](https://www.youtube.com/channel/UCS9ElKZgbCIP1_XNJnYMUKg) | nostalgia | 12 | 12 | 616 | 286,851 |
-| [The Final Clue](https://www.youtube.com/channel/UChqGoT4La7epVvLUsB1QHXQ) | true_crime | 21 | 16 | 1,170 | 265,380 |
-| [Farm And Ocean](https://www.youtube.com/channel/UCnTxGumOJ6iXpId6nwc957g) | industry_mining | 7 | 7 | 479 | 245,385 |
-| [WW2 Lost Chronicles](https://www.youtube.com/channel/UCXkWqjbJG4SHWzUwcC_Jcgg) | maritime | 16 | 11 | 1,060 | 210,921 |
-| [Cars Revealed](https://www.youtube.com/channel/UCbVJYWVMSEBDHDhrBa1e8wQ) | aviation | 16 | 14 | 497 | 204,189 |
-| [Before Easy](https://www.youtube.com/channel/UCVp6d0gLUJ9xawYuTvIs9Hw) | industry_mining | 21 | 17 | 241 | 192,996 |
-| [Frontier Heart Stories](https://www.youtube.com/channel/UC_EP3UcAa7tnJyZLCYIV1MQ) | old_west_frontier | 10 | 3 | 571 | 183,762 |
-| [Operators Standing By](https://www.youtube.com/channel/UCzXDiJRHKq3mVMObbx-2PVA) | business_history | 14 | 7 | 325 | 163,755 |
-| [Canada’s Lost West](https://www.youtube.com/channel/UCnkNPOoAPdI4wItA82VLOlA) | industry_mining | 19 | 13 | 306 | 111,310 |
-| [The American Sidefile ](https://www.youtube.com/channel/UC8AUfpcF_qbhZov1Y3AfLfw) | railroads | 17 | 12 | 310 | 107,266 |
-| [The Last Flag](https://www.youtube.com/channel/UCb1EgsmItUiyOry2wrk_wcQ) | business_history | 16 | 12 | 348 | 104,089 |
-| [End of Track](https://www.youtube.com/channel/UChbbtR8qbgh_N54EyNnOJFg) | railroads | 16 | 10 | 378 | 87,235 |
-| [Last Known Depth TV](https://www.youtube.com/channel/UCWrTgsjAZoCcwXWv9HtFtNg) | great_lakes | 13 | 12 | 94 | 74,841 |
-| [Build History](https://www.youtube.com/channel/UCpEZ8wgBHKd5uPbccFjlMRg) | industry_mining | 10 | 9 | 66 | 71,809 |
-| [Mundo nas entrelinhas](https://www.youtube.com/channel/UCE0eP9AtrSyAp8f1laG-1Fw) | space | 4 | 3 | 767 | 66,180 |
-| [Emberwood History](https://www.youtube.com/channel/UCPGz2i30XkQ-MfkNDv9leYw) | roads_infrastructure | 5 | 6 | 87 | 65,264 |
-| [Forgotten New York](https://www.youtube.com/channel/UC7g1LO3jvfdCgcZ66WHOOCQ) | business_history | 21 | 16 | 464 | 61,691 |
-| [Britain Explains](https://www.youtube.com/channel/UCR9ITgC952nnV3Pf5HMYa4A) | railroads | 9 | 4 | 625 | 48,281 |
-| [The Oak Expedition](https://www.youtube.com/channel/UCXPQfdt7l_9Bo5yNNx71ksQ) | old_west_frontier | 13 | 12 | 196 | 46,163 |
-| [Kleos History Documentaries](https://www.youtube.com/channel/UC_ydqY3aDVDDgDqBTXmvX5w) | old_west_frontier | 21 | 25 | 398 | 35,296 |
-| [Rust & Rails](https://www.youtube.com/channel/UCdYXSHTMHWbGHZTAxfFaeQg) | railroads | 14 | 15 | 70 | 29,929 |
-| [History Without BS](https://www.youtube.com/channel/UC86bFgTT7xsv35zBPnc5eaw) | canals_rivers | 14 | 30 | 109 | 29,424 |
-| [Britain’s Lost Railways](https://www.youtube.com/channel/UCjtvTYrnIikANZN5zcTijvw) | railroads | 3 | 2 | 120 | 18,992 |
-| [Edward Thompson](https://www.youtube.com/channel/UCQ1KdL7H-Zv6Fh43KxPHjYw) | old_trades_machines | 10 | 11 | 74 | 18,796 |
-| [Historic Machinery](https://www.youtube.com/channel/UClUdMN6RdbUXKpAreWOSrCw) | canals_rivers | 21 | 21 | 140 | 17,769 |
-| [HOW THE UNIVERSE WORKS N O W](https://www.youtube.com/channel/UCabMoWohn3yBJSLl5D_WzsA) | science | 21 | 17 | 387 | 17,217 |
-| [TheWorldExplained ](https://www.youtube.com/channel/UCHW-g7Iuq6vFL0tsp6b5PwA) | science | 18 | 12 | 230 | 4,068 |
-| [Woodland Iron](https://www.youtube.com/channel/UCwlmbtWW3cEKgrqG9jN8M-Q) | industry_mining | 15 | 7 | 7 | 3,128 |
-| [Back Roads with Walt](https://www.youtube.com/channel/UCnhY1U4toCcamgrCkVQq34w) | great_lakes | 21 | 15 | 10 | 2,783 |
-| [Old Ways Survival](https://www.youtube.com/channel/UC47fEf3I6ks5NVeI26ysQGw) | farming_rural | 20 | 11 | 7 | 2,110 |
-| [Open Studios Originals](https://www.youtube.com/channel/UCCGuQ-2aacZ1Oa-DOwWxsdA) | military_history | 9 | 5 | 2 | 1,930 |
-| [Apex Fallout](https://www.youtube.com/channel/UCJvuqGyESlZWCZKQ-9Ke-rA) | railroads | 10 | 7 | 5 | 1,713 |
-| [Vanished Kingdoms](https://www.youtube.com/channel/UCOT48_fpY8xXv5ppwkI5Q3w) | industry_mining | 13 | 19 | 2 | 1,513 |
-| [After the Ambition](https://www.youtube.com/channel/UCuzB0RzdlCJ2KkhGIBlOMgw) | great_lakes | 14 | 14 | 6 | 1,353 |
-| [Last Postmark](https://www.youtube.com/channel/UCIByCNb2XmNzATBxMEepl3A) | us_places_towns | 14 | 6 | 9 | 1,280 |
-| [Talkin' Trucks](https://www.youtube.com/channel/UCOIJR2nFJ3w9O0lHaD6dgIQ) | business_history | 15 | 3 | 2 | 1,280 |
+| Channel | Found under | First upload (days ago, upper bound) | Account created | Videos | Subscribers | Total visible views |
+|---|---|---|---|---|---|---|
+| [Ethan Cowboy History](https://www.youtube.com/channel/UCkI-YlyqLjBSRi80xnMEyvw) | farming_rural | 13 | 2016-02-25 | 4 | 5,800 | 2,576,067 |
+| [Battle Calendar](https://www.youtube.com/channel/UCJvS3kGOHsyej5OP9qunupg) | military_history | 16 | 2026-11-17 | 5 | 2,160 | 911,557 |
+| [Ember History](https://www.youtube.com/channel/UCqYisXeiTkfOi-hlYnMH65A) | military_history | 21 | 2026-10-24 | 7 | 1,960 | 478,869 |
+| [The Sterling Archive](https://www.youtube.com/channel/UCyX6ev3e3JFuZg1NEad8iPg) | aviation | 11 | 2013-10-01 | 11 | 2,260 | 296,127 |
+| [Way Back Then Stories](https://www.youtube.com/channel/UCS9ElKZgbCIP1_XNJnYMUKg) | nostalgia | 12 | 2016-09-11 | 12 | 616 | 286,851 |
+| [The Final Clue](https://www.youtube.com/channel/UChqGoT4La7epVvLUsB1QHXQ) | true_crime | 21 | 2026-11-17 | 16 | 1,170 | 265,380 |
+| [Farm And Ocean](https://www.youtube.com/channel/UCnTxGumOJ6iXpId6nwc957g) | industry_mining | 7 | 2026-11-02 | 7 | 479 | 245,385 |
+| [WW2 Lost Chronicles](https://www.youtube.com/channel/UCXkWqjbJG4SHWzUwcC_Jcgg) | maritime | 16 | 2026-11-14 | 11 | 1,060 | 210,921 |
+| [Cars Revealed](https://www.youtube.com/channel/UCbVJYWVMSEBDHDhrBa1e8wQ) | aviation | 16 | 2026-11-18 | 14 | 497 | 204,189 |
+| [Before Easy](https://www.youtube.com/channel/UCVp6d0gLUJ9xawYuTvIs9Hw) | industry_mining | 21 | 2026-10-22 | 17 | 241 | 192,996 |
+| [Frontier Heart Stories](https://www.youtube.com/channel/UC_EP3UcAa7tnJyZLCYIV1MQ) | old_west_frontier | 10 | 2026-08-09 | 3 | 571 | 183,762 |
+| [Operators Standing By](https://www.youtube.com/channel/UCzXDiJRHKq3mVMObbx-2PVA) | business_history | 14 | 2026-11-18 | 7 | 325 | 163,755 |
+| [Canada’s Lost West](https://www.youtube.com/channel/UCnkNPOoAPdI4wItA82VLOlA) | industry_mining | 19 | 2026-11-12 | 13 | 306 | 111,310 |
+| [The American Sidefile ](https://www.youtube.com/channel/UC8AUfpcF_qbhZov1Y3AfLfw) | railroads | 17 | 2026-03-28 | 12 | 310 | 107,266 |
+| [The Last Flag](https://www.youtube.com/channel/UCb1EgsmItUiyOry2wrk_wcQ) | business_history | 16 | 2026-11-13 | 12 | 348 | 104,089 |
+| [End of Track](https://www.youtube.com/channel/UChbbtR8qbgh_N54EyNnOJFg) | railroads | 16 | 2026-11-11 | 10 | 378 | 87,235 |
+| [Last Known Depth TV](https://www.youtube.com/channel/UCWrTgsjAZoCcwXWv9HtFtNg) | great_lakes | 13 | 2026-11-20 | 12 | 94 | 74,841 |
+| [Build History](https://www.youtube.com/channel/UCpEZ8wgBHKd5uPbccFjlMRg) | industry_mining | 10 | 2015-10-05 | 9 | 66 | 71,809 |
+| [Mundo nas entrelinhas](https://www.youtube.com/channel/UCE0eP9AtrSyAp8f1laG-1Fw) | space | 4 | 2026-10-25 | 3 | 767 | 66,180 |
+| [Emberwood History](https://www.youtube.com/channel/UCPGz2i30XkQ-MfkNDv9leYw) | roads_infrastructure | 5 | 2026-11-28 | 6 | 87 | 65,264 |
+| [Forgotten New York](https://www.youtube.com/channel/UC7g1LO3jvfdCgcZ66WHOOCQ) | business_history | 21 | 2015-09-17 | 16 | 464 | 61,691 |
+| [Britain Explains](https://www.youtube.com/channel/UCR9ITgC952nnV3Pf5HMYa4A) | railroads | 9 | 2026-10-18 | 4 | 625 | 48,281 |
+| [The Oak Expedition](https://www.youtube.com/channel/UCXPQfdt7l_9Bo5yNNx71ksQ) | old_west_frontier | 13 | 2026-11-21 | 12 | 196 | 46,163 |
+| [Kleos History Documentaries](https://www.youtube.com/channel/UC_ydqY3aDVDDgDqBTXmvX5w) | old_west_frontier | 21 | 2026-10-01 | 25 | 398 | 35,296 |
+| [Rust & Rails](https://www.youtube.com/channel/UCdYXSHTMHWbGHZTAxfFaeQg) | railroads | 14 | 2021-08-14 | 15 | 70 | 29,929 |
+| [History Without BS](https://www.youtube.com/channel/UC86bFgTT7xsv35zBPnc5eaw) | canals_rivers | 14 | 2026-11-20 | 30 | 109 | 29,424 |
+| [Britain’s Lost Railways](https://www.youtube.com/channel/UCjtvTYrnIikANZN5zcTijvw) | railroads | 3 | 2026-11-12 | 2 | 120 | 18,992 |
+| [Edward Thompson](https://www.youtube.com/channel/UCQ1KdL7H-Zv6Fh43KxPHjYw) | old_trades_machines | 10 | 2020-03-26 | 11 | 74 | 18,796 |
+| [Historic Machinery](https://www.youtube.com/channel/UClUdMN6RdbUXKpAreWOSrCw) | canals_rivers | 21 | 2021-04-03 | 21 | 140 | 17,769 |
+| [HOW THE UNIVERSE WORKS N O W](https://www.youtube.com/channel/UCabMoWohn3yBJSLl5D_WzsA) | science | 21 | 2026-11-10 | 17 | 387 | 17,217 |
+| [TheWorldExplained ](https://www.youtube.com/channel/UCHW-g7Iuq6vFL0tsp6b5PwA) | science | 18 | 2026-11-16 | 12 | 230 | 4,068 |
+| [Woodland Iron](https://www.youtube.com/channel/UCwlmbtWW3cEKgrqG9jN8M-Q) | industry_mining | 15 | 2026-11-12 | 7 | 7 | 3,128 |
+| [Back Roads with Walt](https://www.youtube.com/channel/UCnhY1U4toCcamgrCkVQq34w) | great_lakes | 21 | 2026-11-14 | 15 | 10 | 2,783 |
+| [Old Ways Survival](https://www.youtube.com/channel/UC47fEf3I6ks5NVeI26ysQGw) | farming_rural | 20 | 2026-11-12 | 11 | 7 | 2,110 |
+| [Open Studios Originals](https://www.youtube.com/channel/UCCGuQ-2aacZ1Oa-DOwWxsdA) | military_history | 9 | 2026-11-25 | 5 | 2 | 1,930 |
+| [Apex Fallout](https://www.youtube.com/channel/UCJvuqGyESlZWCZKQ-9Ke-rA) | railroads | 10 | 2019-01-24 | 7 | 5 | 1,713 |
+| [Vanished Kingdoms](https://www.youtube.com/channel/UCOT48_fpY8xXv5ppwkI5Q3w) | industry_mining | 13 | 2026-11-20 | 19 | 2 | 1,513 |
+| [After the Ambition](https://www.youtube.com/channel/UCuzB0RzdlCJ2KkhGIBlOMgw) | great_lakes | 14 | 2026-11-18 | 14 | 6 | 1,353 |
+| [Last Postmark](https://www.youtube.com/channel/UCIByCNb2XmNzATBxMEepl3A) | us_places_towns | 14 | 2026-11-13 | 6 | 9 | 1,280 |
+| [Talkin' Trucks](https://www.youtube.com/channel/UCOIJR2nFJ3w9O0lHaD6dgIQ) | business_history | 15 | 2026-08-12 | 3 | 2 | 1,280 |
 
 ## Step 5. Subscribers per 100 views
 
@@ -712,6 +712,51 @@ Videos over 8 minutes, uploaded 3 to 14 days before the snapshot, on channels un
 | Found under: disasters | 64 | 15 | 66 | 3% | 2% | 0% |
 | Found under: canada_uk_aus | 71 | 12 | 64 | 1% | 0% | 0% |
 | Found under: geography | 122 | 24 | 38 | 8% | 1% | 1% |
+
+## New channels that reached the target numbers, by lane
+
+New channels as in Step 6. A channel counts as having 1,000+ subscribers only if its visible views can account for them (at most 5 subscribers per 100 views); others are restarted accounts whose subscribers came from earlier or Shorts content.
+
+| Group | New channels | 1,000+ subscribers | 100k+ total views | 200k+ total views | Median total views | Median videos |
+|---|---|---|---|---|---|---|
+| **All new channels** | 454 | 53 (12%) | 83 (18%) | 60 | 1,286 | 10 |
+| Lane: Great Lakes and inland waters | 9 | 1 (11%) | 2 (22%) | 1 | 5,053 | 13 |
+| Lane: Railroads | 20 | 3 (15%) | 6 (30%) | 2 | 26,434 | 12 |
+| Lane: Military history | 30 | 6 (20%) | 8 (27%) | 7 | 7,332 | 10 |
+| Lane: Nostalgia / vanished America | 29 | 2 (7%) | 5 (17%) | 5 | 2,102 | 9 |
+| Lane: Physics / science explainers | 11 | 3 (27%) | 4 (36%) | 3 | 7,717 | 13 |
+| Lane: Everyday life in the past | 10 | 0 (0%) | 1 (10%) | 1 | 654 | 10 |
+| Lane: Company / brand history | 26 | 3 (12%) | 4 (15%) | 3 | 1,272 | 7 |
+| Found under: railroads | 36 | 6 (17%) | 10 (28%) | 5 | 16,850 | 11 |
+| Found under: nostalgia | 33 | 9 (27%) | 12 (36%) | 11 | 2,402 | 11 |
+| Found under: business_history | 30 | 5 (17%) | 7 (23%) | 5 | 2,011 | 8 |
+| Found under: great_lakes | 29 | 3 (10%) | 5 (17%) | 4 | 2,783 | 12 |
+| Found under: military_history | 27 | 6 (22%) | 7 (26%) | 6 | 12,805 | 11 |
+| Found under: everyday_life | 23 | 1 (4%) | 0 (0%) | 0 | 418 | 7 |
+| Found under: geography | 20 | 1 (5%) | 4 (20%) | 2 | 572 | 9 |
+| Found under: science | 20 | 6 (30%) | 7 (35%) | 6 | 2,298 | 14 |
+| Found under: us_regions | 19 | 2 (11%) | 4 (21%) | 2 | 1,138 | 11 |
+| Found under: industry_mining | 17 | 1 (6%) | 6 (35%) | 2 | 21,355 | 12 |
+| Found under: roads_infrastructure | 15 | 1 (7%) | 1 (7%) | 1 | 1,610 | 13 |
+| Found under: farming_rural | 15 | 2 (13%) | 3 (20%) | 2 | 4,203 | 12 |
+| Found under: us_places_towns | 14 | 0 (0%) | 1 (7%) | 0 | 962 | 8 |
+| Found under: engineering | 14 | 1 (7%) | 1 (7%) | 1 | 1,606 | 8 |
+| Found under: old_trades_machines | 12 | 0 (0%) | 0 (0%) | 0 | 1,823 | 10 |
+| Found under: maritime | 11 | 1 (9%) | 2 (18%) | 2 | 4,928 | 11 |
+| Found under: disasters | 11 | 0 (0%) | 0 (0%) | 0 | 170 | 7 |
+| Found under: cities_architecture | 11 | 0 (0%) | 0 (0%) | 0 | 1,292 | 16 |
+| Found under: canada_uk_aus | 11 | 2 (18%) | 2 (18%) | 2 | 650 | 11 |
+| Found under: old_west_frontier | 10 | 0 (0%) | 1 (10%) | 0 | 17,869 | 12 |
+| Found under: energy_power | 10 | 0 (0%) | 0 (0%) | 0 | 308 | 6 |
+| Found under: space | 9 | 1 (11%) | 2 (22%) | 1 | 506 | 7 |
+| Found under: aviation | 9 | 2 (22%) | 3 (33%) | 3 | 700 | 11 |
+| Found under: history_general | 8 | 0 (0%) | 1 (12%) | 1 | 391 | 8 |
+| Found under: canals_rivers | 7 | 0 (0%) | 0 (0%) | 0 | 6,952 | 14 |
+| Found under: nature_weather | 7 | 0 (0%) | 0 (0%) | 0 | 378 | 6 |
+| Found under: food_history | 7 | 0 (0%) | 1 (14%) | 1 | 384 | 4 |
+| Found under: cars_trucks | 5 | 0 (0%) | 0 (0%) | 0 | 429 | 9 |
+| Found under: archaeology | 5 | 0 (0%) | 0 (0%) | 0 | 834 | 9 |
+| Found under: finance | 5 | 0 (0%) | 0 (0%) | 0 | 40 | 10 |
 
 ## Extra. Upload pace, title templates and video length among new channels
 

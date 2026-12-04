@@ -9,4 +9,6 @@
 - **Niche labels are imperfect.** A channel is filed under the keyword that found it, and many channels cover several topics. The on-topic and content-lane tables correct for this with word lists, which are blunt.
 - **Earnings are not measured for these lanes.** No study reports real RPM for history, railroad, Great Lakes or nostalgia channels. The pay figures are a category-wide range, not a forecast.
 - **No view of what the winners did off-page.** I cannot see thumbnails' click-through, retention, ad spend, or whether a channel is run by a team with other channels feeding it.
+- **I could not tell which channels use an AI voice.** Nothing on a public page says so. The sample mixes human-narrated and AI-narrated channels, and your results with an AI voice may differ from the winners' results.
+- **The video ideas are untested.** They follow the shapes that worked in the sample, but no one can measure a video that does not exist. The historical facts in them are from memory and must be checked against sources before scripting.
 - **Policy enforcement is not predictable from the rules.** The rules are quoted from YouTube's pages; how they are applied to a given AI-voice channel is YouTube's decision, and at least one AI-voice channel was demonetized in error and reinstated in November 2026 (reported by Dexerto; I could not open the article).

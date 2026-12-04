@@ -314,6 +314,10 @@ def vlink(v):
     return f"https://www.youtube.com/watch?v={v['video_id']}"
 
 
+def sane1k(c):
+    return (c.get("subscribers") or 0) >= 1000 and c["visible_views"] >= 20 * c["subscribers"]
+
+
 new = [c for c in channels if is_new(c)]
 md.append("## Step 4. Young channels already hitting the target\n")
 md.append(f"New channels in the sample (first listed upload at most {THREE_MONTHS} days ago, all videos visible, "
@@ -341,12 +345,14 @@ for days in (14, 21, 31):
               f"Median total views {st.median(tv):,.0f}; with 40,000+ total views: "
               f"{sum(v >= 40000 for v in tv)} ({pct(sum(v >= 40000 for v in tv), len(tv))}); "
               f"with 100,000+: {sum(v >= 100000 for v in tv)}; "
-              f"with 1,000+ subscribers: {sum((c.get('subscribers') or 0) >= 1000 for c in grp)}.")
+              f"with 1,000+ subscribers that their visible views can account for: "
+              f"{sum(sane1k(c) for c in grp)}, of which on an account created in the last 92 days: "
+              f"{sum(sane1k(c) and (c['created_age'] or 9999) <= 92 for c in grp)}.")
 md.append("")
-md.append("| Channel | Found under | First upload (days ago) | Videos | Subscribers | Total visible views |")
-md.append("|---|---|---|---|---|---|")
+md.append("| Channel | Found under | First upload (days ago, upper bound) | Account created | Videos | Subscribers | Total visible views |")
+md.append("|---|---|---|---|---|---|---|")
 for c in sorted([c for c in new if c["first_upload_hi"] <= 21], key=lambda c: -c["visible_views"])[:40]:
-    md.append(f"| [{c.get('title')}]({c['link']}) | {c['niche']} | {c['first_upload_hi']:.0f} | {len(c['v'])} | "
+    md.append(f"| [{c.get('title')}]({c['link']}) | {c['niche']} | {c['first_upload_hi']:.0f} | {c['created']} | {len(c['v'])} | "
               f"{fmt(c.get('subscribers'))} | {c['visible_views']:,} |")
 md.append("")
 
@@ -547,6 +553,33 @@ for c in channels:
     allby[c["niche"]].append(c)
 for n in sorted(allby, key=lambda n: -(st.median(early(allby[n])[0]) if early(allby[n])[0] else 0)):
     early_row("Found under: " + n, allby[n])
+md.append("")
+
+# ------------------------------------------------------------------ target table
+md.append("## New channels that reached the target numbers, by lane\n")
+md.append("New channels as in Step 6. A channel counts as having 1,000+ subscribers only if its visible views can "
+          "account for them (at most 5 subscribers per 100 views); others are restarted accounts whose subscribers "
+          "came from earlier or Shorts content.\n")
+md.append("| Group | New channels | 1,000+ subscribers | 100k+ total views | 200k+ total views | Median total views | Median videos |")
+md.append("|---|---|---|---|---|---|---|")
+
+
+def target_row(name, cs):
+    nw = [c for c in cs if is_new(c)]
+    if len(nw) < 5:
+        return
+    s1k = [c for c in nw if (c.get("subscribers") or 0) >= 1000 and c["visible_views"] >= 20 * c["subscribers"]]
+    md.append(f"| {name} | {len(nw)} | {len(s1k)} ({pct(len(s1k), len(nw))}) | "
+              f"{sum(c['visible_views'] >= 100000 for c in nw)} ({pct(sum(c['visible_views'] >= 100000 for c in nw), len(nw))}) | "
+              f"{sum(c['visible_views'] >= 200000 for c in nw)} | {st.median(c['visible_views'] for c in nw):,.0f} | "
+              f"{st.median(len(c['v']) for c in nw):.0f} |")
+
+
+target_row("**All new channels**", channels)
+for ln in LANES:
+    target_row("Lane: " + ln, lane_groups.get(ln, []))
+for n in sorted(allby, key=lambda n: -len([c for c in allby[n] if is_new(c)])):
+    target_row("Found under: " + n, allby[n])
 md.append("")
 
 ld = ["# Channels by content lane\n"]

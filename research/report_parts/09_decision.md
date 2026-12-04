@@ -48,7 +48,7 @@ So: maps, portraits, documents, equipment and movement footage; no bodies, no wo
 **Risks.**
 
 - **It is crowded and it is boom or nothing.** 18 of 40 new accounts (45%) have under 1,000 total views. Famous battles are saturated: 28 D-Day videos on small channels have a median of 431 views; 33 Pearl Harbor videos, 86.
-- **The winning device belongs to the winner.** "Analyzed like chess", "day by day", "500,000 simulations" and the interrogation format each worked for the channel that started it. You need your own; the one I propose in the next section is untested.
+- **The winning device belongs to the winner.** "Analyzed like chess", "day by day", "500,000 simulations" and the interrogation format each worked for the channel that started it. You need your own; the one I propose in the next section turned out to be crowded already when I checked it live.
 - **It is war.** You asked to avoid tragedy. I read that as true-crime-style tragedy and kept the pick, but the subject is battles and it is your call. Stay off atrocities and civilian suffering: it is the part closest to your line and the part that loses advertising.
 - **Templates.** Reich on Record uses one title pattern for 80% of its videos. That is what YouTube's "made with a template" wording describes (Step 8). Keep one device but vary the titles.
 - **Accuracy.** This audience corrects dates, units and ranks in the comments. Never invent a quote.

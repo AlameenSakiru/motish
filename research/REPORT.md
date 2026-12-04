@@ -11,6 +11,7 @@ Research snapshot: 4 December 2026. Every number below was measured from public 
   - **Number of videos.** Fewer than 10 videos: 9 of 231 (4%). 20 or more: 54 of 167 (32%).
   - **Pace.** Every 2 to 3 days is the best band (40 of 172, 23%). Daily did worse (2 of 23).
 - **Do not copy "The ENTIRE history of … in 17 minutes".** It made the two biggest new military channels, and it is now what the failures use: 16 new war accounts copy it, 2 reached 1,000 subscribers and 12 have under 1,000 total views.
+- **The ten video titles I proposed are not ready to use.** A live check found 210 videos on those ten subjects uploaded in the last month; 8 have 10,000 views or more, and the decision angle I suggested is already copied by many small channels. The niche numbers stand; the titles and the angle need checking one by one before anything is made.
 - **14 days is not realistic.** 0 of 72 accounts aged 14 days or less had 1,000 subscribers. The fastest did it in 15 to 21 days (6 of 51). About 30% of accounts two to four months old had. Plan for three to eight weeks if the channel works.
 - **Subscribers are the hard half, not watch hours.** Of the 87 new accounts with 1,000 subscribers, 86 also pass 4,000 watch hours on my estimate (views × length × 30% watched; I cannot see watch time). New accounts gain a median of 0.43 subscribers per 100 views, so 1,000 subscribers takes about 230,000 views.
 - **This pick sits next to your "avoid tragedy" line.** It is war. I chose it because you told me to pick what is best for the target; the videos can stay on decisions, maps and logistics and must stay non-graphic to earn full advertising. If war is out for you, the second choice is long railroad histories (safest, but 50-minute videos and small views).
@@ -873,7 +874,7 @@ So: maps, portraits, documents, equipment and movement footage; no bodies, no wo
 **Risks.**
 
 - **It is crowded and it is boom or nothing.** 18 of 40 new accounts (45%) have under 1,000 total views. Famous battles are saturated: 28 D-Day videos on small channels have a median of 431 views; 33 Pearl Harbor videos, 86.
-- **The winning device belongs to the winner.** "Analyzed like chess", "day by day", "500,000 simulations" and the interrogation format each worked for the channel that started it. You need your own; the one I propose in the next section is untested.
+- **The winning device belongs to the winner.** "Analyzed like chess", "day by day", "500,000 simulations" and the interrogation format each worked for the channel that started it. You need your own; the one I propose in the next section turned out to be crowded already when I checked it live.
 - **It is war.** You asked to avoid tragedy. I read that as true-crime-style tragedy and kept the pick, but the subject is battles and it is your call. Stay off atrocities and civilian suffering: it is the part closest to your line and the part that loses advertising.
 - **Templates.** Reich on Record uses one title pattern for 80% of its videos. That is what YouTube's "made with a template" wording describes (Step 8). Keep one device but vary the titles.
 - **Accuracy.** This audience corrects dates, units and ranks in the comments. Never invent a quote.
@@ -954,7 +955,7 @@ Every new military account that won has a device that makes its videos recognisa
 **The device I propose: the command decision.** Each video takes one named commander at one moment, shows what he knew, the options on the table, the order he gave and what it cost or won, told on maps.
 
 - **What supports it:** titles naming a commander or leader break out more often (30.9% of 123 titles against a 22.2% baseline); one of the biggest videos on a new military account is built on what one general said under interrogation (460,852 views); and a decision is a story with a known ending, which suits 15 to 25 minutes.
-- **What does not:** nobody in the sample runs exactly this, so it is untested. It is my judgment, not a measurement.
+- **What does not:** it is already crowded. No channel in my sample ran it, but a live search on 4 December 2026 (below) found many small channels doing the same thing this month, with names like Before They Decided, Fateful Calls, Behind the Order and Marching Orders, and almost all of them get very few views. **Treat this device as a starting point that needs a sharper angle, not as an open gap.**
 - **Why it suits your brief:** it keeps the videos on choices, maps and logistics and away from graphic material.
 
 ### Channel names
@@ -963,7 +964,7 @@ I checked each handle on YouTube on 4 December 2026. A free handle does not prov
 
 | Name | Handle | Handle status | Note |
 |---|---|---|---|
-| **The Deciding Order** | @TheDecidingOrder | Free | My first choice: says what every video is about |
+| **The Deciding Order** | @TheDecidingOrder | Free | Says what every video is about, but the live check found channels called Before the Order, Behind the Order and Marching Orders, so it will not stand out |
 | One Order History | @OneOrderHistory | Free | |
 | Fateful Orders | @FatefulOrders | Free | |
 | The Commander's Choice | @TheCommandersChoice | Free | |
@@ -1017,6 +1018,29 @@ A year in the title, "Battle of", and the choice of war (World War II 22.9%, Vie
 | 9 | Rommel Wanted the Panzers on the Beach and Hitler Kept Them Back | Rommel: 4 videos, median 6,071, best about 108,000 | The 1944 dispute between Rommel and Geyr von Schweppenburg; which divisions needed Hitler's release |
 | 10 | Washington Crossed the Delaware With Enlistments Ending in Six Days | American Revolution: Battle of Kings Mountain, 82,391 on a new account | Night of 25–26 December 1776; enlistments expiring at the end of the year; Trenton |
 
+### Live check of the ten subjects
+
+After writing the list I searched YouTube for each subject (two searches each, uploads from the last month, 4 December 2026) and kept the videos of 8 minutes or more whose titles are on the subject. Views are low partly because these videos are days or weeks old.
+
+| # | Subject | On-subject videos found | Median views | With 10,000+ | With 50,000+ | Best |
+|---|---|---|---|---|---|---|
+| 1 | Grant after the Wilderness | 15 | 147 | 1 | 0 | [What Longstreet Saw in Grant That Robert E. Lee Never Understood](https://www.youtube.com/watch?v=6GvL7fkKDgQ) — 25,002, Historians  and 2 more |
+| 2 | Hitler's halt order at Dunkirk | 23 | 108 | 0 | 0 | [They Asked Rundstedt Why Hitler Stopped the Tanks at Dunkirk. He Named One Man](https://www.youtube.com/watch?v=P_7CL2zhI00) — 2,615, Forgotten Front |
+| 3 | Eisenhower and the D-Day forecast | 23 | 13 | 0 | 0 | [Eisenhower and D-Day — Why He Delayed the Invasion by One Day](https://www.youtube.com/watch?v=ENQdzHbWoYo) — 270, Liberty Archives |
+| 4 | Lee, Longstreet and Pickett's Charge | 22 | 546 | 1 | 0 | [Why Lee Sent 12,500 Men to Their Deaths at Gettysburg](https://www.youtube.com/watch?v=OgYHqqPgCQ0) — 28,770, Max Ben History and 7 more |
+| 5 | Nimitz and Midway | 31 | 12 | 2 | 0 | [Chester Nimitz -  America's Greatest Admiral Documentary](https://www.youtube.com/watch?v=mLVKyrvIXuc) — 47,152, The People Profiles |
+| 6 | Hitler declares war on America | 23 | 23 | 1 | 1 | [The Real Reason Germany Declared War on America](https://www.youtube.com/watch?v=ZR7lm_Vkg_c) — 310,851, Okeanos History |
+| 7 | MacArthur at Inchon | 26 | 8 | 1 | 0 | [From Hero of the Incheon Landing to Dismissed Overnight: How Did MacArthur Spend](https://www.youtube.com/watch?v=yH4DfkVgtZU) — 11,668, 여생록 |
+| 8 | Sherman's March to the Sea | 17 | 35 | 1 | 1 | [Horrors of Sherman's Civil War March](https://www.youtube.com/watch?v=r9yWuK6Yj9A) — 366,763, Paul McAllister |
+| 9 | Rommel, Hitler and the panzers in Normandy | 7 | 6 | 0 | 0 | [They Asked Rommel's Chief of Staff Why the Panzers Never Came on D-Day. He Named](https://www.youtube.com/watch?v=pqAv_H7inzQ) — 4,243, Forgotten Front |
+| 10 | Washington crosses the Delaware | 23 | 74 | 1 | 1 | [Washington Crosses the Delaware River / 250th Anniversary Tour](https://www.youtube.com/watch?v=AibPeoSBSkc) — 109,760, American Battlefield Trust |
+
+- **Do not use the ten titles as written.** 210 videos on these ten subjects went up in the last month. 8 have 10,000 views or more and 3 have 50,000 or more. The typical one has between 6 and 546 views.
+- **The decision angle is taken.** For Dunkirk alone there are at least nine videos this month titled almost exactly "Why Hitler Stopped His Tanks at Dunkirk", and the best has 2,615 views. The D-Day forecast has 23 videos and a 2026 film ("Pressure") on the same story; the best has 270 views.
+- **What did get views this month was the other side's view of a commander:** "What Longstreet Saw in Grant That Robert E. Lee Never Understood" (25,002 in 4 days) and "Why Lee Sent 12,500 Men to Their Deaths at Gettysburg" (28,770). Two videos are not a pattern.
+- **The three videos above 50,000 are not decision videos** (a general explainer, a "horrors of" video and a battlefield-trust anniversary tour), and I have not checked how big those channels are.
+- **What this changes:** the niche numbers stand, but the device and these titles are not ready. Each title has to be checked this way before it is made, and the device needs an angle the copies do not have.
+
 ### Subjects the sample says are crowded
 
 Videos on channels under 20,000 subscribers whose titles mention the subject. A low median with many videos means a generic video on it will be lost.
@@ -1063,6 +1087,6 @@ I kept D-Day and Inchon in the list because a decision angle differs from the su
 - **Round 3 was aimed.** Its 60 keywords were chosen after seeing rounds 1 and 2, to look harder at the families that led. That makes those families better measured, not fairly sampled against the rest.
 - **Watch hours are an assumption.** The 4,000-hour figures assume 30% of each video is watched. At 20% or 40% the count of qualifying accounts moves by one, but for any single channel the real figure could be far off.
 - **"By video 4" uses today's views.** I cannot see how many views a video had when the fourth one went up. A first video that only grew after a later one took off counts as an early hit, so the first-four shares are too high.
-- **The proposed device is untested.** No channel in the sample runs "command decisions" as its format. The evidence supports its parts (named commanders, 15 to 25 minutes, own format), not the whole.
+- **The proposed device failed its first live check.** My sample had no channel running "command decisions", but a live search found many small channels doing it this month with very few views. The sample finds channels that ranked for my keywords; it does not show how many near-identical channels exist for a given idea. The same could be true of other gaps this report appears to show.
 - **The video ideas are untested.** They follow the shapes that worked in the sample, but no one can measure a video that does not exist. The historical facts in them are from memory and must be checked against sources before scripting.
 - **Policy enforcement is not predictable from the rules.** The rules are quoted from YouTube's pages; how they are applied to a given AI-voice channel is YouTube's decision, and at least one AI-voice channel was demonetized in error and reinstated in November 2026 (reported by Dexerto; I could not open the article).

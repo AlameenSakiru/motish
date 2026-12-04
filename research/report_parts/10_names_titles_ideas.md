@@ -7,7 +7,7 @@ Every new military account that won has a device that makes its videos recognisa
 **The device I propose: the command decision.** Each video takes one named commander at one moment, shows what he knew, the options on the table, the order he gave and what it cost or won, told on maps.
 
 - **What supports it:** titles naming a commander or leader break out more often (30.9% of 123 titles against a 22.2% baseline); one of the biggest videos on a new military account is built on what one general said under interrogation (460,852 views); and a decision is a story with a known ending, which suits 15 to 25 minutes.
-- **What does not:** nobody in the sample runs exactly this, so it is untested. It is my judgment, not a measurement.
+- **What does not:** it is already crowded. No channel in my sample ran it, but a live search on 4 December 2026 (below) found many small channels doing the same thing this month, with names like Before They Decided, Fateful Calls, Behind the Order and Marching Orders, and almost all of them get very few views. **Treat this device as a starting point that needs a sharper angle, not as an open gap.**
 - **Why it suits your brief:** it keeps the videos on choices, maps and logistics and away from graphic material.
 
 ### Channel names
@@ -16,7 +16,7 @@ I checked each handle on YouTube on 4 December 2026. A free handle does not prov
 
 | Name | Handle | Handle status | Note |
 |---|---|---|---|
-| **The Deciding Order** | @TheDecidingOrder | Free | My first choice: says what every video is about |
+| **The Deciding Order** | @TheDecidingOrder | Free | Says what every video is about, but the live check found channels called Before the Order, Behind the Order and Marching Orders, so it will not stand out |
 | One Order History | @OneOrderHistory | Free | |
 | Fateful Orders | @FatefulOrders | Free | |
 | The Commander's Choice | @TheCommandersChoice | Free | |
@@ -69,6 +69,29 @@ A year in the title, "Battle of", and the choice of war (World War II 22.9%, Vie
 | 8 | Sherman Cut His Own Supply Line and Marched to the Sea | Sherman's final years: 114,407 in 6 days on The Civil War Archive | Left Atlanta 15 November 1864; reached Savannah in December; about 285 miles; Grant's and Lincoln's doubts |
 | 9 | Rommel Wanted the Panzers on the Beach and Hitler Kept Them Back | Rommel: 4 videos, median 6,071, best about 108,000 | The 1944 dispute between Rommel and Geyr von Schweppenburg; which divisions needed Hitler's release |
 | 10 | Washington Crossed the Delaware With Enlistments Ending in Six Days | American Revolution: Battle of Kings Mountain, 82,391 on a new account | Night of 25–26 December 1776; enlistments expiring at the end of the year; Trenton |
+
+### Live check of the ten subjects
+
+After writing the list I searched YouTube for each subject (two searches each, uploads from the last month, 4 December 2026) and kept the videos of 8 minutes or more whose titles are on the subject. Views are low partly because these videos are days or weeks old.
+
+| # | Subject | On-subject videos found | Median views | With 10,000+ | With 50,000+ | Best |
+|---|---|---|---|---|---|---|
+| 1 | Grant after the Wilderness | 15 | 147 | 1 | 0 | [What Longstreet Saw in Grant That Robert E. Lee Never Understood](https://www.youtube.com/watch?v=6GvL7fkKDgQ) — 25,002, Historians  and 2 more |
+| 2 | Hitler's halt order at Dunkirk | 23 | 108 | 0 | 0 | [They Asked Rundstedt Why Hitler Stopped the Tanks at Dunkirk. He Named One Man](https://www.youtube.com/watch?v=P_7CL2zhI00) — 2,615, Forgotten Front |
+| 3 | Eisenhower and the D-Day forecast | 23 | 13 | 0 | 0 | [Eisenhower and D-Day — Why He Delayed the Invasion by One Day](https://www.youtube.com/watch?v=ENQdzHbWoYo) — 270, Liberty Archives |
+| 4 | Lee, Longstreet and Pickett's Charge | 22 | 546 | 1 | 0 | [Why Lee Sent 12,500 Men to Their Deaths at Gettysburg](https://www.youtube.com/watch?v=OgYHqqPgCQ0) — 28,770, Max Ben History and 7 more |
+| 5 | Nimitz and Midway | 31 | 12 | 2 | 0 | [Chester Nimitz -  America's Greatest Admiral Documentary](https://www.youtube.com/watch?v=mLVKyrvIXuc) — 47,152, The People Profiles |
+| 6 | Hitler declares war on America | 23 | 23 | 1 | 1 | [The Real Reason Germany Declared War on America](https://www.youtube.com/watch?v=ZR7lm_Vkg_c) — 310,851, Okeanos History |
+| 7 | MacArthur at Inchon | 26 | 8 | 1 | 0 | [From Hero of the Incheon Landing to Dismissed Overnight: How Did MacArthur Spend](https://www.youtube.com/watch?v=yH4DfkVgtZU) — 11,668, 여생록 |
+| 8 | Sherman's March to the Sea | 17 | 35 | 1 | 1 | [Horrors of Sherman's Civil War March](https://www.youtube.com/watch?v=r9yWuK6Yj9A) — 366,763, Paul McAllister |
+| 9 | Rommel, Hitler and the panzers in Normandy | 7 | 6 | 0 | 0 | [They Asked Rommel's Chief of Staff Why the Panzers Never Came on D-Day. He Named](https://www.youtube.com/watch?v=pqAv_H7inzQ) — 4,243, Forgotten Front |
+| 10 | Washington crosses the Delaware | 23 | 74 | 1 | 1 | [Washington Crosses the Delaware River / 250th Anniversary Tour](https://www.youtube.com/watch?v=AibPeoSBSkc) — 109,760, American Battlefield Trust |
+
+- **Do not use the ten titles as written.** 210 videos on these ten subjects went up in the last month. 8 have 10,000 views or more and 3 have 50,000 or more. The typical one has between 6 and 546 views.
+- **The decision angle is taken.** For Dunkirk alone there are at least nine videos this month titled almost exactly "Why Hitler Stopped His Tanks at Dunkirk", and the best has 2,615 views. The D-Day forecast has 23 videos and a 2026 film ("Pressure") on the same story; the best has 270 views.
+- **What did get views this month was the other side's view of a commander:** "What Longstreet Saw in Grant That Robert E. Lee Never Understood" (25,002 in 4 days) and "Why Lee Sent 12,500 Men to Their Deaths at Gettysburg" (28,770). Two videos are not a pattern.
+- **The three videos above 50,000 are not decision videos** (a general explainer, a "horrors of" video and a battlefield-trust anniversary tour), and I have not checked how big those channels are.
+- **What this changes:** the niche numbers stand, but the device and these titles are not ready. Each title has to be checked this way before it is made, and the device needs an angle the copies do not have.
 
 ### Subjects the sample says are crowded
 

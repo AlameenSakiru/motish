@@ -67,10 +67,14 @@ Search pages in YouTube's default order for videos uploaded in the last month, s
 
 | Format | Search pages | Videos | Different channels | Median views | 10,000+ | 100,000+ | 95% interval for 100,000+ |
 |---|---|---|---|---|---|---|---|
+| Real colour or rare footage | 2 | 19 | 9 | 53,781 | 12 (63%) | 7 (37%) | 19%–59% |
 | "The real reason X never ..." | 2 | 32 | 16 | 26,917 | 19 (59%) | 9 (28%) | 16%–45% |
+| Whole story in N minutes | 2 | 40 | 35 | 58 | 10 (25%) | 10 (25%) | 14%–40% |
 | "They asked the general ..." | 2 | 24 | 22 | 154 | 6 (25%) | 4 (17%) | 7%–36% |
 | What remains today | 5 | 71 | 64 | 187 | 17 (24%) | 11 (15%) | 9%–26% |
 | Outsider's view | 2 | 39 | 31 | 477 | 9 (23%) | 6 (15%) | 7%–30% |
+| What if / simulation | 2 | 33 | 31 | 14,239 | 21 (64%) | 5 (15%) | 7%–31% |
+| Life inside / ranked positions | 3 | 34 | 28 | 266 | 7 (21%) | 5 (15%) | 6%–30% |
 | Prisoner-of-war stories set in America | 2 | 37 | 27 | 1,914 | 16 (43%) | 5 (14%) | 6%–28% |
 | One decision, order or turning point | 6 | 93 | 80 | 108 | 19 (20%) | 9 (10%) | 5%–17% |
 

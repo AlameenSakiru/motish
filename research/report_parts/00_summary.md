@@ -4,12 +4,20 @@ Research snapshot: 4 December 2026. Every number below was measured from public 
 
 ## The answer in short
 
-- **My pick: American railroad history and engineering.** It has the best downside of any lane I measured (fewest struggling new channels, highest typical views), winners that do real research, and free public-domain pictures. It does not have the highest ceiling, and its views turn into subscribers slowly: the two biggest new railroad channels have 494,125 and 319,102 views but only 765 and 414 subscribers.
-- **The other two of the top three:** military-history explainers (3 of the 4 new accounts that passed 1,000 subscribers within 21 days, but it is the most crowded and sits next to your "avoid tragedy" line) and science explainers (highest breakout share and best subscriber conversion, but outside your preferred subjects and full of copied titles).
-- **The 14-day target is rare.** Of 92 channels whose first upload was 14 days old or less, 6 had passed 100,000 views. None on a new account had 1,000 subscribers yet. The fastest new accounts took 16 to 21 days (4 of 160 channels), and all of these channels had already ranked in search, so real odds are lower.
-- **Subscribers are the hard half, not watch hours.** New channels gain a median of 0.42 subscribers per 100 views, so 1,000 subscribers takes about 240,000 views. Watch hours need roughly 20,000 to 48,000 views (an estimate; I cannot see watch time).
-- **There is a deadline.** From 1 February 2027 new applicants need 8,000 watch hours instead of 4,000. Qualifying and applying before then is worth more than hitting day 14 exactly.
-- **Great Lakes has changed since your last research.** In this larger sample 30% of small channels found under Great Lakes keywords had a breakout (your earlier figure was 39% to 55%), 76% of its new channels are struggling, and about half of its breakout channels rely on invented finds or "we drained" framing. I dropped it.
+- **Enter military-history explainers, 15 to 25 minutes long, with a format of your own.** After you said the railroad results were not good enough (long videos, low views), I ran a third round and changed the question to "what did the new accounts that reached 1,000 subscribers do". The pick changed from railroads to this.
+- **Why this one.** It is the only kind of channel in the sample where videos under 20 minutes work for a new account (5 of 21 reached 1,000 subscribers; railroads 0 of 13, nostalgia 0 of 17, company stories 1 of 28). It leads in the first 45 days (6 of 19 accounts; 29 of 255 overall). New military accounts with 15 to 25 minute videos: 6 of 13 reached 1,000 subscribers, with a median of 213,751 total views. These are small samples.
+- **Three things separate the accounts that got there from the ones that did not,** across all 557 new accounts:
+  - **Length.** Under 15 minutes: 15 of 232 reached 1,000 subscribers (6%). 20 to 60 minutes: 47 of 184 (26%). Very short videos are where new channels fail.
+  - **Number of videos.** Fewer than 10 videos: 9 of 231 (4%). 20 or more: 54 of 167 (32%).
+  - **Pace.** Every 2 to 3 days is the best band (40 of 172, 23%). Daily did worse (2 of 23).
+- **Do not copy "The ENTIRE history of … in 17 minutes".** It made the two biggest new military channels, and it is now what the failures use: 16 new war accounts copy it, 2 reached 1,000 subscribers and 12 have under 1,000 total views.
+- **14 days is not realistic.** 0 of 72 accounts aged 14 days or less had 1,000 subscribers. The fastest did it in 15 to 21 days (6 of 51). About 30% of accounts two to four months old had. Plan for three to eight weeks if the channel works.
+- **Subscribers are the hard half, not watch hours.** Of the 87 new accounts with 1,000 subscribers, 86 also pass 4,000 watch hours on my estimate (views × length × 30% watched; I cannot see watch time). New accounts gain a median of 0.43 subscribers per 100 views, so 1,000 subscribers takes about 230,000 views.
+- **This pick sits next to your "avoid tragedy" line.** It is war. I chose it because you told me to pick what is best for the target; the videos can stay on decisions, maps and logistics and must stay non-graphic to earn full advertising. If war is out for you, the second choice is long railroad histories (safest, but 50-minute videos and small views).
+- **There is a deadline.** From 1 February 2027 new applicants need 8,000 watch hours instead of 4,000. That is 59 days after this snapshot.
+- **Most new channels get nothing.** 242 of the 557 new accounts (43%) have under 1,000 total views, and every one of them had already ranked in search, so real odds are worse than any share here.
+
+Steps 1 to 7 below report the first two rounds (1,453 channels) as they were written before the third round. The third round (463 more channels) and the analysis that changed the pick are in "Round 3", after Step 8.
 
 ## Step 0. Your brief
 

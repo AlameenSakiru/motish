@@ -63,6 +63,35 @@ def proof(names):
     return "\n".join(out)
 
 
+D = open(os.path.join(BASE, "out", "decision_tables.md"), encoding="utf-8").read().split("\n")
+
+
+def dt(prefix):
+    """Everything under the decision-tables heading that starts with '## ' + prefix, without the heading."""
+    i = next(k for k, l in enumerate(D) if l.startswith("## " + prefix))
+    j = i + 1
+    while j < len(D) and not D[j].startswith("## "):
+        j += 1
+    return "\n".join(D[i + 1:j]).strip()
+
+
+def dthead(prefix):
+    i = next(k for k, l in enumerate(D) if l.startswith("## " + prefix))
+    return D[i][3:].split(". ", 1)[1]
+
+
+def dtwin(family):
+    """The table of new accounts that reached 1,000 subscribers for one family (decision tables, section 6)."""
+    i = next(k for k, l in enumerate(D) if l.startswith("**" + family + "**"))
+    j = i + 1
+    while not D[j].startswith("|"):
+        j += 1
+    k = j
+    while k < len(D) and D[k].startswith("|"):
+        k += 1
+    return "\n".join(D[j:k])
+
+
 def young(_):
     rows = []
     i = next(k for k, l in enumerate(T) if l.startswith("| Channel | Found under | First upload (days ago) | Account created"))
@@ -91,6 +120,9 @@ FILL = {
     "YOUNG": young,
     "RAIL_BREAKOUTS": lambda a: block("**railroads**", "**"),
     "PROOF": proof,
+    "DT": dt,
+    "DTHEAD": dthead,
+    "DTWIN": dtwin,
 }
 
 parts = sorted(glob.glob(os.path.join(BASE, "report_parts", "*.md")))

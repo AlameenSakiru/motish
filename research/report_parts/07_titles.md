@@ -11,7 +11,7 @@ Sample: 4,403 titles from 224 small channels (under 20,000 subscribers, at least
 - **No measurable effect:** hype words, danger words, a year, a number, most/biggest/last/first/only, never/nobody.
 - **Length:** 50 to 90 characters is the safe band (20.2%); shorter and longer both do slightly worse.
 
-### In the top niche: railroads
+### Inside railroads, the lane that led after two rounds
 
 703 titles from 30 small railroad channels; baseline 17.9%.
 

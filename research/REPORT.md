@@ -4,12 +4,20 @@ Research snapshot: 4 December 2026. Every number below was measured from public 
 
 ## The answer in short
 
-- **My pick: American railroad history and engineering.** It has the best downside of any lane I measured (fewest struggling new channels, highest typical views), winners that do real research, and free public-domain pictures. It does not have the highest ceiling, and its views turn into subscribers slowly: the two biggest new railroad channels have 494,125 and 319,102 views but only 765 and 414 subscribers.
-- **The other two of the top three:** military-history explainers (3 of the 4 new accounts that passed 1,000 subscribers within 21 days, but it is the most crowded and sits next to your "avoid tragedy" line) and science explainers (highest breakout share and best subscriber conversion, but outside your preferred subjects and full of copied titles).
-- **The 14-day target is rare.** Of 92 channels whose first upload was 14 days old or less, 6 had passed 100,000 views. None on a new account had 1,000 subscribers yet. The fastest new accounts took 16 to 21 days (4 of 160 channels), and all of these channels had already ranked in search, so real odds are lower.
-- **Subscribers are the hard half, not watch hours.** New channels gain a median of 0.42 subscribers per 100 views, so 1,000 subscribers takes about 240,000 views. Watch hours need roughly 20,000 to 48,000 views (an estimate; I cannot see watch time).
-- **There is a deadline.** From 1 February 2027 new applicants need 8,000 watch hours instead of 4,000. Qualifying and applying before then is worth more than hitting day 14 exactly.
-- **Great Lakes has changed since your last research.** In this larger sample 30% of small channels found under Great Lakes keywords had a breakout (your earlier figure was 39% to 55%), 76% of its new channels are struggling, and about half of its breakout channels rely on invented finds or "we drained" framing. I dropped it.
+- **Enter military-history explainers, 15 to 25 minutes long, with a format of your own.** After you said the railroad results were not good enough (long videos, low views), I ran a third round and changed the question to "what did the new accounts that reached 1,000 subscribers do". The pick changed from railroads to this.
+- **Why this one.** It is the only kind of channel in the sample where videos under 20 minutes work for a new account (5 of 21 reached 1,000 subscribers; railroads 0 of 13, nostalgia 0 of 17, company stories 1 of 28). It leads in the first 45 days (6 of 19 accounts; 29 of 255 overall). New military accounts with 15 to 25 minute videos: 6 of 13 reached 1,000 subscribers, with a median of 213,751 total views. These are small samples.
+- **Three things separate the accounts that got there from the ones that did not,** across all 557 new accounts:
+  - **Length.** Under 15 minutes: 15 of 232 reached 1,000 subscribers (6%). 20 to 60 minutes: 47 of 184 (26%). Very short videos are where new channels fail.
+  - **Number of videos.** Fewer than 10 videos: 9 of 231 (4%). 20 or more: 54 of 167 (32%).
+  - **Pace.** Every 2 to 3 days is the best band (40 of 172, 23%). Daily did worse (2 of 23).
+- **Do not copy "The ENTIRE history of … in 17 minutes".** It made the two biggest new military channels, and it is now what the failures use: 16 new war accounts copy it, 2 reached 1,000 subscribers and 12 have under 1,000 total views.
+- **14 days is not realistic.** 0 of 72 accounts aged 14 days or less had 1,000 subscribers. The fastest did it in 15 to 21 days (6 of 51). About 30% of accounts two to four months old had. Plan for three to eight weeks if the channel works.
+- **Subscribers are the hard half, not watch hours.** Of the 87 new accounts with 1,000 subscribers, 86 also pass 4,000 watch hours on my estimate (views × length × 30% watched; I cannot see watch time). New accounts gain a median of 0.43 subscribers per 100 views, so 1,000 subscribers takes about 230,000 views.
+- **This pick sits next to your "avoid tragedy" line.** It is war. I chose it because you told me to pick what is best for the target; the videos can stay on decisions, maps and logistics and must stay non-graphic to earn full advertising. If war is out for you, the second choice is long railroad histories (safest, but 50-minute videos and small views).
+- **There is a deadline.** From 1 February 2027 new applicants need 8,000 watch hours instead of 4,000. That is 59 days after this snapshot.
+- **Most new channels get nothing.** 242 of the 557 new accounts (43%) have under 1,000 total views, and every one of them had already ranked in search, so real odds are worse than any share here.
+
+Steps 1 to 7 below report the first two rounds (1,453 channels) as they were written before the third round. The third round (463 more channels) and the analysis that changed the pick are in "Round 3", after Step 8.
 
 ## Step 0. Your brief
 
@@ -68,6 +76,7 @@ Figures I left out because they are estimates or have no stated sample: vidIQ's 
 - **No API key was available**, so I read public pages: the search page for each keyword, each channel's Videos tab, and each channel's public feed. Requests ran one at a time with a pause between them. YouTube never showed a bot check.
 - **Round 1:** 145 keywords in 32 niches, two search pages each (videos uploaded this month, and this year). From each page I took the first channels with a video over 8 minutes: up to 5 from the month page and 3 from the year page. That gave 1,124 usable channels.
 - **Round 2:** 42 more keywords in the seven lanes that led after round 1, giving 329 more channels. Cross-niche tables use round 1 only, so the extra keywords do not tilt the comparison.
+- **Round 3** (added after you asked for shorter videos and higher views): 60 more keywords aimed at formats and lanes the first rounds had only touched, giving 463 more usable channels. It is used only in the section "Round 3: what a new account has to do" and in the decision; Steps 3 to 7 stay on rounds 1 and 2 so they describe one fixed sample. All three rounds together: 494 search pages, 247 keywords, 1,916 usable channels.
 - **For every channel:** name, link, subscribers, total videos, account creation date, and its latest videos (up to 30) with views, upload age and length. The latest 15 videos carry exact views and dates from the feed; older ones carry YouTube's rounded figures.
 - **Channel age** is taken from the oldest listed video when the whole catalogue is visible, using the upper bound of YouTube's rounded ages. The account creation date is recorded separately, and the two often disagree.
 - 16 channels returned no usable data and 52 hide their subscriber count. 826 of the channels have under 20,000 subscribers.
@@ -404,7 +413,7 @@ Sample: 4,403 titles from 224 small channels (under 20,000 subscribers, at least
 - **No measurable effect:** hype words, danger words, a year, a number, most/biggest/last/first/only, never/nobody.
 - **Length:** 50 to 90 characters is the safe band (20.2%); shorter and longer both do slightly worse.
 
-### In the top niche: railroads
+### Inside railroads, the lane that led after two rounds
 
 703 titles from 30 small railroad channels; baseline 17.9%.
 
@@ -516,129 +525,410 @@ I read the best two titles and the description of every small channel with a bre
 | AI disclosure | Archive photographs need none. Disclose any realistic AI-made scene of a real train, place or event. | Same; never present AI images as period photographs. | Diagrams and stylized animation need none; disclose photorealistic AI scenes. |
 | Picture slideshow risk | Add maps, diagrams and on-screen sources so the video is more than stills with a voice. | Use animated maps. | Use animation; a still slideshow does not explain physics. |
 
+## Round 3. What a new account has to do
+
+You said the railroad results were not good enough: the videos were long and the views low. So I went back to the data with a different question. Not "which topic has breakouts", but "what do new accounts that reached 1,000 subscribers have in common, and where do short videos work".
+
+**The unit here is the new account:** a channel whose account was created 120 days or less before I read it. There are 557 of them across the three rounds. "Reached 1,000 subscribers" means 1,000 or more subscribers that the visible views can account for; 87 did. Watch hours are an estimate (views times video length times 30% watched); 86 of those 87 also pass 4,000 hours on that estimate, so **subscribers are the binding half of the target, not watch hours.**
+
+### Video length
+
+| Group | New accounts | Reached 1,000 subscribers | 95% interval | Est. 4,000 hours too | 100k+ total views | Under 1,000 total views | Median total views | Median video length (min) | Median subs per 100 views (n) |
+|---|---|---|---|---|---|---|---|---|---|
+| Under 10 minutes | 71 | 3 (4%) | 1%–12% | 3 (4%) | 3 (4%) | 47 (66%) | 434 | 9 | 0.23 (7) |
+| 10 to 15 | 161 | 12 (7%) | 4%–13% | 12 (7%) | 17 (11%) | 92 (57%) | 572 | 12 | 0.43 (23) |
+| 15 to 20 | 86 | 11 (13%) | 7%–21% | 11 (13%) | 18 (21%) | 36 (42%) | 2,050 | 17 | 0.34 (20) |
+| 20 to 30 | 105 | 23 (22%) | 15%–31% | 22 (21%) | 31 (30%) | 27 (26%) | 16,406 | 23 | 0.39 (37) |
+| 30 to 60 | 79 | 24 (30%) | 21%–41% | 24 (30%) | 28 (35%) | 19 (24%) | 16,586 | 40 | 0.52 (32) |
+| Over 60 | 55 | 14 (25%) | 16%–38% | 14 (25%) | 14 (25%) | 21 (38%) | 4,931 | 122 | 0.47 (14) |
+| **All new accounts** | 557 | 87 (16%) | 13%–19% | 86 (15%) | 111 (20%) | 242 (43%) | 1,999 | 17 | 0.43 (133) |
+
+- **Short videos are where new accounts fail.** Under 15 minutes: 15 of 232 (6%) reached 1,000 subscribers, and about 60% have under 1,000 total views. From 20 to 60 minutes: 47 of 184 (26%).
+- This is the opposite of what you asked for, and it is the strongest pattern in the whole study. The workable compromise is 15 to 25 minutes, and there is one lane where that length is the best performer (below).
+
+### Videos published, and pace
+
+| Group | New accounts | Reached 1,000 subscribers | 95% interval | Est. 4,000 hours too | 100k+ total views | Under 1,000 total views | Median total views | Median video length (min) | Median subs per 100 views (n) |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 to 4 videos | 97 | 2 (2%) | 1%–7% | 2 (2%) | 3 (3%) | 86 (89%) | 74 | 13 | 0.45 (4) |
+| 5 to 9 | 134 | 7 (5%) | 3%–10% | 7 (5%) | 13 (10%) | 85 (63%) | 416 | 15 | 0.24 (17) |
+| 10 to 19 | 159 | 24 (15%) | 10%–21% | 24 (15%) | 37 (23%) | 49 (31%) | 4,068 | 20 | 0.39 (45) |
+| 20 to 30 (the most the page lists) | 167 | 54 (32%) | 26%–40% | 53 (32%) | 58 (35%) | 22 (13%) | 24,589 | 22 | 0.45 (67) |
+
+| Group | New accounts | Reached 1,000 subscribers | 95% interval | Est. 4,000 hours too | 100k+ total views | Under 1,000 total views | Median total views | Median video length (min) | Median subs per 100 views (n) |
+|---|---|---|---|---|---|---|---|---|---|
+| Under 1 a week | 93 | 3 (3%) | 1%–9% | 3 (3%) | 5 (5%) | 69 (74%) | 278 | 14 | 0.45 (8) |
+| 1 to 2 a week | 155 | 24 (15%) | 11%–22% | 24 (15%) | 30 (19%) | 70 (45%) | 2,031 | 17 | 0.40 (36) |
+| 2 to 3.5 a week (every 2 to 3 days) | 172 | 40 (23%) | 18%–30% | 40 (23%) | 50 (29%) | 51 (30%) | 8,152 | 20 | 0.43 (56) |
+| 3.5 to 7 a week | 114 | 18 (16%) | 10%–24% | 17 (15%) | 23 (20%) | 39 (34%) | 2,938 | 17 | 0.43 (30) |
+| Daily or more | 23 | 2 (9%) | 2%–27% | 2 (9%) | 3 (13%) | 13 (57%) | 866 | 35 | 0.47 (3) |
+
+- **Accounts with 20 or more videos reached 1,000 subscribers ten times as often as accounts with fewer than 10** (32% against 4%). Part of this is survivorship: channels that are working keep publishing. But no account got there on a handful of videos unless one went viral.
+- **Every 2 to 3 days is the best pace band** (23%). Daily uploading did worse (2 of 23).
+
+### How fast
+
+| Account age (days) | New accounts that old | With 1,000+ subscribers | With 1,000+ and est. 4,000 hours |
+|---|---|---|---|
+| 0 to 14 | 72 | 0 (0%) | 0 (0%) |
+| 15 to 21 | 51 | 6 (12%) | 6 (12%) |
+| 22 to 30 | 73 | 3 (4%) | 3 (4%) |
+| 31 to 45 | 131 | 20 (15%) | 19 (15%) |
+| 46 to 60 | 84 | 14 (17%) | 14 (17%) |
+| 61 to 90 | 83 | 26 (31%) | 26 (31%) |
+| 91 to 120 | 63 | 18 (29%) | 18 (29%) |
+
+- **Nobody in the sample did it in 14 days** (0 of 72). The fastest did it in 15 to 21 days (6 of 51).
+- The share keeps rising to about 30% at two to four months. A realistic expectation for a channel that works is three to eight weeks.
+
+### Which kind of channel
+
+Each account is placed by its own titles, not by the keyword that found it.
+
+| Group | New accounts | Reached 1,000 subscribers | 95% interval | Est. 4,000 hours too | 100k+ total views | Under 1,000 total views | Median total views | Median video length (min) | Median subs per 100 views (n) |
+|---|---|---|---|---|---|---|---|---|---|
+| True crime and mafia (excluded by the brief) | 4 | 4 (100%) | 51%–100% | 4 (100%) | 4 (100%) | 0 (0%) | 590,858 | 87 | 0.45 (4) |
+| Roads and highways | 5 | 2 (40%) | 12%–77% | 2 (40%) | 2 (40%) | 2 (40%) | 21,574 | 16 | 0.27 (2) |
+| Physics explainers | 15 | 5 (33%) | 15%–58% | 5 (33%) | 6 (40%) | 6 (40%) | 14,095 | 22 | 0.64 (6) |
+| Military history | 40 | 11 (28%) | 16%–43% | 11 (28%) | 14 (35%) | 18 (45%) | 2,795 | 18 | 0.46 (15) |
+| Great Lakes | 4 | 1 (25%) | 5%–70% | 1 (25%) | 2 (50%) | 0 (0%) | 87,774 | 13 | 0.62 (2) |
+| Aviation | 4 | 1 (25%) | 5%–70% | 1 (25%) | 1 (25%) | 2 (50%) | 5,760 | 12 | 0.40 (1) |
+| Railroads | 24 | 5 (21%) | 9%–40% | 5 (21%) | 4 (17%) | 8 (33%) | 20,966 | 19 | 0.54 (8) |
+| US states and regions | 39 | 8 (21%) | 11%–36% | 8 (21%) | 9 (23%) | 14 (36%) | 3,700 | 21 | 0.41 (14) |
+| (no family: mixed or other topics) | 236 | 37 (16%) | 12%–21% | 36 (15%) | 47 (20%) | 88 (37%) | 2,616 | 16 | 0.41 (56) |
+| Nostalgia / vanished America | 27 | 3 (11%) | 4%–28% | 3 (11%) | 5 (19%) | 13 (48%) | 1,013 | 15 | 0.50 (8) |
+| Everyday life in the past | 10 | 1 (10%) | 2%–40% | 1 (10%) | 2 (20%) | 6 (60%) | 542 | 14 | 0.73 (2) |
+| Geography explainers | 21 | 2 (10%) | 3%–29% | 2 (10%) | 3 (14%) | 14 (67%) | 868 | 13 | 0.17 (3) |
+| Sleep / fall-asleep history | 32 | 3 (9%) | 3%–24% | 3 (9%) | 3 (9%) | 21 (66%) | 418 | 115 | 2.50 (3) |
+| Company / brand stories | 43 | 4 (9%) | 4%–22% | 4 (9%) | 5 (12%) | 23 (53%) | 559 | 15 | 0.43 (5) |
+| Industry and farming tours | 15 | 0 (0%) | 0%–20% | 0 (0%) | 2 (13%) | 5 (33%) | 2,870 | 19 | 0.21 (2) |
+| Ancient / medieval history | 33 | 0 (0%) | 0%–10% | 0 (0%) | 2 (6%) | 18 (55%) | 650 | 17 | 0.28 (2) |
+| Earth history / prehistoric | 5 | 0 (0%) | 0%–43% | 0 (0%) | 0 (0%) | 4 (80%) | 177 | 14 | – |
+
+The same families split by length:
+
+| Group | New accounts | Reached 1,000 subscribers | 95% interval | Est. 4,000 hours too | 100k+ total views | Under 1,000 total views | Median total views | Median video length (min) | Median subs per 100 views (n) |
+|---|---|---|---|---|---|---|---|---|---|
+| True crime and mafia (excluded by the brief), 20 min or more | 4 | 4 (100%) | 51%–100% | 4 (100%) | 4 (100%) | 0 (0%) | 590,858 | 87 | 0.45 (4) |
+| Roads and highways, under 20 min | 3 | 1 (33%) | 6%–79% | 1 (33%) | 1 (33%) | 2 (67%) | 156 | 14 | 0.28 (1) |
+| Roads and highways, 20 min or more | 2 | 1 (50%) | 9%–91% | 1 (50%) | 1 (50%) | 0 (0%) | 259,920 | 31 | 0.26 (1) |
+| Physics explainers, under 20 min | 6 | 1 (17%) | 3%–56% | 1 (17%) | 1 (17%) | 4 (67%) | 352 | 14 | 0.35 (1) |
+| Physics explainers, 20 min or more | 9 | 4 (44%) | 19%–73% | 4 (44%) | 5 (56%) | 2 (22%) | 186,926 | 28 | 0.83 (5) |
+| Military history, under 20 min | 21 | 5 (24%) | 11%–45% | 5 (24%) | 6 (29%) | 12 (57%) | 659 | 12 | 0.40 (6) |
+| Military history, 20 min or more | 19 | 6 (32%) | 15%–54% | 6 (32%) | 8 (42%) | 6 (32%) | 12,805 | 40 | 0.49 (9) |
+| Great Lakes, under 20 min | 3 | 1 (33%) | 6%–79% | 1 (33%) | 1 (33%) | 0 (0%) | 4,057 | 12 | 0.93 (1) |
+| Great Lakes, 20 min or more | 1 | 0 (0%) | 0%–79% | 0 (0%) | 1 (100%) | 0 (0%) | 171,490 | 29 | 0.32 (1) |
+| Aviation, under 20 min | 4 | 1 (25%) | 5%–70% | 1 (25%) | 1 (25%) | 2 (50%) | 5,760 | 12 | 0.40 (1) |
+| Railroads, under 20 min | 13 | 0 (0%) | 0%–23% | 0 (0%) | 1 (8%) | 8 (62%) | 310 | 13 | 0.15 (3) |
+| Railroads, 20 min or more | 11 | 5 (45%) | 21%–72% | 5 (45%) | 3 (27%) | 0 (0%) | 46,433 | 50 | 0.64 (5) |
+| US states and regions, under 20 min | 18 | 1 (6%) | 1%–26% | 1 (6%) | 1 (6%) | 10 (56%) | 687 | 14 | 0.37 (3) |
+| US states and regions, 20 min or more | 21 | 7 (33%) | 17%–55% | 7 (33%) | 8 (38%) | 4 (19%) | 56,198 | 25 | 0.42 (11) |
+| Nostalgia / vanished America, under 20 min | 17 | 0 (0%) | 0%–18% | 0 (0%) | 0 (0%) | 11 (65%) | 247 | 13 | 0.48 (2) |
+| Nostalgia / vanished America, 20 min or more | 10 | 3 (30%) | 11%–60% | 3 (30%) | 5 (50%) | 2 (20%) | 165,295 | 30 | 0.51 (6) |
+| Everyday life in the past, under 20 min | 8 | 0 (0%) | 0%–32% | 0 (0%) | 1 (12%) | 6 (75%) | 450 | 11 | 0.21 (1) |
+| Everyday life in the past, 20 min or more | 2 | 1 (50%) | 9%–91% | 1 (50%) | 1 (50%) | 0 (0%) | 62,416 | 34 | 1.26 (1) |
+| Geography explainers, under 20 min | 16 | 2 (12%) | 3%–36% | 2 (12%) | 3 (19%) | 12 (75%) | 550 | 11 | 0.17 (3) |
+| Geography explainers, 20 min or more | 5 | 0 (0%) | 0%–43% | 0 (0%) | 0 (0%) | 2 (40%) | 3,266 | 21 | – |
+| Sleep / fall-asleep history, under 20 min | 1 | 0 (0%) | 0%–79% | 0 (0%) | 0 (0%) | 1 (100%) | 418 | 15 | – |
+| Sleep / fall-asleep history, 20 min or more | 31 | 3 (10%) | 3%–25% | 3 (10%) | 3 (10%) | 20 (65%) | 418 | 116 | 2.50 (3) |
+| Company / brand stories, under 20 min | 28 | 1 (4%) | 1%–18% | 1 (4%) | 1 (4%) | 20 (71%) | 382 | 13 | 0.61 (1) |
+| Company / brand stories, 20 min or more | 15 | 3 (20%) | 7%–45% | 3 (20%) | 4 (27%) | 3 (20%) | 3,308 | 26 | 0.39 (4) |
+| Industry and farming tours, under 20 min | 8 | 0 (0%) | 0%–32% | 0 (0%) | 0 (0%) | 4 (50%) | 1,152 | 13 | – |
+| Industry and farming tours, 20 min or more | 7 | 0 (0%) | 0%–35% | 0 (0%) | 2 (29%) | 1 (14%) | 6,970 | 32 | 0.21 (2) |
+| Ancient / medieval history, under 20 min | 21 | 0 (0%) | 0%–15% | 0 (0%) | 2 (10%) | 12 (57%) | 650 | 11 | 0.28 (2) |
+| Ancient / medieval history, 20 min or more | 12 | 0 (0%) | 0%–24% | 0 (0%) | 0 (0%) | 6 (50%) | 1,406 | 24 | – |
+| Earth history / prehistoric, under 20 min | 3 | 0 (0%) | 0%–56% | 0 (0%) | 0 (0%) | 3 (100%) | 177 | 12 | – |
+| Earth history / prehistoric, 20 min or more | 2 | 0 (0%) | 0%–66% | 0 (0%) | 0 (0%) | 1 (50%) | 757 | 44 | – |
+
+- **Military history is the only family where videos under 20 minutes work** (5 of 21). Railroads under 20 minutes: 0 of 13. Nostalgia: 0 of 17. Company stories: 1 of 28. US states: 1 of 18.
+- **Railroads work only as long histories.** At 20 minutes or more, 5 of 11 reached 1,000 subscribers and none is under 1,000 views, but their median video is 50 minutes, and the winners took 41 to 119 days and have 36,000 to 285,000 total views.
+- **Physics at 20 minutes or more** is 4 of 9, with the highest typical views (median 186,926).
+- **Dead for new accounts in this sample:** ancient and medieval history (0 of 33), industry tours (0 of 15), sleep history (3 of 32), company stories (4 of 43), geography explainers (2 of 21).
+- Every family row rests on 4 to 43 accounts. The intervals overlap; only the big contrasts (length, number of videos) are safe.
+
+### Title format
+
+| Group | New accounts | Reached 1,000 subscribers | 95% interval | Est. 4,000 hours too | 100k+ total views | Under 1,000 total views | Median total views | Median video length (min) | Median subs per 100 views (n) |
+|---|---|---|---|---|---|---|---|---|---|
+| "Every ... explained" | 7 | 3 (43%) | 16%–75% | 3 (43%) | 3 (43%) | 2 (29%) | 14,095 | 18 | 0.27 (3) |
+| Numbered list (title opens with a number) | 60 | 17 (28%) | 19%–41% | 17 (28%) | 16 (27%) | 16 (27%) | 19,218 | 23 | 0.45 (22) |
+| (no single format) | 320 | 51 (16%) | 12%–20% | 50 (16%) | 71 (22%) | 124 (39%) | 2,402 | 18 | 0.41 (83) |
+| Whole story in N minutes ("The ENTIRE history of ...") | 87 | 12 (14%) | 8%–23% | 12 (14%) | 14 (16%) | 53 (61%) | 483 | 17 | 0.58 (16) |
+| Opens with "Why" | 43 | 3 (7%) | 2%–19% | 3 (7%) | 4 (9%) | 23 (53%) | 677 | 13 | 0.24 (6) |
+| Opens with "How" | 38 | 1 (3%) | 0%–13% | 1 (3%) | 3 (8%) | 23 (61%) | 418 | 12 | 0.25 (3) |
+| Opens with "What happened to" | 2 | 0 (0%) | 0%–66% | 0 (0%) | 0 (0%) | 1 (50%) | 9,384 | 52 | – |
+
+- **The "ENTIRE history of … in N minutes" format is a trap for latecomers.** 87 new accounts use it; 12 reached 1,000 subscribers and 53 have under 1,000 views.
+- **Channels built on "Why …" or "How …" titles did worst** (4 of 81).
+
+### The first 45 days only
+
+| Group | New accounts | Reached 1,000 subscribers | 95% interval | Est. 4,000 hours too | 100k+ total views | Under 1,000 total views | Median total views | Median video length (min) | Median subs per 100 views (n) |
+|---|---|---|---|---|---|---|---|---|---|
+| **All accounts 15 to 45 days old** | 255 | 29 (11%) | 8%–16% | 28 (11%) | 44 (17%) | 122 (48%) | 1,256 | 17 | 0.43 (53) |
+| Median video under 15 min | 117 | 7 (6%) | 3%–12% | 7 (6%) | 10 (9%) | 73 (62%) | 501 | 12 | 0.45 (15) |
+| 15 to 30 min | 80 | 13 (16%) | 10%–26% | 12 (15%) | 20 (25%) | 30 (38%) | 2,122 | 20 | 0.33 (23) |
+| 30 min or more | 58 | 9 (16%) | 8%–27% | 9 (16%) | 14 (24%) | 19 (33%) | 4,394 | 51 | 0.46 (15) |
+| Under 2 videos a week | 97 | 5 (5%) | 2%–12% | 5 (5%) | 6 (6%) | 70 (72%) | 304 | 14 | 0.46 (7) |
+| 2 to 3.5 a week | 71 | 9 (13%) | 7%–22% | 9 (13%) | 17 (24%) | 25 (35%) | 3,210 | 17 | 0.31 (21) |
+| 3.5 a week or more | 87 | 15 (17%) | 11%–27% | 14 (16%) | 21 (24%) | 27 (31%) | 3,418 | 20 | 0.44 (25) |
+| Family: Physics explainers | 7 | 2 (29%) | 8%–64% | 2 (29%) | 3 (43%) | 2 (29%) | 24,536 | 20 | 0.41 (3) |
+| Family: Military history | 19 | 6 (32%) | 15%–54% | 6 (32%) | 7 (37%) | 8 (42%) | 3,425 | 23 | 0.44 (8) |
+| Family: Railroads | 5 | 1 (20%) | 4%–62% | 1 (20%) | 1 (20%) | 2 (40%) | 8,857 | 25 | 0.67 (1) |
+| Family: US states and regions | 21 | 2 (10%) | 3%–29% | 2 (10%) | 2 (10%) | 9 (43%) | 1,280 | 20 | 0.45 (4) |
+| Family: (no family: mixed or other topics) | 105 | 11 (10%) | 6%–18% | 10 (10%) | 21 (20%) | 47 (45%) | 1,600 | 15 | 0.32 (24) |
+| Family: Nostalgia / vanished America | 15 | 0 (0%) | 0%–20% | 0 (0%) | 1 (7%) | 7 (47%) | 1,013 | 14 | 0.48 (4) |
+| Family: Everyday life in the past | 7 | 1 (14%) | 3%–51% | 1 (14%) | 1 (14%) | 5 (71%) | 484 | 13 | 1.26 (1) |
+| Family: Geography explainers | 11 | 1 (9%) | 2%–38% | 1 (9%) | 1 (9%) | 9 (82%) | 330 | 13 | 1.95 (1) |
+| Family: Sleep / fall-asleep history | 10 | 0 (0%) | 0%–28% | 0 (0%) | 0 (0%) | 6 (60%) | 632 | 134 | – |
+| Family: Company / brand stories | 19 | 1 (5%) | 1%–25% | 1 (5%) | 2 (11%) | 11 (58%) | 515 | 14 | 0.44 (2) |
+| Family: Industry and farming tours | 9 | 0 (0%) | 0%–30% | 0 (0%) | 1 (11%) | 4 (44%) | 2,150 | 13 | 0.20 (1) |
+| Family: Ancient / medieval history | 16 | 0 (0%) | 0%–19% | 0 (0%) | 0 (0%) | 9 (56%) | 682 | 14 | – |
+
+- **Military history leads for a fast start:** 6 of 19 accounts aged 15 to 45 days already had 1,000 subscribers, against 29 of 255 overall.
+
+### Inside military history
+
+47 new accounts; 12 reached 1,000 subscribers. (7 of them sit in another family in table 2 because another topic is stronger.)
+
+| Group | New accounts | Reached 1,000 subscribers | Under 1,000 total views | Median total views |
+|---|---|---|---|---|
+| Titles follow "The ENTIRE history of ... in N minutes" | 16 | 2 (12%) | 12 (75%) | 190 |
+| Any other title format | 31 | 10 (32%) | 9 (29%) | 18,992 |
+| Median video under 15 minutes | 17 | 1 (6%) | 13 (76%) | 134 |
+| 15 to 25 minutes | 13 | 6 (46%) | 4 (31%) | 213,751 |
+| 25 to 60 minutes | 13 | 4 (31%) | 3 (23%) | 12,805 |
+| Over 60 minutes | 4 | 1 (25%) | 1 (25%) | 126,740 |
+| 1 to 9 videos published | 21 | 2 (10%) | 14 (67%) | 134 |
+| 10 or more videos published | 26 | 10 (38%) | 7 (27%) | 136,248 |
+| 10 or more videos and not the ENTIRE-history format | 20 | 9 (45%) | 4 (20%) | 176,838 |
+
+The 12 that reached 1,000 subscribers: median account age 44 days, median 16 videos, median video length 23 minutes, median 2.3 videos a week, median views per video 9,624.
+
+- **The recipe that worked:** 15 to 25 minute videos (6 of 13), at least 10 of them (10 of 26), and not the ENTIRE-history format (9 of 20 with both of the last two).
+- **What failed:** short generic battle summaries (1 of 17 under 15 minutes) and copies of the ENTIRE-history titles (2 of 16).
+- **What the winners have in common is a device of their own:** day by day (Battle Calendar), "analyzed like chess" (History Analyzed Like Chess: 3,500 subscribers in 31 days), simulations (RealityMargin), what captured generals said (Reich on Record), colour footage (InsideWorldWarTwo). This is my reading of their titles.
+
+The new military accounts that reached 1,000 subscribers:
+
+| Channel | Account age (days) | Videos | Median length (min) | Subscribers | Visible views | Est. watch hours | Best video |
+|---|---|---|---|---|---|---|---|
+| [Battle Calendar](https://www.youtube.com/channel/UCJvS3kGOHsyej5OP9qunupg) | 17 | 5 | 23 | 2,160 | 911,557 | 100,179 | [The Six Day War Explained (Day by Day)](https://www.youtube.com/watch?v=fGNqaRLYUpo) — 881,637 |
+| [WW2 Lost Chronicles](https://www.youtube.com/channel/UCXkWqjbJG4SHWzUwcC_Jcgg) | 20 | 11 | 52 | 1,060 | 210,921 | 57,495 | [A German POW Expected to Dig His Own Grave. What Happened Next Will Shock You.](https://www.youtube.com/watch?v=JQHGAQ1jarA) — 69,522 |
+| [History Analyzed Like Chess](https://www.youtube.com/channel/UCXWKpzh3gTBTi4myq8nnRXQ) | 31 | 20 | 12 | 3,500 | 654,283 | 34,409 | [Napoleon’s Invasion of Russia, Analyzed Like Chess](https://www.youtube.com/watch?v=GfI5rCshpe4) — 142,000 |
+| [History Nerds](https://www.youtube.com/channel/UCH_yg50P7uflAFkYRlwf4gg) | 33 | 30 | 64 | 1,660 | 358,028 | 125,555 | [Did Hitler Almost Win WW2?](https://www.youtube.com/watch?v=Nf3RaTQYlwQ) — 63,000 |
+| [Ember History](https://www.youtube.com/channel/UCqYisXeiTkfOi-hlYnMH65A) | 40 | 7 | 19 | 1,960 | 478,869 | 47,066 | [The ENTIRETY of World War II, Explained](https://www.youtube.com/watch?v=bm-X5cp8sQM) — 456,974 |
+| [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ) | 41 | 15 | 17 | 2,260 | 786,106 | 69,548 | [They Asked Rundstedt What Surprised Germany About Russia. He Named One Thing.](https://www.youtube.com/watch?v=tvIE2G2IZwQ) — 460,852 |
+| [War X-Ray](https://www.youtube.com/channel/UCp_7bZOdULYSPRrm9ygBpNA) | 58 | 10 | 23 | 1,040 | 213,751 | 51,935 | [How Japan Lost the Pacific War: The Full Story](https://www.youtube.com/watch?v=Gjy1sZ-Z6-U) — 171,929 |
+| [Forgotten Valor](https://www.youtube.com/channel/UCOt4zLyfqEN2-e8e6xp1N6w) | 59 | 16 | 27 | 1,160 | 145,007 | 20,079 | [American Revolution: The Battle of Kings Mountain, 1780](https://www.youtube.com/watch?v=_2LgU06saUU) — 82,391 |
+| [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A) | 64 | 23 | 17 | 9,650 | 1,972,411 | 165,042 | [The ENTIRE History of the Vietnam War in 17 Minutes](https://www.youtube.com/watch?v=OqKTrSlQXSA) — 986,998 |
+| [RealityMargin](https://www.youtube.com/channel/UCb4wcO1yICDNqw-iw2Emnfw) | 80 | 13 | 17 | 2,980 | 767,519 | 88,893 | [How Close Germany Came to Winning WW2 (500,000 Simulations)](https://www.youtube.com/watch?v=9pu6C4U4aJ8) — 313,545 |
+| [InsideWorldWarTwo](https://www.youtube.com/channel/UCzG5opghptFgBPxyTDLys9g) | 115 | 16 | 51 | 8,550 | 1,198,920 | 280,727 | [Battle of Midway in Color: Real Footage John Ford Filmed Under Fire](https://www.youtube.com/watch?v=B9aHz4XJGXg) — 402,301 |
+
+**Military titles: 951 titles from 60 channels under 20,000 subscribers; baseline breakout rate 22.2%**
+
+| Title feature | Titles | Breakouts | Breakout rate | vs baseline | 95% interval |
+|---|---|---|---|---|---|
+| Names Hitler | 74 | 25 | 33.8% | 1.52x | 24%–45% |
+| "ENTIRE" or "in N minutes" | 109 | 35 | 32.1% | 1.45x | 24%–41% |
+| US Civil War or Revolution | 51 | 16 | 31.4% | 1.41x | 20%–45% |
+| Names a commander or leader | 123 | 38 | 30.9% | 1.39x | 23%–40% |
+| Has "explained" | 90 | 22 | 24.4% | 1.10x | 17%–34% |
+| Under 50 characters | 181 | 44 | 24.3% | 1.10x | 19%–31% |
+| Second World War | 301 | 69 | 22.9% | 1.03x | 19%–28% |
+| Has a year | 245 | 56 | 22.9% | 1.03x | 18%–29% |
+| 50 to 90 characters | 682 | 152 | 22.3% | 1.00x | 19%–26% |
+| Opens with "What" | 36 | 8 | 22.2% | 1.00x | 12%–38% |
+| Ancient, medieval or Napoleonic | 68 | 14 | 20.6% | 0.93x | 13%–32% |
+| Has "Battle of" | 82 | 16 | 19.5% | 0.88x | 12%–29% |
+| Opens with "How" | 68 | 13 | 19.1% | 0.86x | 12%–30% |
+| Has a vertical-bar separator | 348 | 64 | 18.4% | 0.83x | 15%–23% |
+| Has "Documentary" | 180 | 32 | 17.8% | 0.80x | 13%–24% |
+| Vietnam, Korea or Cold War | 52 | 9 | 17.3% | 0.78x | 9%–30% |
+| Over 90 characters | 88 | 15 | 17.0% | 0.77x | 11%–26% |
+| Opens with "Why" | 67 | 11 | 16.4% | 0.74x | 9%–27% |
+| Two sentences | 105 | 13 | 12.4% | 0.56x | 7%–20% |
+| Has a question mark | 75 | 7 | 9.3% | 0.42x | 5%–18% |
+
+**By video length (the same titles):**
+
+| Length | Videos | Median views | Share with 50,000+ views | Breakout rate |
+|---|---|---|---|---|
+| 8 to 15 minutes | 229 | 108 | 4.4% | 19.2% |
+| 15 to 25 | 165 | 1,839 | 11.5% | 25.5% |
+| 25 to 45 | 189 | 898 | 5.3% | 24.3% |
+| Over 45 | 368 | 1,200 | 5.2% | 21.5% |
+
+- **15 to 25 minutes is the best length** here: median 1,839 views and 11.5% of videos past 50,000, against 4% to 5% for every other length.
+- **Naming a commander helps** (30.9% against a 22.2% baseline; the interval starts just above the baseline). So do US Civil War and Revolution subjects (31.4%, small sample).
+- **Question marks, two-sentence titles, "Why" openers, "Documentary" and the vertical bar all do worse.**
+
+Biggest breakouts on small military channels, word for word:
+
+- [Battle of Dara (530): The Brilliant Defense — How Roman Trenches Annihilated the Persian Army](https://www.youtube.com/watch?v=qdpfrHfYwWk) — 1,049,402 views, 30 min, 1719x median, [Ancient Warfare History](https://www.youtube.com/channel/UCykA58zeWQgTSG_G0_JGZ3g)
+- [The ENTIRE History of the Vietnam War in 17 Minutes](https://www.youtube.com/watch?v=OqKTrSlQXSA) — 986,998 views, 17 min, 41x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
+- [The Six Day War Explained (Day by Day)](https://www.youtube.com/watch?v=fGNqaRLYUpo) — 881,637 views, 22 min, 182x median, [Battle Calendar](https://www.youtube.com/channel/UCJvS3kGOHsyej5OP9qunupg)
+- [They Asked Rundstedt What Surprised Germany About Russia. He Named One Thing.](https://www.youtube.com/watch?v=tvIE2G2IZwQ) — 460,852 views, 12 min, 39x median, [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ)
+- [The ENTIRETY of World War II, Explained](https://www.youtube.com/watch?v=bm-X5cp8sQM) — 456,974 views, 20 min, 96x median, [Ember History](https://www.youtube.com/channel/UCqYisXeiTkfOi-hlYnMH65A)
+- [Battle of Midway in Color: Real Footage John Ford Filmed Under Fire](https://www.youtube.com/watch?v=B9aHz4XJGXg) — 402,301 views, 42 min, 14x median, [InsideWorldWarTwo](https://www.youtube.com/channel/UCzG5opghptFgBPxyTDLys9g)
+- [World War 1 / Hindenburg’s Trap at Tannenberg: How an Army Was Destroyed](https://www.youtube.com/watch?v=t_iqdttsQM0) — 393,557 views, 22 min, 111x median, [History 101](https://www.youtube.com/channel/UC9n3N6XpqfY5rwa9Bpp7rGw)
+- [The Battle for Mosul / Full Documentary on the Fight Against ISIS](https://www.youtube.com/watch?v=7OtY9yPF_VM) — 330,000 views, 85 min, 549x median, [Valorous TV Documentaries & History](https://www.youtube.com/channel/UCKSJwyV6wB49CL5VpyUBeGA)
+- [How Close Germany Came to Winning WW2 (500,000 Simulations)](https://www.youtube.com/watch?v=9pu6C4U4aJ8) — 313,545 views, 28 min, 17x median, [RealityMargin](https://www.youtube.com/channel/UCb4wcO1yICDNqw-iw2Emnfw)
+- [The Korean War Explained in 17 Minutes](https://www.youtube.com/watch?v=Kl6j9ECLSEQ) — 291,952 views, 17 min, 12x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
+- [Life in Germany After the Fall of the Nazis (1945-1946) / Documentary](https://www.youtube.com/watch?v=JmuvGHmQB6k) — 261,000 views, 62 min, 1055x median, [Frontline War Memoirs](https://www.youtube.com/channel/UC5Qxz4faHNjRVX-A-gYfweg)
+- [Every Major Unit of the Napoleonic Wars Explained in 8 Minutes](https://www.youtube.com/watch?v=W_JgexNNEFc) — 236,389 views, 8 min, 160x median, [Imperium Bellum](https://www.youtube.com/channel/UCQ5007Mp9WjXmyyI3YwblFQ)
+- [How Ulysses S. Grant Broke Lee's Army, and Why No Other Union General Could](https://www.youtube.com/watch?v=bXI2gG15sNA) — 230,408 views, 104 min, 9x median, [The Civil War Archive](https://www.youtube.com/channel/UCDHByN_U4H-XdfU4GHcZToA)
+- [U.S. ARMY IN WORLD WAR II: The Force That Fought Across Europe and the Pacific / History Documentary](https://www.youtube.com/watch?v=IPl1TRTvnn8) — 221,068 views, 61 min, 392x median, [Armies Of History](https://www.youtube.com/channel/UCcYCfk23-EVIx0hUf4zza6w)
+- [The 4 Words That Started World War 3](https://www.youtube.com/watch?v=uWcNAVD4TK0) — 216,920 views, 24 min, 12x median, [RealityMargin](https://www.youtube.com/channel/UCb4wcO1yICDNqw-iw2Emnfw)
+- [The ENTIRE Story of D-Day in 17 Minutes / WW2 Documentary](https://www.youtube.com/watch?v=l8S0IeMpgZU) — 216,914 views, 18 min, 354x median, [The Real Archive](https://www.youtube.com/channel/UCx8nzPhXqBG_RPxAoWyRzVw)
+- [How Japan Lost the Pacific War: The Full Story](https://www.youtube.com/watch?v=Gjy1sZ-Z6-U) — 171,929 views, 53 min, 65x median, [War X-Ray](https://www.youtube.com/channel/UCp_7bZOdULYSPRrm9ygBpNA)
+- [They Asked Rundstedt Why Germany Let the British Army Escape at Dunkirk. He Named One Order.](https://www.youtube.com/watch?v=07ypeEs0Le4) — 158,651 views, 17 min, 13x median, [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ)
+- [From Rise to Fall: Bismarck's Germany](https://www.youtube.com/watch?v=p4trqY07P_8) — 152,000 views, 70 min, 43x median, [History 101](https://www.youtube.com/channel/UC9n3N6XpqfY5rwa9Bpp7rGw)
+- [How Joshua Chamberlain’s 386 Men Saved The Entire Union Army In 20 Minutes — Little Round Top](https://www.youtube.com/watch?v=Q7yGDto1BOw) — 132,263 views, 21 min, 5x median, [The Civil War Archive](https://www.youtube.com/channel/UCDHByN_U4H-XdfU4GHcZToA)
+- [Okinawa 1945: 82 Days of the Pacific War's Bloodiest Battle in Color](https://www.youtube.com/watch?v=wcgwSwwFXA8) — 127,685 views, 46 min, 4x median, [InsideWorldWarTwo](https://www.youtube.com/channel/UCzG5opghptFgBPxyTDLys9g)
+- [Why Japan Underestimated Americans During WWII](https://www.youtube.com/watch?v=SurtvpTI68k) — 126,000 views, 77 min, 16x median, [WWII: Untold Stories](https://www.youtube.com/channel/UCc0wu1kDnKVP8ag8qJwJXHg)
+- [How Sherman Spent His Final Years — The Battles He Faced After the Civil War](https://www.youtube.com/watch?v=EzU5kA04D6I) — 114,407 views, 12 min, 4x median, [The Civil War Archive](https://www.youtube.com/channel/UCDHByN_U4H-XdfU4GHcZToA)
+- [The War in Afghanistan Explained in 17 Minutes](https://www.youtube.com/watch?v=WZSGmI1m-GI) — 111,055 views, 18 min, 5x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
+
 ## Step 9. The top three, and the pick
 
-All three lanes below passed the policy check in Step 8. The shares for the three cannot be told apart statistically: every one rests on 11 to 30 new channels. What separates them is the size of the wins, how well views turn into subscribers, the policy picture, and your stated preferences.
+All three passed the policy check in Step 8. The numbers are for new accounts (created 120 days or less before I read them) across all three rounds. Every row rests on 9 to 40 accounts, so the intervals are wide and the three cannot be cleanly ranked on the share alone. What separates them is video length, speed, size of the wins and how much work each video takes.
 
-| Measure (content lane, both rounds) | Railroads | Military history | Science explainers |
+| Measure | Military history (all lengths) | Railroads, 20 minutes or more | Physics, 20 minutes or more |
 |---|---|---|---|
-| Small channels with a 50,000+ video | 14 of 37 (38%) | 11 of 35 (31%) | 8 of 14 (57%) |
-| New channels in the sample | 20 | 30 | 11 |
-| New channels with a hit (30,000+) | 7 (35%) | 10 (33%) | 4 (36%) |
-| New channels struggling | 9 (45%) | 19 (63%) | 7 (64%) |
-| New channels with 100,000+ total views | 6 (30%) | 8 (27%) | 4 (36%) |
-| New channels with 1,000+ subscribers | 3 (15%) | 6 (20%) | 3 (27%) |
-| Median total views of a new channel | 26,434 | 7,332 | 7,717 |
-| Median views of a video 3 to 14 days old (small channels) | 1,374 | 138 | 1,778 |
-| Subscribers per 100 views (new channels with 50,000+ views) | 0.49 (n=9) | 0.46 (n=10) | 0.73 (n=4) |
-| Biggest total for a new channel | 494,125 views, 765 subscribers | 1,972,411 views, 9,650 subscribers | 4,361,427 views, 36,700 subscribers |
+| New accounts in the sample | 40 | 11 | 9 |
+| Reached 1,000 subscribers | 11 (28%, interval 16%–43%) | 5 (45%, 21%–72%) | 4 (44%, 19%–73%) |
+| Under 1,000 total views | 18 (45%) | 0 | 2 (22%) |
+| 100,000+ total views | 14 (35%) | 3 (27%) | 5 (56%) |
+| Median total views | 2,795 | 46,433 | 186,926 |
+| Median video length | 18 minutes | 50 minutes | 28 minutes |
+| Subscribers per 100 views | 0.46 (n=15) | 0.64 (n=5) | 0.83 (n=5) |
+| Accounts 15 to 45 days old with 1,000 subscribers | 6 of 19 | 1 of 5 (all railroad lengths) | 2 of 7 (all physics lengths) |
+| Same family with videos under 20 minutes | 5 of 21 | 0 of 13 | 1 of 6 |
+| Account age of the winners | 17 to 115 days | 41 to 119 days | 35 to 101 days |
+| Biggest new account | 1,972,411 views, 9,650 subscribers | 285,424 views, 1,840 subscribers | 4,361,427 views, 36,700 subscribers |
 
-### 1. American railroad history and engineering (the pick)
+### 1. Military-history explainers, 15 to 25 minutes (the pick)
 
-**Why.** It has the best floor in the sample. The median new railroad channel has 26,434 total views against 1,286 for all 454 new channels, and 45% of its new channels are struggling against about 70% overall. A railroad video 3 to 14 days old on a small channel has a median of 1,374 views against 288 for all lanes. 14 of 37 small railroad channels (38%) have a 50,000+ video in the last six months.
+**Why.**
 
-**Proof.**
+- **It is the one family where the length you want works.** New military accounts whose median video is 15 to 25 minutes: 6 of 13 reached 1,000 subscribers, median 213,751 total views. On small military channels a 15 to 25 minute video has a median of 1,839 views and 11.5% pass 50,000; every other length is at 4% to 5%.
+- **It is the fastest.** 6 of 19 military accounts aged 15 to 45 days already had 1,000 subscribers. Of the 6 accounts in the whole study that got there within 21 days, 2 are military (17 and 20 days old); no other family has more than one.
+- **It has the views.** Six new military accounts have more than 650,000 total views.
+- **The losers are identifiable.** Short generic battle summaries (1 of 17 under 15 minutes) and copies of the ENTIRE-history titles (2 of 16). New war accounts with 10 or more videos and their own format: 9 of 20 reached 1,000 subscribers.
 
-- [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw): 2,300 subscribers, account created 2025-11-04, 30 videos listed. Best: [Why Railroads Leave Old Ties Lying by the Tracks](https://www.youtube.com/watch?v=ea4gHnw7BPU) (394,561 views); [Why Railroads Leave Rails Lying in the Grass?](https://www.youtube.com/watch?v=muiy6Li9jrw) (186,000 views); [Why Railroad Bridges Have Extra Rails Down the Middle](https://www.youtube.com/watch?v=3S9UoHocnt8) (181,484 views).
-- [Right of Way Files.](https://www.youtube.com/channel/UCA72gOZqh3hr8GgIOZsxWdw): 765 subscribers, first listed upload about 30 days ago, account created 2026-09-30, 26 videos listed. Best: [In 1961, Two American Railroads Bought German Diesels. By 1968, All 6 Were Retired](https://www.youtube.com/watch?v=AubW6HhAhyU) (196,751 views); [In 1946, New York Central Raced Its Best Steam Engine Against a Diesel. By 1956, All 27 Were Scrap](https://www.youtube.com/watch?v=H3vsvB9iHSg) (71,972 views); [In 1926, Union Pacific Built 88 Engines With 12 Driving Wheels. Nobody Else Wanted One](https://www.youtube.com/watch?v=GeIBdz0pYQg) (66,000 views).
-- [Age of Rails](https://www.youtube.com/channel/UCsIFYmdveIszZDXwxdVC3tg): 414 subscribers, first listed upload about 61 days ago, account created 2026-09-21, 25 videos listed. Best: [The Incredible Engineering of Union Pacific's Gas Turbine Locomotives](https://www.youtube.com/watch?v=yyG5N9GxgXs) (215,767 views); [Steam Locomotives Scrapped Decades Ago are Being Built Again](https://www.youtube.com/watch?v=IY2N4THaLaY) (76,620 views); [The Incredible Engineering of the Union Pacific Big Boy](https://www.youtube.com/watch?v=TqpnVG7CpOA) (3,300 views).
-- [The American Sidefile](https://www.youtube.com/channel/UC8AUfpcF_qbhZov1Y3AfLfw): 310 subscribers, first listed upload about 17 days ago, account created 2026-03-28, 12 videos listed. Best: [The PRR S-2: The Steam Locomotive That Was Supposed to Change American Railroads](https://www.youtube.com/watch?v=n7TRA7cJ144) (65,614 views); [H-24-66 Train Master: Fairbanks-Morse's Engineering Gamble That Failed to Win America's Railroads](https://www.youtube.com/watch?v=DxYcg8dSu3E) (10,275 views); [GE U25B: The Locomotive That Started a New Rivalry with ALCO in America](https://www.youtube.com/watch?v=5M_apZmGymU) (6,802 views).
-- [Australia’s Lost Journeys](https://www.youtube.com/channel/UCCmhlPsWzto9gYJurK7CnRQ): 1,090 subscribers, first listed upload about 35 days ago, account created 2026-10-24, 15 videos listed. Best: [The Rise and Fall of Australia's Most Luxurious Train: Spirit of Progress](https://www.youtube.com/watch?v=YMfYKaMUqsc) (42,334 views); [Why Australia Couldn't Save Its Greatest Overnight Train: Southern Aurora](https://www.youtube.com/watch?v=lmalTKZMtkQ) (22,259 views); [The Rise and Fall of the Fun Ship Every Australian Remembers: Fairstar](https://www.youtube.com/watch?v=r7DriOq5J5s) (19,520 views).
-- [Forgotten Railroad History](https://www.youtube.com/channel/UCmwBI3jGJIvG3wbyjwHFZkg): 1,160 subscribers, first listed upload about 30 days ago, account created 2026-03-16, 30 videos listed. Best: [The Rotary Snowplow: The Giant Spinning Blade Railroads Still Use to Clear Mountain Snow](https://www.youtube.com/watch?v=icyZPki4g-U) (23,780 views); [What Happened to Ice-Cooled Boxcars?How Railroads Shipped Meat and Fruit Before Modern Refrigeration](https://www.youtube.com/watch?v=7JdL9bcZfQU) (15,858 views); [The Johnson Bar and Valve Gear: How One Lever Controlled Giant Steam Locomotives](https://www.youtube.com/watch?v=UxAhFBRz-h0) (14,773 views).
-- [End of Track](https://www.youtube.com/channel/UChbbtR8qbgh_N54EyNnOJFg): 378 subscribers, first listed upload about 16 days ago, account created 2026-11-11, 10 videos listed. Best: [Union Pacific's 4-12-2: Over 100 Feet of Engine and Tender, and the Only One of Its Kind](https://www.youtube.com/watch?v=OuFrT2tyE0I) (21,817 views); [Southern Pacific Scrapped Its German Diesels by 1969. One Got Away and Still Runs in California](https://www.youtube.com/watch?v=HaQQyf_zVT4) (20,919 views); [The Largest Diesel-Electric Ever Built: Why Union Pacific Never Ordered More Than 47](https://www.youtube.com/watch?v=TFtG9ay7AX0) (18,423 views).
-
-**Likely pay.** Not measured for this lane. The nearest measured categories are Transport ($5.69 median RPM, but only 7 channels) and Education & Science ($10.22 median, middle half $2.31 to $19.50). Plan on $2 to $10 per 1,000 views. At 240,000 views a month that is $480 to $2,400 (arithmetic on the range, not a forecast).
-
-**Subscriber conversion.** This is the lane's weak point. The median is 0.49 subscribers per 100 views (9 new channels, range 0.11 to 1.65), but the two new channels with the most views converted worst: Right of Way Files has 765 subscribers from 494,125 views (0.15 per 100) and Age of Rails has 414 from 319,102 (0.13 per 100). Rail Mechanics, an older account, has 2,300 subscribers and 1,192,544 views on its latest 30 videos alone. The better converters make longer histories: Forgotten Railroad History (1,160 subscribers from 130,424 views, median length 52 minutes) and Australia's Lost Journeys (1,090 from 163,689, median 25 minutes). At 0.49 per 100, 1,000 subscribers takes about 204,000 views; at 0.15 it takes about 670,000.
-
-**Free pictures and footage.** Library of Congress Prints & Photographs (Detroit Publishing Company, the Farm Security Administration and Office of War Information collections including Jack Delano's 1942–43 railroad photographs, and the Historic American Engineering Record drawings and photographs); US National Archives; Smithsonian Open Access (CC0); Internet Archive and Prelinger Archives films; USGS historical topographic maps; Wikimedia Commons (check each file's licence). Pexels and Pixabay for modern trackside footage. Photographs published in the US before 1931 are in the public domain; later railroad company and museum photographs often are not, so check each one.
-
-**Risks.**
-- Views do not turn into subscribers quickly (above). This is the main threat to the 1,000-subscriber half of the target.
-- Results depend on the channel far more than the topic: "old ties beside the tracks" has 394,561 views on Rail Mechanics, 70,000 on American Ironworks and 3,100 on Kronoset.
-- A hit is the exception even for the winners. The median video has 2,588 views on Rail Mechanics, 2,078 on Right of Way Files and 917 on Age of Rails; a handful of videos carry each channel.
-- Copycats are arriving. American Ironworks already reuses Rail Mechanics' titles.
-- The audience knows the subject. A wrong locomotive class or date gets corrected in the comments and hurts retention.
-- A video of still photographs with an AI voice sits closest to the "image slideshows … with minimal or no narrative, commentary, or educational value" example in the policy. Maps, diagrams and cited sources are the defence.
-- The ceiling is lower. The best small-channel railroad video in the sample has 394,561 views; single videos on new military and science channels reach 880,000 to 1,100,000.
-
-### 2. Military-history explainers
-
-**Why.** It has the strongest direct evidence for a fast start. Of the 4 new accounts in the whole sample that passed 1,000 subscribers within 21 days of their first upload, 3 are military history (Battle Calendar, WW2 Lost Chronicles, Ember History; the fourth is true crime). 6 of its 30 new channels (20%) have 1,000+ subscribers and 7 have 200,000+ total views.
-
-**Proof.**
+**Proof.** New accounts that reached 1,000 subscribers:
 
 - [Battle Calendar](https://www.youtube.com/channel/UCJvS3kGOHsyej5OP9qunupg): 2,160 subscribers, first listed upload about 16 days ago, account created 2026-11-17, 5 videos listed. Best: [The Six Day War Explained (Day by Day)](https://www.youtube.com/watch?v=fGNqaRLYUpo) (881,637 views); [Hitler's Last Ten Days Underground (Explained Simply)](https://www.youtube.com/watch?v=6O7SQKVPWi4) (21,165 views); [The Worst 24 Hours of Every Major War in History](https://www.youtube.com/watch?v=1HSeLmIkD6o) (4,833 views).
+- [History Analyzed Like Chess](https://www.youtube.com/channel/UCXWKpzh3gTBTi4myq8nnRXQ): 3,500 subscribers, first listed upload about 30 days ago, account created 2026-11-03, 20 videos listed. Best: [Napoleon’s Invasion of Russia, Analyzed Like Chess](https://www.youtube.com/watch?v=GfI5rCshpe4) (142,000 views); [How Hitler Beat France in 6 Weeks / Analyzed Like Chess](https://www.youtube.com/watch?v=l5aNd5xstyI) (97,926 views); [Battle of Waterloo, Analyzed Like Chess](https://www.youtube.com/watch?v=mGD7EDJ3iHI) (84,365 views).
+- [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ): 2,260 subscribers, first listed upload about 40 days ago, account created 2026-10-24, 15 videos listed. Best: [They Asked Rundstedt What Surprised Germany About Russia. He Named One Thing.](https://www.youtube.com/watch?v=tvIE2G2IZwQ) (460,852 views); [They Asked Rundstedt Why Germany Let the British Army Escape at Dunkirk. He Named One Order.](https://www.youtube.com/watch?v=07ypeEs0Le4) (158,651 views); [Nazi Leaders Reveal Why Germany REALLY Lost WW2 (Full Documentary)](https://www.youtube.com/watch?v=j8yX8eSADXE) (71,519 views).
 - [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A): 9,650 subscribers, first listed upload about 30 days ago, account created 2026-09-30, 23 videos listed. Best: [The ENTIRE History of the Vietnam War in 17 Minutes](https://www.youtube.com/watch?v=OqKTrSlQXSA) (986,998 views); [The Korean War Explained in 17 Minutes](https://www.youtube.com/watch?v=Kl6j9ECLSEQ) (291,952 views); [The War in Afghanistan Explained in 17 Minutes](https://www.youtube.com/watch?v=WZSGmI1m-GI) (111,055 views).
+- [RealityMargin](https://www.youtube.com/channel/UCb4wcO1yICDNqw-iw2Emnfw): 2,980 subscribers, first listed upload about 53 days ago, account created 2026-09-15, 13 videos listed. Best: [How Close Germany Came to Winning WW2 (500,000 Simulations)](https://www.youtube.com/watch?v=9pu6C4U4aJ8) (313,545 views); [The 4 Words That Started World War 3](https://www.youtube.com/watch?v=uWcNAVD4TK0) (216,920 views); [From Accident to Apocalypse: Russia vs NATO (Scenario)](https://www.youtube.com/watch?v=ReaomSx3MwY) (61,744 views).
+- [War X-Ray](https://www.youtube.com/channel/UCp_7bZOdULYSPRrm9ygBpNA): 1,040 subscribers, first listed upload about 56 days ago, account created 2026-10-07, 10 videos listed. Best: [How Japan Lost the Pacific War: The Full Story](https://www.youtube.com/watch?v=Gjy1sZ-Z6-U) (171,929 views); [The ENTIRE War in the Pacific in 20 Minutes](https://www.youtube.com/watch?v=W_wjUWYCqbo) (17,164 views); [Why Japan Attacked Pearl Harbor: The Full Story](https://www.youtube.com/watch?v=3ohrWWnwpOM) (10,947 views).
 - [Ember History](https://www.youtube.com/channel/UCqYisXeiTkfOi-hlYnMH65A): 1,960 subscribers, first listed upload about 21 days ago, account created 2026-10-24, 7 videos listed. Best: [The ENTIRETY of World War II, Explained](https://www.youtube.com/watch?v=bm-X5cp8sQM) (456,974 views); [The ENTIRETY of World War I, Explained](https://www.youtube.com/watch?v=nxZOyF8RbcM) (7,541 views); [The Rise and Fall of Adolf Hitler](https://www.youtube.com/watch?v=A84PbxNN1dE) (5,209 views).
-- [WW2 Lost Chronicles](https://www.youtube.com/channel/UCXkWqjbJG4SHWzUwcC_Jcgg): 1,060 subscribers, first listed upload about 16 days ago, account created 2026-11-14, 11 videos listed. Best: [A German POW Expected to Dig His Own Grave. What Happened Next Will Shock You.](https://www.youtube.com/watch?v=JQHGAQ1jarA) (69,522 views); [What D-Day Pilots Actually Saw and Why It Saved the Invasion / Real Gun Camera Film (1944)](https://www.youtube.com/watch?v=VvYwUwgc7qg) (47,087 views); [Herta Oberheuser walked free, until her victims found her / Full Documentary](https://www.youtube.com/watch?v=R6F8q4gu0DY) (24,769 views).
 
-**Likely pay.** Not measured. It would fall in the education range ($2 to $10), but videos about war can receive limited advertising under YouTube's advertiser-friendly guidelines when they show graphic footage, which would pull it down. I have no number for how often that happens.
+A small channel that is not a new account, showing that US Civil War subjects pull views:
 
-**Subscriber conversion.** 0.46 per 100 views (10 new channels). The winners: The Entire War 0.49, Ember History 0.41, WW2 Lost Chronicles 0.50, Reich on Record 0.29, Battle Calendar 0.24.
+- [The Civil War Archive](https://www.youtube.com/channel/UCDHByN_U4H-XdfU4GHcZToA): 10,100 subscribers, first listed upload about 220 days ago, account created 2026-03-04, 13 videos listed. Best: [How Ulysses S. Grant Broke Lee's Army, and Why No Other Union General Could](https://www.youtube.com/watch?v=bXI2gG15sNA) (230,408 views); [How Joshua Chamberlain’s 386 Men Saved The Entire Union Army In 20 Minutes — Little Round Top ](https://www.youtube.com/watch?v=Q7yGDto1BOw) (132,263 views); [How Sherman Spent His Final Years — The Battles He Faced After the Civil War](https://www.youtube.com/watch?v=EzU5kA04D6I) (114,407 views).
 
-**Free pictures and footage.** US National Archives (Signal Corps and Navy film and photographs), DVIDS, Naval History and Heritage Command, Library of Congress, Imperial War Museums items marked as public domain, Wikimedia Commons. Work of US federal employees is public domain; captured enemy footage and newsreels need checking.
+**Likely pay.** Not measured for this lane. It would fall in the education range, so plan on $2 to $10 per 1,000 views; at 230,000 views that is $460 to $2,300 (arithmetic on the range, not a forecast). War content earns full advertising only when it is non-graphic. YouTube's advertiser-friendly guidelines ([read 4 December 2026](https://support.google.com/youtube/answer/6162278?hl=en)) say:
+
+- Can earn ad revenue: "Non-graphic educational coverage or discussion of war and/or conflict."
+- Limited ads: "Real, non-graphic raw footage of armed conflict (such as war) without educational context, with no gory scenes or explicit injuries."
+- No ads: "Footage of war with graphic depictions of injury, death, or suffering in any context."
+
+So: maps, portraits, documents, equipment and movement footage; no bodies, no wounds, no executions, and narration over every clip.
+
+**Subscriber conversion.** 0.46 per 100 views (15 accounts), which is the average for all new accounts (0.43). At that rate 1,000 subscribers takes about 217,000 views. The winners: The Entire War 0.49, History Analyzed Like Chess 0.53, RealityMargin 0.39, Reich on Record 0.29, Battle Calendar 0.24.
+
+**Free pictures and footage.** US National Archives (Signal Corps and Navy film and photographs), DVIDS, Naval History and Heritage Command, Library of Congress (Civil War photographs and maps), US Army Center of Military History (campaign maps), Internet Archive (US government films), Wikimedia Commons (check each file; German Federal Archive pictures there need credit and share-alike). Work of US federal employees is public domain. Newsreels, captured footage, Imperial War Museums and British Pathé material are generally not free for a monetized channel.
 
 **Risks.**
-- It is the most crowded of the three: 63% of its new channels are struggling and the median video 3 to 14 days old has 138 views. It is boom or nothing.
-- One format ("The ENTIRE History of … in 17 Minutes") already runs on at least four channels in the sample.
-- It is battles and deaths. You asked to avoid tragedy; whether war history counts is your call.
-- Advertiser suitability, as above.
 
-### 3. Science explainers (physics, earth science)
+- **It is crowded and it is boom or nothing.** 18 of 40 new accounts (45%) have under 1,000 total views. Famous battles are saturated: 28 D-Day videos on small channels have a median of 431 views; 33 Pearl Harbor videos, 86.
+- **The winning device belongs to the winner.** "Analyzed like chess", "day by day", "500,000 simulations" and the interrogation format each worked for the channel that started it. You need your own; the one I propose in the next section is untested.
+- **It is war.** You asked to avoid tragedy. I read that as true-crime-style tragedy and kept the pick, but the subject is battles and it is your call. Stay off atrocities and civilian suffering: it is the part closest to your line and the part that loses advertising.
+- **Templates.** Reich on Record uses one title pattern for 80% of its videos. That is what YouTube's "made with a template" wording describes (Step 8). Keep one device but vary the titles.
+- **Accuracy.** This audience corrects dates, units and ranks in the comments. Never invent a quote.
 
-**Why.** It has the highest breakout share (8 of 14 small channels, 57%; 22 of 36 under science keywords, 61%, interval 45% to 75%), the best subscriber conversion, and it is the one lane whose category has a measured RPM.
+### 2. Long railroad and transport histories
 
-**Proof.**
+**Why.** It has the best floor in the study. All 11 new railroad accounts making videos of 20 minutes or more have over 1,000 total views, and 5 have 1,000 subscribers. It fits your stated preference (history, places, engineering) with no policy concerns, and it converts well (0.64 per 100 views).
+
+**Proof.** The first four are new accounts that reached 1,000 subscribers. The fifth is an older account (created March 2026) with the same long format.
+
+- [Australia’s Lost Journeys](https://www.youtube.com/channel/UCCmhlPsWzto9gYJurK7CnRQ): 1,090 subscribers, first listed upload about 35 days ago, account created 2026-10-24, 15 videos listed. Best: [The Rise and Fall of Australia's Most Luxurious Train: Spirit of Progress](https://www.youtube.com/watch?v=YMfYKaMUqsc) (42,334 views); [Why Australia Couldn't Save Its Greatest Overnight Train: Southern Aurora](https://www.youtube.com/watch?v=lmalTKZMtkQ) (22,259 views); [The Rise and Fall of the Fun Ship Every Australian Remembers: Fairstar](https://www.youtube.com/watch?v=r7DriOq5J5s) (19,520 views).
+- [The Hidden History](https://www.youtube.com/channel/UC7pB_w90u_cZO3lS-a5ZZJA): 1,840 subscribers, account created 2026-08-07, 30 videos listed. Best: [The LNER W1 "Hush-Hush": Gresley's Revolutionary Steam Experiment That Never Quite Worked](https://www.youtube.com/watch?v=nrNRE76opWQ) (32,349 views); [InterCity 125: Why Britain’s Record-Breaking Train Was Stuck at 125mph](https://www.youtube.com/watch?v=Gm_6m9_apV8) (30,000 views); [The Flying Bananas: Why Did Britain's Greatest Steam Railway Build Diesel Trains?](https://www.youtube.com/watch?v=WVAyUY2us4M) (23,723 views).
+- [Roundhouse Files](https://www.youtube.com/channel/UChGCWKunIDeSO-IANkdHHyg): 1,210 subscribers, account created 2026-09-24, 30 videos listed. Best: [Reading Railroad: The Pennsylvania Coal Line From the Monopoly Board That Went Bankrupt](https://www.youtube.com/watch?v=bh7aSt2lC9Q) (10,000 views); [Virginian Railway: How West Virginia Built the Coal Line That Norfolk & Western Erased](https://www.youtube.com/watch?v=3rC7jHgJEE0) (8,000 views); [J.G.Brill Company:The Forgotten Philadelphia Streetcar Empire That Once Built Trolleys for the World](https://www.youtube.com/watch?v=uslBUPbqtJ8) (5,026 views).
+- [Railroad Secrets](https://www.youtube.com/channel/UCFcfurorM0akfDrWomOhqVw): 1,210 subscribers, account created 2026-09-26, 30 videos listed. Best: [Why Engineers Sometimes Run a Diesel Locomotive at Full Power While It Stands Still](https://www.youtube.com/watch?v=5w6wthpPIC0) (10,480 views); [Why Some Diesel Locomotives Start With Compressed Air](https://www.youtube.com/watch?v=axdwktSA-WI) (5,200 views); [Why Some Diesel Locomotives Have Fans That Spin Backward](https://www.youtube.com/watch?v=-VQSShNazv0) (3,800 views).
+- [Forgotten Railroad History](https://www.youtube.com/channel/UCmwBI3jGJIvG3wbyjwHFZkg): 1,160 subscribers, first listed upload about 30 days ago, account created 2026-03-16, 30 videos listed. Best: [The Rotary Snowplow: The Giant Spinning Blade Railroads Still Use to Clear Mountain Snow](https://www.youtube.com/watch?v=icyZPki4g-U) (23,780 views); [What Happened to Ice-Cooled Boxcars?How Railroads Shipped Meat and Fruit Before Modern Refrigeration](https://www.youtube.com/watch?v=7JdL9bcZfQU) (15,858 views); [The Johnson Bar and Valve Gear: How One Lever Controlled Giant Steam Locomotives](https://www.youtube.com/watch?v=UxAhFBRz-h0) (14,773 views).
+
+**Likely pay.** Not measured. The nearest measured categories are Transport ($5.69 median RPM, 7 channels) and Education & Science ($10.22). Plan on $2 to $10.
+
+**Free pictures and footage.** Library of Congress, US National Archives, Smithsonian Open Access, Internet Archive, USGS historical maps, Wikimedia Commons.
+
+**Risks.**
+
+- **It is exactly what you rejected.** The winners' median video is 50 minutes, and their totals are 36,000 to 285,000 views.
+- **It is slow.** The winners' accounts are 41 to 119 days old, and four of the five have 30 or more videos.
+- **Short railroad videos do not build a channel.** 0 of 13 new accounts under 20 minutes reached 1,000 subscribers; the two with the most views (494,125 and 319,102) have 765 and 414 subscribers.
+
+### 3. Long physics and science explainers
+
+**Why.** Highest typical views (median 186,926), best subscriber conversion (0.83 per 100 views, so about 120,000 views for 1,000 subscribers), and the only one whose category has a measured RPM ($10.22 median for Education & Science).
+
+**Proof.** The first two are new accounts. Simply Physics and PlanetGeo are older accounts (created May and July 2026) doing their own explanations.
 
 - [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA): 6,750 subscribers, first listed upload about 31 days ago, account created 2026-10-30, 15 videos listed. Best: [What Happens When Electrons Are Actually Forced Into Protons?](https://www.youtube.com/watch?v=sJbsUr8mzhs) (170,935 views); [What ACTUALLY Happens at the Planck Length (The Real Answer)](https://www.youtube.com/watch?v=MPg_u7jhy-0) (162,689 views); [Why Matter Curves Space-Time (SHOCKING!)](https://www.youtube.com/watch?v=fwLZ8KblDp4) (120,763 views).
+- [Carter Studios - Physics](https://www.youtube.com/channel/UCLN0l8D-yMtZ_rg7fkRuKmQ): 36,700 subscribers, first listed upload about 30 days ago, account created 2026-10-01, 26 videos listed. Best: [The Speed of Light Was NEVER About Light. Its About...](https://www.youtube.com/watch?v=8z1WR4b0hJY) (1,100,000 views); [Where Do Photons Actually Go When You Turn Off The Light... (SHOCKING!)](https://www.youtube.com/watch?v=qTIMc3bLP7k) (1,000,000 views); [What Is Electricity Made Of According to Quantum Physics (In Detail)](https://www.youtube.com/watch?v=eGb6lovc1pk) (381,612 views).
 - [Simply Physics](https://www.youtube.com/channel/UCpCTGqvVqUtYuMz6Kiadfaw): 1,650 subscribers, first listed upload about 30 days ago, account created 2026-05-22, 23 videos listed. Best: [What Is Energy Made Of According to Quantum Physics?](https://www.youtube.com/watch?v=38ucGIg4f2w) (87,287 views); [What Happens in the Gap When an Electron Jumps?](https://www.youtube.com/watch?v=3jJQPM2qpCE) (47,819 views); [Why Does Gravity Travel at the Speed of Light?](https://www.youtube.com/watch?v=9411hWmo35A) (29,849 views).
 - [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg): 8,720 subscribers, first listed upload about 122 days ago, account created 2026-07-18, 30 videos listed. Best: [300 Million Years Ago: When INSECTS Were Bigger Than Us](https://www.youtube.com/watch?v=FmSmJFxrsh0) (621,000 views); [The Complete History of Earth’s First Plants / Full Documentary](https://www.youtube.com/watch?v=d-VVgeWGqL8) (398,000 views); [What Earth Looked Like 100 Million Years Ago: The CRETACEOUS / Full Documentary](https://www.youtube.com/watch?v=e7GDUUJrltA) (250,000 views).
-- [Carter Studios - Physics](https://www.youtube.com/channel/UCLN0l8D-yMtZ_rg7fkRuKmQ): 36,700 subscribers, first listed upload about 30 days ago, account created 2026-10-01, 26 videos listed. Best: [The Speed of Light Was NEVER About Light. Its About...](https://www.youtube.com/watch?v=8z1WR4b0hJY) (1,100,000 views); [Where Do Photons Actually Go When You Turn Off The Light... (SHOCKING!)](https://www.youtube.com/watch?v=qTIMc3bLP7k) (1,000,000 views); [What Is Electricity Made Of According to Quantum Physics (In Detail)](https://www.youtube.com/watch?v=eGb6lovc1pk) (381,612 views).
-
-**Likely pay.** The best evidence of the three: Education & Science is the top category in the only study with real RPM data, $10.22 median, middle half $2.31 to $19.50.
-
-**Subscriber conversion.** 0.73 per 100 views (4 new channels; 0.92 across 7 channels of any age). At 0.73, 1,000 subscribers takes about 137,000 views.
-
-**Free pictures and footage.** NASA, NOAA, USGS and ESA (ESA needs credit; check terms), Wikimedia Commons. In practice the winners use animation, which has to be made.
 
 **Risks.**
-- It is outside the subjects you prefer.
-- A still-picture slideshow does not explain physics. This lane needs animation, which is more work per video than archive photographs.
-- 9 of the 16 breakout channels I read rely on a shared title formula, a real scientist's name, or multi-hour sleep videos.
-- Errors are punished. The script needs checking by someone who knows the subject.
+
+- **Only two of the four winners are a model you could follow.** The other two are a multi-hour sleep channel and a channel built on StarTalk recordings.
+- It needs animation; still pictures do not explain physics. That is more work per video than archive footage.
+- It is outside the subjects you prefer, and errors are punished.
+- 9 new accounts is a very small sample.
 
 ### The recommendation
 
-**Start with American railroad history and engineering.** It fits what you asked for (history, places, engineering; no tragedy), its winners are doing real research rather than inventing stories, its pictures are free, and it is the lane where a new channel is least likely to get nothing.
+**Start a military-history explainer channel: 15 to 25 minute videos, every 2 days, one device of your own, and do not judge it before 10 videos.**
 
 **What you give up by choosing it:**
 
-- **Speed to 1,000 subscribers.** No new channel in the railroad lane reached 1,000 subscribers within 21 days; three military-history accounts did. If hitting the subscriber number fastest matters more to you than the subject, military-history explainers have better evidence, and science explainers convert views to subscribers about 1.5 times as well.
-- **The ceiling.** The largest new railroad channel has 494,125 views; the largest new military and science channels have 2.0 million and 4.4 million.
-- **The best-evidenced pay.** Science sits in the category with a measured $10.22 median; railroads has no measurement.
+- **The floor.** 45% of new military accounts have under 1,000 views; no long-form railroad account does. If you would rather have a slow, likely 1,000 subscribers than a fast, uncertain one, choose railroads and accept 30 to 50 minute videos.
+- **Distance from your "avoid tragedy" line.** Railroads have none of that problem.
+- **Advertiser safety by default.** Railroad and physics videos cannot be marked graphic. Military videos can if the footage is chosen carelessly.
+- **The best conversion and the best-evidenced pay,** which are both with physics.
 
-**What you get in return:** a higher floor (median 26,434 views against 7,332 and 7,717), fewer struggling channels (45% against 63% and 64%), and the lowest policy risk.
-
-**To close the subscriber gap inside the railroad lane,** there are two leads, both from small samples:
-
-- **Do not build the channel on short videos.** Across all lanes, new channels whose median video is under 12 minutes gained 0.14 subscribers per 100 views (9 channels) against 0.32 to 0.49 for longer ones (94 channels). Rail Mechanics, at a median of 9 minutes, has at most 0.19.
-- **One viral video does not build an audience.** Channels where a single video holds 80% or more of the views gained 0.28 per 100 (12 channels) against 0.42 where views are spread (59 channels). The two railroad channels that converted well publish a steady series of longer histories (Forgotten Railroad History, 52 minutes, 0.89; Australia's Lost Journeys, 25 minutes, 0.67). The two that converted worst make 19 to 21 minute videos but have one video carrying 40% and 68% of their views (Right of Way Files, 0.15; Age of Rails, 0.13).
-
-I cannot measure why a viewer subscribes, so these are leads to test, not rules.
+**What you get:** the only lane where 15 to 25 minute videos reach 1,000 subscribers at a high rate, the fastest starts in the sample, and the highest views short of physics without needing animation.
 
 ### Considered and not chosen
 
-| Lane | Best number | Why not |
+| Kind of channel | New accounts that reached 1,000 subscribers | Why not |
 |---|---|---|
-| Nostalgia and vanished America | 31 of 65 small channels with a breakout (48%) | Numbered lists with titles shared across channels; brand and advertising pictures are not free; 0.38 subscribers per 100 views |
-| Great Lakes | 18 of 60 (30%) | 76% of new channels struggling; half of the breakout channels rely on invented finds |
-| Company and brand history | 8 of 34 (24%) | 73% of new channels struggling; logos and adverts are copyrighted |
-| Everyday life in the past | 3 of 33 (9%) | Lowest breakout share of the deepened lanes; 91% struggling |
-| True crime | 4 of 6 | Excluded by you; tiny sample |
-| Maritime, general history, US towns, energy | 0% to 13% | Low breakout share in round 1 |
+| US states and regions (lists of vanished stores, towns, foods) | 8 of 39; at 20 minutes or more, 7 of 21 | Numbered lists with titles shared across channels (the "template" problem); brand and advertising pictures are not free; only 2 of 21 in the first 45 days |
+| Nostalgia and vanished America | 3 of 27; under 20 minutes, 0 of 17 | Same list format and picture problem |
+| Company and brand stories | 4 of 43 | 53% under 1,000 views. One account (CEOzoned) has 5.4 million views with 12-minute videos, but it is one in 43; logos and adverts are copyrighted |
+| Ancient and medieval history | 0 of 33 | No new account got there |
+| Sleep history | 3 of 32 | Multi-hour videos; 66% under 1,000 views |
+| Geography explainers | 2 of 21 | 67% under 1,000 views |
+| Industry and farming tours | 0 of 15 | No new account got there |
+| Roads and highways, Great Lakes, aviation | 2 of 5, 1 of 4, 1 of 4 | Too few accounts to say anything; Great Lakes winners rely on invented finds (Step 8) |
+| True crime and mafia | 4 of 4 | Excluded by you |
 
 ## Channel names, title rules and 10 first videos
+
+### The device
+
+Every new military account that won has a device that makes its videos recognisably its own (day by day, analyzed like chess, simulations, what captured generals said). Generic battle summaries and copies of the ENTIRE-history titles are what failed.
+
+**The device I propose: the command decision.** Each video takes one named commander at one moment, shows what he knew, the options on the table, the order he gave and what it cost or won, told on maps.
+
+- **What supports it:** titles naming a commander or leader break out more often (30.9% of 123 titles against a 22.2% baseline); one of the biggest videos on a new military account is built on what one general said under interrogation (460,852 views); and a decision is a story with a known ending, which suits 15 to 25 minutes.
+- **What does not:** nobody in the sample runs exactly this, so it is untested. It is my judgment, not a measurement.
+- **Why it suits your brief:** it keeps the videos on choices, maps and logistics and away from graphic material.
 
 ### Channel names
 
@@ -646,75 +936,84 @@ I checked each handle on YouTube on 4 December 2026. A free handle does not prov
 
 | Name | Handle | Handle status | Note |
 |---|---|---|---|
-| **The Long Grade** | @TheLongGrade | Free | My first choice: easy to say, plainly about railroads, no one else's format in it |
-| Helper District | @HelperDistrict | Free | A real railroad term (where extra locomotives were added for a climb) |
-| Ballast and Timber | @BallastAndTimber | Free | |
-| Summit and Grade | @SummitAndGrade | Free | |
-| Siding and Summit | @SidingAndSummit | Free | |
-| Iron Mileposts | @IronMileposts | Free | |
-| Mainline Memory | @MainlineMemory | Free | |
-| Why the Rails Ran | @WhyTheRailsRan | Free | Ties the name to "Why" titles, which limits later formats |
+| **The Deciding Order** | @TheDecidingOrder | Free | My first choice: says what every video is about |
+| One Order History | @OneOrderHistory | Free | |
+| Fateful Orders | @FatefulOrders | Free | |
+| The Commander's Choice | @TheCommandersChoice | Free | |
+| H-Hour History | @HHourHistory | Free | Does not tie you to the decision device |
+| The War Council Files | @TheWarCouncilFiles | Free | "Files" is common in channel names |
 
-Taken: @MilepostZero, @RulingGrade, @DivisionPoint, @TheOrderBoard.
+Taken: @TheMapTable, @OrdersAtDawn, @TheStaffMap, @DecisionPointHistory, @CommandDecisions, @TheOrderWasGiven, @MapTableHistory.
 
 ### Title rules
 
-From 703 railroad titles on 30 small channels. A breakout is a video with at least 3 times its own channel's median views; the railroad baseline is 17.9%. Groups under 100 titles are small.
+From 951 titles on 60 military channels under 20,000 subscribers. A breakout is a video with at least 3 times its own channel's median views; the baseline is 22.2%. Groups under 100 titles are small.
 
 | Rule | Evidence |
 |---|---|
-| Name the railroad or the machine | Titles naming a specific railroad or locomotive: 26.8% breakout (82 titles). The word "railroad" in the title: 26.5% (132) |
-| Open with "Why", not "How" | "Why": 24.7% (174 titles). "How": 2.9% (1 of 35) |
-| State it; do not ask it | Titles with a question mark: 9.9% (71 titles) |
-| One sentence | Two-sentence titles: 14.1%, below the baseline |
-| 50 to 90 characters | 18.6% (539 titles) against 15.3% under 50 (124) and 17.5% over 90 (40). A weak effect |
-| A year helps slightly | 21.1% |
-| Something the viewer has seen, with the reason they never knew | Six of the ten best small-channel railroad videos explain an everyday trackside sight (old ties, spare rails, guard rails on bridges, spikes, rusty-looking car carriers, signals) |
-| Do not start with single landmarks | Hoosac Tunnel 711 to 914 views, Rockville Bridge 1,900, Penn Station 1,306 |
-| Do not reuse another channel's pattern | "Why Railroads Leave Old …" belongs to Rail Mechanics and is already copied; "In 19xx … By 19xx …" belongs to Right of Way Files; "Every … Explained in N Minutes" belongs to Infrastructure explained |
-| Vary your own pattern | Right of Way Files uses one pattern for 69% of its titles. It works for views, but it is what the "template" rule in Step 8 describes |
+| Name the commander or leader | 30.9% breakout (123 titles; interval 23% to 40%). Titles naming Hitler: 33.8% (74) |
+| One sentence | Two-sentence titles: 12.4% (105 titles; interval 7% to 20%) |
+| State it; do not ask it | Titles with a question mark: 9.3% (75 titles) |
+| Do not open with "Why" or "How" | "Why": 16.4% (67). "How": 19.1% (68). Across all families, accounts built on "Why" or "How" titles: 4 of 81 reached 1,000 subscribers |
+| Leave out "Documentary" and the vertical bar | "Documentary": 17.8% (180). Vertical bar: 18.4% (348) |
+| Under 90 characters | Over 90: 17.0% (88). Under 50: 24.3% (181). 50 to 90: 22.3% (682) |
+| Do not use "The ENTIRE history of … in N minutes" | Individual videos with it still break out (32.1% of 109), but of 16 new accounts built on it 2 reached 1,000 subscribers and 12 have under 1,000 views. It belongs to the channels that started it |
+| Mix in the US Civil War and Revolution | 31.4% (51 titles; small). The Civil War Archive (13 videos) has three videos between 65,000 and 132,000 views |
+| Vary the wording | One device, different sentence shapes. A single repeated title pattern is what the "template" rule in Step 8 describes |
 
-Format rules that follow from Steps 5 and 6: make most videos 15 to 25 minutes (short-video channels convert views to subscribers worst), publish every 2 to 3 days (new channels with a hit upload 2.4 times a week; only 2% upload daily), and put the sources on screen.
+A year in the title, "Battle of", and the choice of war (World War II 22.9%, Vietnam and Korea about 17% to 18%) made no clear difference.
+
+### Format rules
+
+| Rule | Evidence |
+|---|---|
+| 15 to 25 minutes | New war accounts at this length: 6 of 13 reached 1,000 subscribers. Under 15 minutes: 1 of 17. Videos of this length: median 1,839 views, 11.5% pass 50,000 |
+| Publish every 2 days | Best pace band across all families is 2 to 3.5 videos a week (23%). The 12 military winners publish a median of 2.3 a week |
+| Commit to at least 10 videos, and plan for 20 | War accounts with 1 to 9 videos: 2 of 21. With 10 or more: 10 of 26. Winners have a median of 16 videos at a median account age of 44 days |
+| Maps on screen, sources on screen | Not measured. It is the defence against the "image slideshows" wording in Step 8 |
+| Non-graphic pictures only, narration over every clip | YouTube's advertiser-friendly guidelines, quoted in Step 9 |
 
 ### 10 first videos
 
-Two shapes won in the sample, and the list alternates them: the trackside explainer (why something you can see from a crossing is the way it is) and the machine or system history. The "evidence" column is what the nearest videos in the sample got. **The facts in the "check before scripting" column are from memory, not from this research. Verify every one against a primary source.**
+**The facts in the "check before scripting" column are from memory, not from this research. Verify every one against a primary source or an official history before you script.** The "evidence" column counts videos on small channels in the sample whose titles mention the subject. Famous subjects are crowded and their typical video gets very little, so the angle has to carry it; where a big number appears it shows the ceiling, not what to expect.
 
-| # | Working title | Shape | Evidence in the sample | Check before scripting |
+| # | Working title | Evidence in the sample | Check before scripting |
+|---|---|---|---|
+| 1 | Grant Lost 17,000 Men in the Wilderness and Ordered the Army South | Grant: 4 videos, median 36,620, best 230,408 | Wilderness, 5–7 May 1864; Union casualties of roughly 17,000 to 18,000; the turn toward Spotsylvania instead of a retreat |
+| 2 | Hitler Halted His Tanks Outside Dunkirk for Three Days | Dunkirk: 7 videos, median 345, best 158,651 (Reich on Record, on this same order, so the telling must differ) | The halt order of 24 May 1940; who asked for it (Rundstedt); when it was lifted; how far the tanks were from the port |
+| 3 | Eisenhower Launched D-Day on a Forecast of One Break in the Storm | D-Day: 28 videos, median 431, best 216,914. The most crowded subject in the sample | Group Captain Stagg's forecasts of 4–5 June 1944; the one-day postponement; the next possible dates |
+| 4 | Lee Ordered Pickett's Charge Over Longstreet's Objection | Gettysburg and Lee: 16 videos, median 603, two above 50,000 | 3 July 1863; Longstreet's own account of the exchange; numbers engaged and lost |
+| 5 | Nimitz Sent Three Carriers to Midway on His Codebreakers' Word | Midway: 9 videos, median 384, best 402,301 | Station Hypo and the "AF" water message; the repair of Yorktown at Pearl Harbor; dates |
+| 6 | Hitler Declared War on America Four Days After Pearl Harbor | 4 videos, median 2,664, best 16,409 on a channel then 2 days old | 11 December 1941; the terms of the Tripartite Pact; what his staff advised |
+| 7 | MacArthur Landed at Inchon Against the Doubts of the Joint Chiefs | Korea and MacArthur: 19 videos, median 70, best 291,952 | The 23 August 1950 Tokyo conference; Inchon's tides; landing date 15 September 1950 |
+| 8 | Sherman Cut His Own Supply Line and Marched to the Sea | Sherman's final years: 114,407 in 6 days on The Civil War Archive | Left Atlanta 15 November 1864; reached Savannah in December; about 285 miles; Grant's and Lincoln's doubts |
+| 9 | Rommel Wanted the Panzers on the Beach and Hitler Kept Them Back | Rommel: 4 videos, median 6,071, best about 108,000 | The 1944 dispute between Rommel and Geyr von Schweppenburg; which divisions needed Hitler's release |
+| 10 | Washington Crossed the Delaware With Enlistments Ending in Six Days | American Revolution: Battle of Kings Mountain, 82,391 on a new account | Night of 25–26 December 1776; enlistments expiring at the end of the year; Trenton |
+
+### Subjects the sample says are crowded
+
+Videos on channels under 20,000 subscribers whose titles mention the subject. A low median with many videos means a generic video on it will be lost.
+
+| Subject | Videos | Channels | Median views | Videos over 50,000 |
 |---|---|---|---|---|
-| 1 | Why Freight Trains Now Run With Locomotives in the Middle | Trackside | No video on it in the sample. Nearest: trackside explainers on Rail Mechanics, median 2,588 views, five above 100,000 | Radio-controlled mid-train locomotives ("distributed power") date from the 1960s; how they cut coupler forces and brake delay |
-| 2 | Why American Railroad Tracks Stopped Going Clickety-Clack | Trackside | No video on it in the sample | Jointed rail came in 39-foot lengths; welded rail is laid in strings of about a quarter mile; how it is anchored against heat |
-| 3 | Why the New Haven Railroad Needed a Diesel That Ran on a Third Rail | Machine | No video on it. Machine histories in the sample range from under 1,000 to 215,767 views | New York banned steam locomotives in Manhattan in the 1900s after a tunnel collision; EMD built 60 FL9s between 1956 and 1960 |
-| 4 | Why Some Freight Locomotives Have No Cab and No Windows | Trackside | No video on it in the sample | Cabless "B units" and engineless "slugs"; why railroads bought and still build them |
-| 5 | Why American Trains Carry Containers Two High and Europe's Cannot | System | No video on it in the sample | Double-stack service began in the US in the 1980s; clearances and overhead wires limit it in Europe |
-| 6 | The 1939 Diesel That Toured 20 Railroads and Ended American Steam | Machine | Steam against diesel: 71,972 (Right of Way Files); a video on the same engine family on another channel got 958 | The EMD FT demonstrator No. 103 and its 1939–40 tour; mileage and number of railroads |
-| 7 | Why Logging Railroads Needed a Locomotive With Gears | Machine | Logging railroads: 52,000 (Kronoset). A Shay video on another channel got 559 | Ephraim Shay's design; Lima built roughly 2,770 between about 1880 and 1945 |
-| 8 | Why American Freight Trains Keep Getting Longer and Longer | System | No video on it. Nearest: "Why Amtrak Has to Wait for Freight Trains", 47,000 | Train-length figures from the US Government Accountability Office and the Federal Railroad Administration; sidings shorter than trains |
-| 9 | Why Chicago to Minneapolis Was Faster by Train in 1940 Than It Is Today | System | "Why So Many Amtrak Trains Can't Go Faster Than 79": 21,086 (Rail Mechanics). Take a different angle from that video | 1930s Hiawatha, 400 and Zephyr timetables against Amtrak's; the federal speed order that took effect in the early 1950s |
-| 10 | Why Railroads Loaded Whole Trains Onto Ships to Cross Lake Michigan | System | Untested: one list video on another channel got 152; an Australian train-ferry video got 11,000 | Ann Arbor Railroad car ferries from 1892; the SS Badger, built 1953; when rail-car service ended |
+| Napoleon | 38 | 30 | 162 | 2 |
+| Pearl Harbor | 33 | 28 | 86 | 1 |
+| D-Day and Normandy | 28 | 26 | 431 | 1 |
+| Korea, Inchon, MacArthur | 19 | 15 | 70 | 1 |
+| Barbarossa and Moscow | 17 | 16 | 154 | 0 |
+| Stalingrad | 16 | 12 | 952 | 0 |
+| Battle of the Bulge | 10 | 10 | 72 | 0 |
 
-### Topics the sample says not to open with
+I kept D-Day and Inchon in the list because a decision angle differs from the summaries already there, but they are the two ideas most at risk. Stalingrad, the Bulge and Barbarossa have no video over 50,000 in the sample, so I left them out of the first ten.
 
-Each of these already has several videos and none did well. The channels carrying them are small, so this is weak evidence against the topic, but there is no evidence for it.
+### The first weeks, and the check after them
 
-| Topic | Videos in the sample | Best |
-|---|---|---|
-| The caboose | 10 | 6,379 |
-| Railroads and time zones | 3 | 243 |
-| Railway mail cars | 3 | 3,410 |
-| Pullman sleeping cars | 7 | 940 |
-| Couplers | 5 | 1,900 |
-| Water towers | 4 | 1,400 |
-| Milwaukee Road electrification | 4 | 1,300 |
-| Big Boy | 7 | 4,618 |
-| Penn Central | 1 | 447 |
-
-### The first 14 days, and the check after them
-
-- Publish six videos: days 1, 3, 6, 8, 11 and 13, in the order above.
-- Expect the first days to be quiet. The median new channel 14 days or less from its first upload has 154 total views.
-- The yardstick: a railroad video 3 to 14 days old on a small channel has a median of 1,374 views, and 20% pass 10,000. If none of your first six passes about 1,400 in its first two weeks, you are below the lane's median and the titles, thumbnails or opening minute need changing before you make more.
-- Apply for monetization as soon as you qualify and before 1 February 2027, when the watch-hour requirement for new applicants doubles to 8,000.
+- **Before launch:** finish four videos so the first week does not depend on production speed.
+- **Publish every 2 days:** days 1, 3, 5, 7, 9, 11 and 13 give seven videos in 14 days and ten by day 19.
+- **Expect a quiet start.** No account in the sample had 1,000 subscribers within 14 days. Among accounts 15 to 45 days old, 48% still have under 1,000 total views.
+- **The yardstick:** a 15 to 25 minute military video on a small channel has a median of 1,839 views. The 12 winners have a median of 9,624 views per video. If none of your first ten passes about 2,000 views within two weeks of upload, you are below the lane's median: change the titles, thumbnails and first minute before making more. If one passes 50,000, make the next three as close to it as you can.
+- **Do not judge before video 10.** That threshold is my judgment from the table above, not a tested rule.
+- **Apply for monetization as soon as you qualify,** and before 1 February 2027, when the watch-hour requirement for new applicants doubles to 8,000.
 
 ## What this research cannot tell you
 
@@ -728,5 +1027,11 @@ Each of these already has several videos and none did well. The channels carryin
 - **Earnings are not measured for these lanes.** No study reports real RPM for history, railroad, Great Lakes or nostalgia channels. The pay figures are a category-wide range, not a forecast.
 - **No view of what the winners did off-page.** I cannot see thumbnails' click-through, retention, ad spend, or whether a channel is run by a team with other channels feeding it.
 - **I could not tell which channels use an AI voice.** Nothing on a public page says so. The sample mixes human-narrated and AI-narrated channels, and your results with an AI voice may differ from the winners' results.
+- **The round 3 groupings are blunt.** A channel is put in a family (military, railroads and so on) when 30% or more of its titles match a word list, and in a title format at 40%. Some channels are misfiled, and 236 of the 557 new accounts fit no family.
+- **Account age is not time since the first upload.** It is the longest the channel could have been publishing. Some accounts sat empty first, so "reached 1,000 subscribers at 44 days" can mean fewer days of actual publishing.
+- **"More videos" is partly survivorship.** Channels that are working keep uploading and channels that are not stop. The link between 20 or more videos and 1,000 subscribers does not prove that uploading more causes it.
+- **Round 3 was aimed.** Its 60 keywords were chosen after seeing rounds 1 and 2, to look harder at the families that led. That makes those families better measured, not fairly sampled against the rest.
+- **Watch hours are an assumption.** The 4,000-hour figures assume 30% of each video is watched. At 20% or 40% the count of qualifying accounts moves by one, but for any single channel the real figure could be far off.
+- **The proposed device is untested.** No channel in the sample runs "command decisions" as its format. The evidence supports its parts (named commanders, 15 to 25 minutes, own format), not the whole.
 - **The video ideas are untested.** They follow the shapes that worked in the sample, but no one can measure a video that does not exist. The historical facts in them are from memory and must be checked against sources before scripting.
 - **Policy enforcement is not predictable from the rules.** The rules are quoted from YouTube's pages; how they are applied to a given AI-voice channel is YouTube's decision, and at least one AI-voice channel was demonetized in error and reinstated in November 2026 (reported by Dexerto; I could not open the article).

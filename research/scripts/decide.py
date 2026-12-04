@@ -208,3 +208,116 @@ for k in order:
 
 open(os.path.join(BASE, "out", "decision_tables.md"), "w", encoding="utf-8").write("\n".join(x for x in md if x is not None) + "\n")
 print(len(md), "lines written to out/decision_tables.md")
+
+
+# ------------------------------------------------------------------ inside military history
+MIL = FAMILIES["Military history"]
+WHOLE = r"\bentire(ty)?\b|in \d+ minutes|complete history"
+out = ["\n## 7. Inside military history: new accounts with 30% or more war titles\n"]
+mil_new = [c for c in new if sum(bool(re.search(MIL, x["title"], re.I)) for x in c["v"]) / len(c["v"]) >= 0.30]
+for c in mil_new:
+    c["whole"] = sum(bool(re.search(WHOLE, x["title"], re.I)) for x in c["v"]) / len(c["v"]) >= 0.40
+out.append(f"{len(mil_new)} new accounts; {sum(c['sane1k'] for c in mil_new)} reached 1,000 subscribers. "
+           f"({len(mil_new) - len(fam['Military history'])} of them sit in another family in table 2 because another topic is stronger.)\n")
+out.append("| Group | New accounts | Reached 1,000 subscribers | Under 1,000 total views | Median total views |")
+out.append("|---|---|---|---|---|")
+
+
+def mrow(name, g):
+    if g:
+        out.append(f"| {name} | {len(g)} | {share(sum(c['sane1k'] for c in g), len(g))} | "
+                   f"{share(sum(c['views'] < 1000 for c in g), len(g))} | {st.median([c['views'] for c in g]):,.0f} |")
+
+
+mrow('Titles follow "The ENTIRE history of ... in N minutes"', [c for c in mil_new if c["whole"]])
+mrow("Any other title format", [c for c in mil_new if not c["whole"]])
+mrow("Median video under 15 minutes", [c for c in mil_new if c["len"] < 15])
+mrow("15 to 25 minutes", [c for c in mil_new if 15 <= c["len"] < 25])
+mrow("25 to 60 minutes", [c for c in mil_new if 25 <= c["len"] < 60])
+mrow("Over 60 minutes", [c for c in mil_new if c["len"] >= 60])
+mrow("1 to 9 videos published", [c for c in mil_new if c["n_videos"] < 10])
+mrow("10 or more videos published", [c for c in mil_new if c["n_videos"] >= 10])
+mrow("10 or more videos and not the ENTIRE-history format", [c for c in mil_new if c["n_videos"] >= 10 and not c["whole"]])
+w = [c for c in mil_new if c["sane1k"]]
+out.append(f"\nThe {len(w)} that reached 1,000 subscribers: median account age {st.median([c['acct_age'] for c in w]):.0f} days, "
+           f"median {st.median([c['n_videos'] for c in w]):.0f} videos, median video length {st.median([c['len'] for c in w]):.0f} minutes, "
+           f"median {st.median([c['pace'] for c in w]):.1f} videos a week, median views per video "
+           f"{st.median([f(c['median_views_long_videos']) or 0 for c in w]):,.0f}.")
+
+# title features on small military channels (any age), breakout = 3x the channel's own median
+T = []
+nch = 0
+for c in channels:
+    v = [x for x in c["v"] if (f(x["length_seconds"]) or 0) >= 480]
+    if len(v) < 5 or c["subs"] is None or c["subs"] >= 20000:
+        continue
+    if sum(bool(re.search(MIL, x["title"], re.I)) for x in c["v"]) / len(c["v"]) < 0.30:
+        continue
+    m = st.median([f(x["views"]) or 0 for x in v])
+    if m <= 0:
+        continue
+    nch += 1
+    for x in v:
+        if (f(x["upload_age_days"]) or 0) < 3:
+            continue
+        T.append({"t": x["title"].strip(), "b": (f(x["views"]) or 0) / m >= 3, "views": f(x["views"]) or 0, "ratio": (f(x["views"]) or 0) / m,
+                  "ch": c["channel_name"].strip(), "chlink": c["link"], "link": x["video_link"], "min": (f(x["length_seconds"]) or 0) / 60})
+base = sum(t["b"] for t in T) / len(T)
+out.append(f"\n## 8. Military titles: {len(T)} titles from {nch} channels under 20,000 subscribers; baseline breakout rate {base:.1%}\n")
+out.append("| Title feature | Titles | Breakouts | Breakout rate | vs baseline | 95% interval |")
+out.append("|---|---|---|---|---|---|")
+FEATS = [
+    ("Names Hitler", r"hitler"),
+    ('"ENTIRE" or "in N minutes"', r"\bentire(ty)?\b|in \d+ minutes"),
+    ("US Civil War or Revolution", r"civil war|confedera|gettysburg|revolution|1776|178\d"),
+    ("Names a commander or leader", r"hitler|napoleon|rommel|patton|eisenhower|churchill|stalin|macarthur|montgomery|sherman|grant\b|lee\b|rundstedt|guderian|manstein|yamamoto|nimitz|zhukov|caesar|hannibal"),
+    ('Has "explained"', r"explained"),
+    ("Second World War", r"ww2|wwii|world war (2|ii|two)|hitler|nazi|d-day|wehrmacht|luftwaffe|194\d|stalingrad|normandy|pearl harbor|midway|pacific"),
+    ("Has a year", r"\b1[0-9]\d\d\b"),
+    ('Opens with "What"', r"^what\b"),
+    ("Ancient, medieval or Napoleonic", r"roman|rome|medieval|viking|sparta|crusade|mongol|napoleon|hannibal"),
+    ('Has "Battle of"', r"battle of"),
+    ('Opens with "How"', r"^how\b"),
+    ("Vietnam, Korea or Cold War", r"vietnam|korea|cold war|afghanistan"),
+    ("Has a vertical-bar separator", r"\|"),
+    ('Has "Documentary"', r"documentary"),
+    ('Opens with "Why"', r"^why\b"),
+    ("Two sentences", r"[.!?] +\S"),
+    ("Has a question mark", r"\?"),
+]
+frows = []
+for name, rx in FEATS:
+    g = [t for t in T if re.search(rx, t["t"], re.I)]
+    b = sum(t["b"] for t in g)
+    lo, hi = wilson(b, len(g))
+    frows.append((b / len(g), f"| {name} | {len(g)} | {b} | {b / len(g):.1%} | {b / len(g) / base:.2f}x | {lo:.0%}–{hi:.0%} |"))
+for name, sel in (("Under 50 characters", lambda t: len(t) < 50), ("50 to 90 characters", lambda t: 50 <= len(t) <= 90),
+                  ("Over 90 characters", lambda t: len(t) > 90)):
+    g = [t for t in T if sel(t["t"])]
+    b = sum(t["b"] for t in g)
+    lo, hi = wilson(b, len(g))
+    frows.append((b / len(g), f"| {name} | {len(g)} | {b} | {b / len(g):.1%} | {b / len(g) / base:.2f}x | {lo:.0%}–{hi:.0%} |"))
+out += [r for _, r in sorted(frows, key=lambda x: -x[0])]
+out.append("\n**By video length (the same titles):**\n")
+out.append("| Length | Videos | Median views | Share with 50,000+ views | Breakout rate |")
+out.append("|---|---|---|---|---|")
+for lo, hi, label in ((8, 15, "8 to 15 minutes"), (15, 25, "15 to 25"), (25, 45, "25 to 45"), (45, 9999, "Over 45")):
+    g = [t for t in T if lo <= t["min"] < hi]
+    out.append(f"| {label} | {len(g)} | {st.median([t['views'] for t in g]):,.0f} | "
+               f"{sum(t['views'] >= 50000 for t in g) / len(g):.1%} | {sum(t['b'] for t in g) / len(g):.1%} |")
+
+out.append("\n## 9. Biggest breakouts on small military channels (at most three per channel)\n")
+seen = defaultdict(int)
+n = 0
+for t in sorted(T, key=lambda t: -t["views"]):
+    if not t["b"] or seen[t["ch"]] >= 3 or not re.search(MIL + r"|hitler|german|1944|1945|general|invasion", t["t"], re.I):
+        continue
+    seen[t["ch"]] += 1
+    n += 1
+    out.append(f"- [{t['t'].replace('|', '/')}]({t['link']}) — {t['views']:,.0f} views, {t['min']:.0f} min, "
+               f"{t['ratio']:.0f}x median, [{t['ch']}]({t['chlink']})")
+    if n >= 24:
+        break
+with open(os.path.join(BASE, "out", "decision_tables.md"), "a", encoding="utf-8") as fh:
+    fh.write("\n".join(out) + "\n")
+print(len(out), "more lines (military sections)")

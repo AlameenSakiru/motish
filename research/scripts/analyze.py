@@ -14,7 +14,7 @@ OUT = os.path.join(BASE, "out")
 os.makedirs(OUT, exist_ok=True)
 LONG = 480          # "longer than 8 minutes"
 SIX_MONTHS = 190    # days; "6 months ago" buckets start at 182.6
-THREE_MONTHS = 92
+THREE_MONTHS = 92   # applied to the UPPER bound of the first upload's age
 SMALL = 20000
 
 
@@ -41,6 +41,24 @@ def med(xs):
     return st.median(xs) if xs else None
 
 
+UNIT = {"second": 1 / 86400, "minute": 1 / 1440, "hour": 1 / 24, "day": 1, "week": 7,
+        "month": 30.44, "year": 365.25}
+
+
+def age_upper(text, lower):
+    """Page ages are rounded down ('1 month ago' = 30 to 60 days); return the upper bound."""
+    m = re.search(r"(\d+)\s*(second|minute|hour|day|week|month|year)", (text or "").lower())
+    if not m:
+        return lower
+    return round((int(m.group(1)) + 1) * UNIT[m.group(2)], 2)
+
+
+def template_share(titles):
+    """Share of a channel's titles that open with its most common first two words (digits masked)."""
+    keys = [" ".join(re.sub(r"\d+", "#", t.lower()).split()[:2]) for t in titles if t]
+    return max(Counter(keys).values()) / len(keys) if keys else 0
+
+
 def fmt(n):
     return "" if n is None else f"{n:,.0f}"
 
@@ -58,15 +76,17 @@ for line in open(os.path.join(DATA, "channels_raw.jsonl"), encoding="utf-8"):
     for v in c["videos"]:
         e = exact.get(v["video_id"])
         views, src, age, pub = v["views_approx"], "page (rounded)", v["age_days"], None
+        hi = age_upper(v.get("age_text"), age)
         if e and e.get("views") is not None:
             views, src = e["views"], "feed (exact)"
         if e and e.get("published"):
             pub = e["published"]
             age = round((fetched - parse_dt(pub)).total_seconds() / 86400, 2)
+            hi = age
         if views is None or age is None:
             continue  # upcoming premiere / members-only
         vids.append({"video_id": v["video_id"], "title": v["title"] or "", "views": views,
-                     "views_source": src, "age_days": age, "published": pub,
+                     "views_source": src, "age_days": age, "age_hi": hi, "published": pub,
                      "length_s": v["length_s"]})
     c["v"] = vids
     c["long"] = [v for v in vids if (v["length_s"] or 0) > LONG]
@@ -76,6 +96,10 @@ for line in open(os.path.join(DATA, "channels_raw.jsonl"), encoding="utf-8"):
     c["all_listed"] = not c.get("has_more_videos")
     c["oldest_listed_age"] = max((v["age_days"] for v in vids), default=None)
     c["first_upload_age"] = c["oldest_listed_age"] if c["all_listed"] else None
+    c["first_upload_hi"] = max((v["age_hi"] for v in vids), default=None) if c["all_listed"] else None
+    c["per_week"] = (len(vids) / max(c["first_upload_hi"], 7) * 7) if c["first_upload_hi"] else None
+    c["template"] = template_share([v["title"] for v in vids])
+    c["restarted"] = bool(c["created_age"] and c["first_upload_hi"] and c["created_age"] - c["first_upload_hi"] > 365)
     c["link"] = f"https://www.youtube.com/channel/{c['channel_id']}"
     c["median_views"] = med([v["views"] for v in c["long"]])
     c["max_views"] = max((v["views"] for v in vids), default=None)
@@ -184,8 +208,8 @@ md.append("")
 # ------------------------------------------------------------------ Step 4 / 6 helpers
 def is_new(c):
     """New = first long-form upload within ~3 months and 30 or fewer videos listed, all visible."""
-    return (c["all_listed"] and c["first_upload_age"] is not None
-            and c["first_upload_age"] <= THREE_MONTHS and 1 <= len(c["v"]) <= 30)
+    return (c["all_listed"] and c["first_upload_hi"] is not None
+            and c["first_upload_hi"] <= THREE_MONTHS and 1 <= len(c["v"]) <= 30)
 
 
 def vlink(v):
@@ -194,22 +218,24 @@ def vlink(v):
 
 new = [c for c in channels if is_new(c)]
 md.append("## Step 4. Young channels already hitting the target\n")
-md.append(f"New channels in the sample (first listed upload within {THREE_MONTHS} days, all videos visible, "
-          f"30 or fewer): {len(new)}. Of these, {sum(c['max_views'] >= 50000 for c in new)} have a video "
+md.append(f"New channels in the sample (first listed upload at most {THREE_MONTHS} days ago, all videos visible, "
+          f"30 or fewer): {len(new)}, of which {sum(c['restarted'] for c in new)} sit on an account created more "
+          f"than a year before that first upload (restarted or repurposed accounts). Of these, {sum(c['max_views'] >= 50000 for c in new)} have a video "
           f"with 50,000+ views and {sum(c['max_views'] >= 100000 for c in new)} have one with 100,000+.\n")
-md.append("| Channel | Found under | First upload (days ago) | Channel created | Videos | Subscribers | Visible views | Best three videos |")
-md.append("|---|---|---|---|---|---|---|---|")
+md.append("| Channel | Found under | First upload (days ago) | Account created | Videos | Per week | Subscribers | Visible views | Best three videos |")
+md.append("|---|---|---|---|---|---|---|---|---|")
 for c in sorted([c for c in new if c["max_views"] >= 50000], key=lambda c: -c["max_views"]):
     top = sorted(c["v"], key=lambda v: -v["views"])[:3]
     best = "<br>".join(f"[{v['title'][:70]}]({vlink(v)}) — {v['views']:,} ({v['age_days']:.0f}d old)" for v in top)
-    md.append(f"| [{c.get('title')}]({c['link']}) | {c['niche']} | {c['first_upload_age']:.0f} | {c['created']} | "
-              f"{len(c['v'])} | {fmt(c.get('subscribers'))} | {c['visible_views']:,} | {best} |")
+    age = f"{c['first_upload_age']:.0f}" if c["first_upload_age"] == c["first_upload_hi"] else f"{c['first_upload_age']:.0f}-{c['first_upload_hi']:.0f}"
+    md.append(f"| [{c.get('title')}]({c['link']}) | {c['niche']} | {age} | {c['created']}{' (restarted)' if c['restarted'] else ''} | "
+              f"{len(c['v'])} | {c['per_week']:.1f} | {fmt(c.get('subscribers'))} | {c['visible_views']:,} | {best} |")
 md.append("")
 
 # 14-day test: channels whose first upload is <= 21 days old
 md.append("### Direct test of the 14-day target\n")
-for days in (14, 21, 30):
-    grp = [c for c in new if c["first_upload_age"] <= days]
+for days in (14, 21, 31):
+    grp = [c for c in new if c["first_upload_hi"] <= days]
     if not grp:
         continue
     tv = sorted(c["visible_views"] for c in grp)
@@ -221,8 +247,8 @@ for days in (14, 21, 30):
 md.append("")
 md.append("| Channel | Found under | First upload (days ago) | Videos | Subscribers | Total visible views |")
 md.append("|---|---|---|---|---|---|")
-for c in sorted([c for c in new if c["first_upload_age"] <= 30], key=lambda c: -c["visible_views"])[:40]:
-    md.append(f"| [{c.get('title')}]({c['link']}) | {c['niche']} | {c['first_upload_age']:.0f} | {len(c['v'])} | "
+for c in sorted([c for c in new if c["first_upload_hi"] <= 21], key=lambda c: -c["visible_views"])[:40]:
+    md.append(f"| [{c.get('title')}]({c['link']}) | {c['niche']} | {c['first_upload_hi']:.0f} | {len(c['v'])} | "
               f"{fmt(c.get('subscribers'))} | {c['visible_views']:,} |")
 md.append("")
 
@@ -257,7 +283,7 @@ if newr:
 
 # ------------------------------------------------------------------ Step 6
 md.append("## Step 6. How crowded each lane is right now\n")
-md.append("New channel = first listed upload within 92 days, 30 or fewer videos, all visible. "
+md.append("New channel = first listed upload at most 92 days ago, 30 or fewer videos, all visible. "
           "Hit = a video over 30,000 views. Struggling = no hit and median video under 1,000 views.\n")
 md.append("| Niche | New channels | With a hit | Struggling | In between | Hit share | Struggling share |")
 md.append("|---|---|---|---|---|---|---|")
@@ -343,5 +369,45 @@ for n in promising:
                   f"[{t['channel']}]({t['link']})")
     md.append("")
 
+# ------------------------------------------------------------------ extra: pace, templates, lengths
+md.append("## Extra. Upload pace, title templates and video length among new channels\n")
+md.append("| Group | Channels | Median uploads per week | Share uploading daily or more | Median template share | Median video length (min) |")
+md.append("|---|---|---|---|---|---|")
+for name, grp in (("New channels with a hit (30k+)", [c for c in new if c["max_views"] > 30000]),
+                  ("New channels without a hit", [c for c in new if c["max_views"] <= 30000])):
+    if grp:
+        md.append(f"| {name} | {len(grp)} | {med([c['per_week'] for c in grp]):.1f} | "
+                  f"{pct(sum(c['per_week'] >= 7 for c in grp), len(grp))} | "
+                  f"{100 * med([c['template'] for c in grp]):.0f}% | "
+                  f"{med([c['median_len_min'] for c in grp if c['median_len_min']]) or 0:.0f} |")
+md.append("")
+md.append("Video length of 50k+ videos from small channels (last 6 months), by niche:\n")
+md.append("| Niche | 50k+ videos | Median length (min) | Share 20+ min | Share 40+ min |")
+md.append("|---|---|---|---|---|")
+for n in niches:
+    ls = [v["length_s"] / 60 for c in by[n] if (c.get("subscribers") or 10**9) < SMALL for v in c["long"]
+          if v["age_days"] <= SIX_MONTHS and v["views"] >= 50000]
+    if len(ls) >= 5:
+        md.append(f"| {n} | {len(ls)} | {st.median(ls):.0f} | {pct(sum(l >= 20 for l in ls), len(ls))} | {pct(sum(l >= 40 for l in ls), len(ls))} |")
+md.append("")
+
 open(os.path.join(OUT, "tables.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+
+# every new channel, by niche, for reading (Steps 6 and 8)
+nd = ["# New channels by niche (first upload at most 92 days ago, 30 or fewer videos)\n",
+      "Template share = share of the channel's titles opening with its most common first two words.\n"]
+for n in niches:
+    cs = sorted([c for c in by[n] if is_new(c)], key=lambda c: -c["max_views"])
+    if not cs:
+        continue
+    nd.append(f"## {n} ({len(cs)})\n")
+    nd.append("| Channel | First upload (days, upper bound) | Account created | Videos | Per week | Subscribers | Median views | Best video views | Template share | Median length (min) | Best title |")
+    nd.append("|---|---|---|---|---|---|---|---|---|---|---|")
+    for c in cs:
+        best = max(c["v"], key=lambda v: v["views"])
+        nd.append(f"| [{c.get('title')}]({c['link']}) | {c['first_upload_hi']:.0f} | {c['created']} | {len(c['v'])} | "
+                  f"{c['per_week']:.1f} | {fmt(c.get('subscribers'))} | {fmt(med([v['views'] for v in c['v']]))} | "
+                  f"{best['views']:,} | {100 * c['template']:.0f}% | {c['median_len_min']:.0f} | {best['title'][:90].replace('|', '/')} |")
+    nd.append("")
+open(os.path.join(OUT, "new_channels_by_niche.md"), "w", encoding="utf-8").write("\n".join(nd) + "\n")
 print("\n".join(md))

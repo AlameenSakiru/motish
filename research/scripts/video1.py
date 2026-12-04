@@ -15,17 +15,28 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(BASE, "data")
 HIT = 100000
 
-ANGLES = [  # first match wins
-    ("Enemy's-eye view (what the Germans or Japanese said, thought or saw)",
-     r"they asked|asked (him|them|a |the )|interrogat|germans? (soldiers? |generals? |officers? |pows? |troops? |commanders? |pilots? |tank crews? )?(actually |really |first |finally )?(thought|said|say|reacted|saw|felt|feared|found|realized|learned|discovered|couldn'?t|could not|were shocked|was shocked|laughed|admitted|believed|called|mocked|underestimated)|what (the )?(german|japanese|wehrmacht|luftwaffe|ss|soviet)|japanese (soldiers? |pilots? |admirals? |officers? |pows? )?(actually |really )?(thought|said|reacted|saw|felt|feared|found|realized|were shocked|couldn'?t|laughed)|found strange|couldn'?t believe|(german|japanese|enemy|axis).{0,40}(shocked|stunned|speechless|terrified|feared|laughed|mocked)|(laughed|mocked).{0,60}(until|then)"),
-    ("What happened to ... after the war", r"what happened to|after (the war|ww2|wwii|world war)|final years|last years|fate of"),
-    ("What if / simulation", r"what if|simulat|alternate history|had (won|listened|invaded|never)"),
-    ("Whole story in N minutes / explained", r"\bentire(ty)?\b|in \d+ minutes|explained|full story|complete history|day by day|analyzed like"),
-    ("Colour or rare footage", r"in colou?r|real footage|rare footage|4k|restored|archive footage|gun camera"),
-    ("One decision, order or mistake", r"decision|\border(ed|s)?\b|mistake|blunder|refused|ignored|gamble|why .{0,30}(stopped|halted|lost|failed|let)|chose|the day|the night|the moment|hours? (that|before)"),
-    ("One weapon, machine or unit", r"tank|rifle|\bgun\b|aircraft|plane|fighter|bomber|battleship|carrier|submarine|u-boat|destroyer|engine|jeep|truck|division|regiment|sniper|marines|rangers|paratroop|airborne"),
-    ("Numbered list", r"^\d+ |^(five|seven|ten|top) "),
+ANGLES = [  # first match wins; read from the titles of this month's hits
+    ('"They asked the general ..." (what a commander said afterwards)',
+     r"they asked|was asked|asked .{0,40}(why|what|one thing)|interrogat|final interviews|he named|he said this"),
+    ("Prisoner-of-war stories set in America",
+     r"german (boy |women |woman )?pows?|captured german (women|nurses)|pows? (were|expected|reached|worked|laughed|looked|saw|shouted)|prisoner train|handed (him|them)"),
+    ('Outsider\'s view ("N things X found strange about Y", "what X thought of Y")',
+     r"found (strange|shocking)|couldn'?t understand|thought of|what every army|really thought|expected after"),
+    ("What remains today (wrecks, sites, remains, closed islands)",
+     r"still (there|closed|digging|inside|under|at the bottom|lying)|at the bottom|years later|after \d+ years|for \d+ years|what (noaa|divers|they|a robot|allied investigators) (actually )?found|robot went inside|drained|vanished|wreck|crash site|what was still inside|what.s still|hid in america"),
+    ("What if / simulation", r"what if|simulat|\d{2,3},000 times|every outcome|hoi4|\bif the\b"),
+    ("One decision, order or turning point",
+     r"decision|\border(ed|s)?\b|mistake|refused|ignored|almost gave up|fired|why .{0,45}(stop|stopped|halted|lost|let|escape|failed)|how \d[\d,]* .{0,40}(beat|held|stopped|retook)|why \d[\d,]* .{0,30}couldn'?t|declared war|make peace|didn'?t he take|the trick that|turned the tide"),
+    ('"The real reason X never ..." explainers', r"the real reason|never (became|tried|invaded|took)|why (didn'?t|did .{0,30} never|vietnam reunited)|why is|how .{0,30}became"),
+    ("Whole story in N minutes / day by day / explained", r"\bentire(ty)?\b|in \d+ minutes|complete story|full story|day by day|every hour|explained|every major war"),
+    ("Real colour or rare footage", r"colou?r|real footage|rare footage|gun camera|caught on film"),
+    ("Life inside / ranked positions", r"inside a|every (position|compartment)|ranked|your life as|what it was like|real life inside|most terrifying job|how .{0,40}(actually )?worked"),
+    ("Numbered list", r"^\d+ |top \d+"),
 ]
+WAR = (r"ww2|wwii|ww1|world war|\bwars?\b|battle|\barmy|armies|soldier|marines?\b|\bnavy|naval|general|admiral|hitler|german|japan|soviet|stalin|\bpows?\b|"
+       r"tank|panzer|u-boat|submarine|battleship|destroyer|d-day|omaha|civil war|confederate|napoleon|waterloo|vietnam|korea|troops|invaded?|invasion|"
+       r"pearl harbor|iwo jima|okinawa|midway|kamikaze|custer|little bighorn|rommel|patton|macarthur|montgomery|grant\b|lincoln|reich|nazi|"
+       r"berlin|kursk|stalingrad|bastogne|guadalcanal|tarawa|saipan|guam|green berets|ironclad|bunker hill|redcoat|colonists|cold war|missile")
 
 
 def angle(t):
@@ -65,6 +76,8 @@ for l in open(os.path.join(D, "video1_search.jsonl"), encoding="utf-8"):
     pages.append(pg)
     for r in pg["results"]:
         if not (r["views"] and r["video_id"] and english(r["title"]) and (r["length_s"] or 0) >= 480):
+            continue
+        if not re.search(WAR, r["title"], re.I):
             continue
         if r["live"] or "Streamed" in (r["published_text"] or "") or (r["age_days"] or 99) > 45:
             continue
@@ -109,16 +122,17 @@ def chdesc(v):
 
 
 md.append("## 1. By angle: hits this month on new accounts and small channels\n")
-md.append("| Angle (from the title) | Hits on new accounts | Hits on other small channels | Different channels | Median length (min) | Median views | Hits on big channels |")
-md.append("|---|---|---|---|---|---|---|")
+md.append("| Format (from the title) | Hits on new accounts | Hits on other small channels | Different channels | New accounts with a hit | Median length (min) | Median views | Hits on big channels |")
+md.append("|---|---|---|---|---|---|---|---|")
 by = defaultdict(list)
 for v in hits:
     by[v["angle"]].append(v)
 for a, g in sorted(by.items(), key=lambda t: -sum(v["kind"] in ("new", "small") for v in t[1])):
     s = [v for v in g if v["kind"] in ("new", "small")]
     md.append(f"| {a} | {sum(v['kind'] == 'new' for v in g)} | {sum(v['kind'] == 'small' for v in g)} | {len({v['channel_id'] for v in s})} | "
+              f"{len({v['channel_id'] for v in s if v['kind'] == 'new'})} | "
               f"{st.median(v['min'] for v in s):.0f} | {st.median(v['views'] for v in s):,.0f} | {sum(v['kind'] == 'big' for v in g)} |" if s else
-              f"| {a} | 0 | 0 | 0 | – | – | {sum(v['kind'] == 'big' for v in g)} |")
+              f"| {a} | 0 | 0 | 0 | 0 | – | – | {sum(v['kind'] == 'big' for v in g)} |")
 
 md.append("\n## 2. By length: hits this month on new accounts and small channels\n")
 md.append("| Length | Hits | Median views |")
@@ -153,6 +167,41 @@ for k, rx in SUBJ.items():
                      sum(v["views"] >= HIT for v in allv) / len(allv)))
 for r in sorted(rows, reverse=True):
     md.append(f"| {r[1]} | {r[0]} | {r[2]} | {r[3]:,.0f} | {r[4]} | {r[5]:.0%} |")
+
+# ---- denominators: all recent videos in a format (default order, not sorted by views)
+pf = os.path.join(D, "video1_formats.jsonl")
+if os.path.exists(pf):
+    NAMES = {"remains": "What remains today", "decision": "One decision, order or turning point", "they_asked": '"They asked the general ..."',
+             "outsider": "Outsider's view", "pow_story": "Prisoner-of-war stories set in America", "real_reason": '"The real reason X never ..."',
+             "colour": "Real colour or rare footage", "inside": "Life inside / ranked positions", "what_if": "What if / simulation",
+             "entire": "Whole story in N minutes"}
+    g = defaultdict(dict)
+    nq = Counter()
+    for l in open(pf, encoding="utf-8"):
+        pg = json.loads(l)
+        nq[pg["format"]] += 1
+        for r in pg["results"]:
+            if (r["views"] is not None and r["video_id"] and english(r["title"]) and (r["length_s"] or 0) >= 480 and not r["live"]
+                    and "Streamed" not in (r["published_text"] or "") and (r["age_days"] or 99) <= 45 and re.search(WAR, r["title"], re.I)):
+                g[pg["format"]][r["video_id"]] = r
+    md.append("\n## 3b. How ALL recent videos in each format did (not only the hits)\n")
+    md.append("Search pages in YouTube's default order for videos uploaded in the last month, so low-view videos are included. "
+              "English war-history videos of 8+ minutes. Still only what search chose to show.\n")
+    md.append("| Format | Search pages | Videos | Different channels | Median views | 10,000+ | 100,000+ | 95% interval for 100,000+ |")
+    md.append("|---|---|---|---|---|---|---|---|")
+
+    def wilson(k, n, z=1.96):
+        p_ = k / n
+        d = 1 + z * z / n
+        mid = (p_ + z * z / (2 * n)) / d
+        half = z * ((p_ * (1 - p_) / n + z * z / (4 * n * n)) ** 0.5) / d
+        return max(0, mid - half), min(1, mid + half)
+    for fmt, vs in sorted(g.items(), key=lambda t: -sum(x["views"] >= HIT for x in t[1].values()) / len(t[1])):
+        vs = list(vs.values())
+        k = sum(x["views"] >= HIT for x in vs)
+        a_, b_ = wilson(k, len(vs))
+        md.append(f"| {NAMES.get(fmt, fmt)} | {nq[fmt]} | {len(vs)} | {len({x['channel_id'] for x in vs})} | {st.median(x['views'] for x in vs):,.0f} | "
+                  f"{sum(x['views'] >= 10000 for x in vs)} ({sum(x['views'] >= 10000 for x in vs) / len(vs):.0%}) | {k} ({k / len(vs):.0%}) | {a_:.0%}–{b_:.0%} |")
 
 md.append("\n## 4. New accounts with a hit this month\n")
 md.append("| Channel | Subscribers | Account age (days) | Hits found | Best hit | Views | Length (min) | Angle |")

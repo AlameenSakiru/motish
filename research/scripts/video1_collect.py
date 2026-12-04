@@ -101,9 +101,53 @@ def phase2(limit):
             C.pause()
 
 
+FORMAT_QUERIES = """
+remains|what is still at the bottom of pearl harbor;why is the island still closed ww2;ww2 wreck found years later;what is still there today ww2 battlefield;civil war wreck found what was inside
+decision|why did hitler stop his tanks;the order that changed the battle ww2;why the general was fired ww2;ww2 general refused the order;the decision that lost the war;almost gave up omaha
+they_asked|they asked general he named one thing;general was asked why hitler
+outsider|things german soldiers found strange about;what japanese soldiers thought of americans
+pow_story|german pows america farm;german women pows americans
+real_reason|the real reason never invaded;the real reason america never
+colour|real color footage ww2 battle;ww2 in color rare footage
+inside|every position ranked from safest to deadliest;life inside ww2 tank;what it was like inside ww2
+what_if|what if ww2 simulation;what if hitler had
+entire|entire history in minutes ww2;explained in 17 minutes war
+"""
+
+
+def phase_formats():
+    """One search page per query: uploaded this month, YouTube's default order (not sorted by views).
+    Used as the denominator: how do ALL recent videos in a format do, not only the hits."""
+    path = os.path.join(DATA, "video1_formats.jsonl")
+    done = set()
+    if os.path.exists(path):
+        done = {json.loads(l)["query"] for l in open(path, encoding="utf-8") if json.loads(l)["results"]}
+    with open(path, "a", encoding="utf-8") as out:
+        for line in FORMAT_QUERIES.strip().split("\n"):
+            fmt, qs = line.split("|")
+            for q in [x.strip() for x in qs.split(";")]:
+                if q in done:
+                    continue
+                url = "https://www.youtube.com/results?search_query=" + urllib.parse.quote_plus(q) + "&sp=EgQIBBAB"
+                rows = []
+                for _ in range(3):
+                    d = C.initial_data(C.get(url))
+                    rows = C.parse_search(d) if d else []
+                    if rows:
+                        break
+                    C.pause()
+                out.write(json.dumps({"format": fmt, "query": q, "url": url,
+                                      "fetched": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                                      "results": rows}, ensure_ascii=False) + "\n")
+                out.flush()
+                print(f"[format] {q}: {len(rows)}", flush=True)
+                C.pause()
+
+
 if __name__ == "__main__":
     try:
         phase1()
+        phase_formats()
         phase2(int(sys.argv[1]) if len(sys.argv) > 1 else 220)
     except C.BotCheck as e:
         print("STOPPED: bot check:", e, flush=True)

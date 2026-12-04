@@ -292,6 +292,15 @@ def step3(groups, label):
 
 step3(by, "All channels found under each niche")
 step3(by_core, "On-topic channels only (30%+ of their titles match the niche)")
+R2N = sorted({c["niche"] for c in channels if c["round"] == 2})
+by_both = defaultdict(list)
+for c in channels:
+    if c["niche"] in R2N:
+        by_both[c["niche"]].append(c)
+_n = niches
+niches = R2N
+step3(by_both, "The seven deepened lanes, rounds 1 and 2 together (all channels found under each)")
+niches = _n
 
 
 # ------------------------------------------------------------------ Step 4 / 6 helpers
@@ -397,6 +406,9 @@ def step6(groups, label):
 
 step6(by, "All channels found under each niche")
 step6(by_core, "On-topic channels only")
+niches = R2N
+step6(by_both, "The seven deepened lanes, rounds 1 and 2 together")
+niches = _n
 
 # ------------------------------------------------------------------ Step 7
 promising = sys.argv[1].split(",") if len(sys.argv) > 1 else niches

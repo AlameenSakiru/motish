@@ -1,44 +1,46 @@
+- Round 1 (145 keywords, 32 niches): 1124 channels. Round 2 (42 extra keywords in 7 leading lanes): 329 more channels. Per-niche tables use round 1 only; the content-lane table and Steps 4, 5 (totals) and 7 use both.
 ## Sample
 
-- Search pages read: 290 across 145 keywords and 32 niches
-- Videos seen on those pages: 5,800
-- Channels measured: 1124; videos recorded: 26,147
-- Channels with a public subscriber count: 1088; under 20,000 subscribers: 595
-- On-topic channels (30%+ of titles match the niche they were found under): 522. Steps 3 and 6 are shown for all channels and again for these only.
+- Search pages read: 374 across 187 keywords and 33 niches
+- Videos seen on those pages: 7,480
+- Channels measured: 1453; videos recorded: 33,124
+- Channels with a public subscriber count: 1401; under 20,000 subscribers: 826
+- On-topic channels (30%+ of titles match the niche they were found under): 698. Steps 3 and 6 are shown for all channels and again for these only.
 
 ## Search pages: views on videos uploaded in the last month, by niche
 
 | Niche | Videos (8+ min) | Median views | Share with 10k+ | Share with 50k+ |
 |---|---|---|---|---|
 | archaeology | 57 | 78,013 | 67% | 63% |
-| science | 93 | 65,464 | 71% | 55% |
 | true_crime | 60 | 55,976 | 83% | 52% |
 | space | 70 | 50,708 | 79% | 50% |
-| military_history | 78 | 42,125 | 69% | 46% |
 | ai_tools | 49 | 37,776 | 78% | 45% |
 | history_general | 103 | 15,417 | 51% | 40% |
+| military_history | 188 | 25,897 | 61% | 39% |
+| business_history | 186 | 11,238 | 50% | 37% |
 | aviation | 73 | 18,438 | 55% | 37% |
-| business_history | 75 | 17,233 | 56% | 35% |
+| science | 186 | 8,070 | 47% | 35% |
 | canada_uk_aus | 96 | 4,116 | 43% | 31% |
 | old_west_frontier | 71 | 4,419 | 45% | 30% |
 | nature_weather | 65 | 6,235 | 45% | 29% |
-| nostalgia | 127 | 7,927 | 48% | 28% |
 | maritime | 89 | 2,028 | 39% | 28% |
 | us_regions | 133 | 2,258 | 39% | 26% |
 | geography | 99 | 1,149 | 39% | 25% |
 | engineering | 85 | 3,515 | 39% | 25% |
 | old_trades_machines | 106 | 1,088 | 32% | 24% |
-| railroads | 88 | 8,426 | 47% | 23% |
+| nostalgia | 228 | 1,364 | 36% | 23% |
 | cities_architecture | 81 | 5,128 | 40% | 22% |
 | energy_power | 50 | 254 | 26% | 22% |
-| great_lakes | 88 | 3,399 | 41% | 19% |
 | canals_rivers | 70 | 158 | 27% | 19% |
 | cars_trucks | 51 | 352 | 25% | 18% |
+| great_lakes | 199 | 661 | 32% | 18% |
 | industry_mining | 131 | 725 | 34% | 18% |
 | sleep_history | 40 | 24,100 | 75% | 18% |
 | finance | 41 | 8,824 | 49% | 17% |
 | disasters | 65 | 131 | 31% | 17% |
+| railroads | 193 | 1,911 | 33% | 14% |
 | roads_infrastructure | 101 | 204 | 28% | 14% |
+| everyday_life | 103 | 144 | 17% | 13% |
 | food_history | 32 | 82 | 16% | 12% |
 | us_places_towns | 101 | 158 | 19% | 10% |
 | farming_rural | 73 | 328 | 14% | 7% |
@@ -123,9 +125,22 @@ Small = under 20,000 subscribers with at least 3 videos over 8 minutes in the la
 | energy_power | 8 | 0 (0%) | 3 | 0 | 0% | 0-56% | 0 |
 | **All** | 522 | | 242 | 79 | 33% | | |
 
+**The seven deepened lanes, rounds 1 and 2 together (all channels found under each)**
+
+| Niche | Channels | 100k+ subs | Small active | With 50k+ video | Share | 95% interval | With 100k+ video |
+|---|---|---|---|---|---|---|---|
+| science | 85 | 26 (31%) | 36 | 22 | 61% | 45-75% | 12 |
+| nostalgia | 103 | 17 (17%) | 65 | 31 | 48% | 36-60% | 23 |
+| military_history | 80 | 27 (34%) | 36 | 12 | 33% | 20-50% | 9 |
+| great_lakes | 84 | 9 (11%) | 60 | 18 | 30% | 20-43% | 14 |
+| railroads | 87 | 12 (14%) | 58 | 16 | 28% | 18-40% | 9 |
+| business_history | 78 | 29 (37%) | 34 | 8 | 24% | 12-40% | 6 |
+| everyday_life | 48 | 5 (10%) | 33 | 3 | 9% | 3-24% | 2 |
+| **All** | 565 | | 322 | 110 | 34% | | |
+
 ## Step 4. Young channels already hitting the target
 
-New channels in the sample (first listed upload at most 92 days ago, all videos visible, 30 or fewer): 327, of which 72 sit on an account created more than a year before that first upload (restarted or repurposed accounts). Of these, 60 have a video with 50,000+ views and 44 have one with 100,000+.
+New channels in the sample (first listed upload at most 92 days ago, all videos visible, 30 or fewer): 454, of which 92 sit on an account created more than a year before that first upload (restarted or repurposed accounts). Of these, 76 have a video with 50,000+ views and 51 have one with 100,000+.
 
 | Channel | Found under | First upload (days ago) | Account created | Videos | Per week | Subscribers | Visible views | Best three videos |
 |---|---|---|---|---|---|---|---|---|
@@ -143,7 +158,9 @@ New channels in the sample (first listed upload at most 92 days ago, all videos 
 | [HomeDiscover](https://www.youtube.com/channel/UC2uCR19O097Yib9-k6LHPyQ) | geography | 25 | 2026-11-01 | 4 | 1.1 | 6,280 | 1,304,503 | [Every American House Style Explained](https://www.youtube.com/watch?v=Az1a1ad2-kA) — 629,122 (22d old)<br>[Every Interior Design Style Explained](https://www.youtube.com/watch?v=ZjTcljYfwnE) — 536,840 (25d old)<br>[Every Living Room Layout Explained](https://www.youtube.com/watch?v=ZWJr2Pfp3es) — 99,812 (17d old) |
 | [Geography Unmapped](https://www.youtube.com/channel/UCje1xb92wxiFFi9cCbtuqcg) | geography | 30 | 2026-11-03 | 9 | 2.1 | 939 | 610,834 | [The Philippines Is Not What You Think | Its Wild Geography Explained](https://www.youtube.com/watch?v=avARxNQF9Uw) — 602,551 (30d old)<br>[Why 1,260 Hills in the Philippines Shouldn't Exist](https://www.youtube.com/watch?v=YJR97qfnb1A) — 6,748 (9d old)<br>[What If the Philippines Was One Giant Island?](https://www.youtube.com/watch?v=lctvNs1BmZo) — 776 (8d old) |
 | [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ) | military_history | 40 | 2026-10-24 | 15 | 2.7 | 2,260 | 786,106 | [They Asked Rundstedt What Surprised Germany About Russia. He Named One](https://www.youtube.com/watch?v=tvIE2G2IZwQ) — 460,852 (31d old)<br>[They Asked Rundstedt Why Germany Let the British Army Escape at Dunkir](https://www.youtube.com/watch?v=07ypeEs0Le4) — 158,651 (23d old)<br>[Nazi Leaders Reveal Why Germany REALLY Lost WW2 (Full Documentary)](https://www.youtube.com/watch?v=j8yX8eSADXE) — 71,519 (30d old) |
+| [Ember History](https://www.youtube.com/channel/UCqYisXeiTkfOi-hlYnMH65A) | military_history | 21 | 2026-10-24 | 7 | 2.3 | 1,960 | 478,869 | [The ENTIRETY of World War II, Explained](https://www.youtube.com/watch?v=bm-X5cp8sQM) — 456,974 (15d old)<br>[The ENTIRETY of World War I, Explained](https://www.youtube.com/watch?v=nxZOyF8RbcM) — 7,541 (12d old)<br>[The Rise and Fall of Adolf Hitler](https://www.youtube.com/watch?v=A84PbxNN1dE) — 5,209 (21d old) |
 | [Mr K](https://www.youtube.com/channel/UCix9VJpTircvUyxpvnK9JKQ) | us_regions | 44-61 | 2026-10-07 | 18 | 2.1 | 4,260 | 1,447,173 | [Gone Without a Trace: The Mafia Men Who Were Never Found](https://www.youtube.com/watch?v=rpmkMJaAzVU) — 418,060 (36d old)<br>[What Mafia Bosses Did on the Last Day of Their Lives](https://www.youtube.com/watch?v=pn1pRJgVZiw) — 359,736 (24d old)<br>[Killed Over Nothing: The Pettiest Reasons Mobsters Were Murdered](https://www.youtube.com/watch?v=yf9uL4Fx4Pg) — 232,878 (14d old) |
+| [The Made in USA Years](https://www.youtube.com/channel/UCjKo0VZEfuhDCOxjB9QoRZQ) | business_history | 61-91 | 2026-09-10 | 23 | 1.8 | 1,830 | 530,799 | [50 American Companies Everyone Knew in the 1970s — Then Vanished](https://www.youtube.com/watch?v=KtyulGBErik) — 389,000 (61d old)<br>[20 Old American Tools You Should Never Pass Up at a Yard Sale](https://www.youtube.com/watch?v=8m04S54m4Ok) — 111,293 (26d old)<br>[40 American Brands That Once Owned Every Main Street — Then Disappeare](https://www.youtube.com/watch?v=6n-RDEED55Y) — 8,000 (61d old) |
 | [History Stories by Gajini Bhargav](https://www.youtube.com/channel/UC-URfiHRln7FzJlzyJy52Bg) | canada_uk_aus | 35 | 2025-12-15 | 12 | 2.4 | 2,890 | 1,003,504 | [History of England | How did a small nation rule the world?](https://www.youtube.com/watch?v=WJXfer1Hkk4) — 387,213 (33d old)<br>[The History of Cricket | From a British Game to a Religion in India?](https://www.youtube.com/watch?v=kjTz2g9J7gI) — 128,034 (21d old)<br>[Egypt History in Telugu | The True Facts Hidden Behind the Pyramids!](https://www.youtube.com/watch?v=pp0Z3SF0FBg) — 119,596 (22d old) |
 | [History Suitcase](https://www.youtube.com/channel/UC483L4SuemzQWgvArrFrXqw) | military_history | 32 | 2026-11-01 | 13 | 2.8 | 4,000 | 689,718 | [Every Major War and How It Ended](https://www.youtube.com/watch?v=kglaEKjC0bc) — 372,606 (17d old)<br>[3000 Years of Israel History in 49 Minutes](https://www.youtube.com/watch?v=_VTribjIjHc) — 119,541 (31d old)<br>[World War 1 and 2 Explained: How Everything Changed](https://www.youtube.com/watch?v=Cb8YbI_liPs) — 39,173 (23d old) |
 | [Brand Anatomy ](https://www.youtube.com/channel/UCmlWDbajWnuftsAGNm4IEng) | business_history | 35 | 2026-10-30 | 6 | 1.2 | 2,290 | 377,748 | [The ENTIRE History of NETFLIX Explained in 14 Minutes || Brand Anatomy](https://www.youtube.com/watch?v=b30QO5-_Esw) — 342,389 (35d old)<br>[How an 18-Second Zoo Video Built a Billion-Dollar Empire || Explained ](https://www.youtube.com/watch?v=On-vjuxoYZM) — 20,330 (30d old)<br>[The ENTIRE History of BlackBerry in 16 Minutes ](https://www.youtube.com/watch?v=Y4Eb0d5t4RY) — 8,403 (22d old) |
@@ -153,17 +170,21 @@ New channels in the sample (first listed upload at most 92 days ago, all videos 
 | [Nostalgicologist](https://www.youtube.com/channel/UClfnvPXNrvfcWB8kSwR-8VQ) | nostalgia | 45 | 2025-10-16 (restarted) | 13 | 2.0 | 1,140 | 592,084 | [10 Famous MTV Songs From 1980s People Didn’t Realize Were Filthy](https://www.youtube.com/watch?v=-dGJPb9s4d0) — 293,555 (45d old)<br>[10 WORST 1980s Music Videos Ever Aired on MTV](https://www.youtube.com/watch?v=W9u2Zl-LQhk) — 144,087 (15d old)<br>[12 Songs From 1980s Kids Today Would Never Understand](https://www.youtube.com/watch?v=JPi8i3eKU18) — 81,600 (31d old) |
 | [Great Lakes Files](https://www.youtube.com/channel/UC_sXYTwobEsuT4-k_RU9DzQ) | great_lakes | 21 | 2026-11-12 | 8 | 2.6 | 3,970 | 426,182 | [We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden](https://www.youtube.com/watch?v=58agCjwnQ4g) — 293,538 (10d old)<br>[Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense](https://www.youtube.com/watch?v=aWo0gVdwdH8) — 100,627 (15d old)<br>[A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later](https://www.youtube.com/watch?v=kaMXB_y4msU) — 15,100 (4d old) |
 | [Amazing Playlist](https://www.youtube.com/channel/UCeH8Dui8hx_JHtmdn6zdy-Q) | nostalgia | 30-61 | 2026-08-10 | 30 | 3.4 | 906 | 378,562 | [1980-1989 nostalgia vibes ~nostalgia playlist](https://www.youtube.com/watch?v=31syVP9Vuo4) — 281,000 (30d old)<br>[back to 1980s vibes ~throwback playlist](https://www.youtube.com/watch?v=rCneKupwhE8) — 25,000 (30d old)<br>[1980s roadtrip throwback ~road trip playlist](https://www.youtube.com/watch?v=lcLRFiaK7hs) — 17,000 (30d old) |
+| [Abandoned Places](https://www.youtube.com/channel/UCgI0LTkmvS2R4nMdZetoaVA) | railroads | 61-91 | 2020-10-11 (restarted) | 25 | 1.9 | 10,700 | 1,319,027 | [The 15 Most TERRIFYING Cemeteries in the World](https://www.youtube.com/watch?v=TzHxW32Z1fk) — 261,000 (30d old)<br>[The 20 Most TERRIFYING ABANDONED Houses in the World](https://www.youtube.com/watch?v=n5zcgbBSVDo) — 181,000 (61d old)<br>[The 20 Most TERRIFYING ABANDONED Hotels in the World](https://www.youtube.com/watch?v=jd3T-Uz54Fw) — 121,000 (30d old) |
 | [History in Minutes](https://www.youtube.com/channel/UC5mu_h5yN_qQJ8-KxY5izgA) | canada_uk_aus | 42 | 2026-09-12 | 3 | 0.5 | 1,240 | 299,547 | [The ENTIRE History of Canada in 16 Minutes](https://www.youtube.com/watch?v=A_Mhn28U1w4) — 254,259 (42d old)<br>[Ranking Every Canadian Prime Minister From Worst to First](https://www.youtube.com/watch?v=jsJzJrSTpJ0) — 43,683 (17d old)<br>[Canada's 10 Deadliest Secrets?](https://www.youtube.com/watch?v=ly4KSLEm_sU) — 1,605 (2d old) |
 | [When American Brands Ruled the World](https://www.youtube.com/channel/UCIbS6dudwaYbJ0vwBnGgtCA) | nostalgia | 61-91 | 2026-08-19 | 29 | 2.2 | 2,200 | 513,928 | [30 Forgotten American Companies That Once Dominated the World](https://www.youtube.com/watch?v=_-fSkbERuYI) — 243,000 (61d old)<br>[30 Forgotten American Car Brands That Once Ruled the World's Roads](https://www.youtube.com/watch?v=ye4c0HgT4UQ) — 81,000 (61d old)<br>[25 Forgotten American Stereo Brands We Dreamed of Owning in the 1970s](https://www.youtube.com/watch?v=G9YrQAVh_wE) — 46,717 (21d old) |
 | [Sargasso Films](https://www.youtube.com/channel/UCdmRW48Usqo_SzW6Tb9P3-w) | great_lakes | 35-61 | 2026-10-03 | 23 | 2.6 | 3,890 | 950,395 | [The Terrifying Reality Of America's Deadliest Lake](https://www.youtube.com/watch?v=V43Ou3-idA0) — 239,403 (35d old)<br>[The Terrifying Truth About The Deadliest Sea on Earth](https://www.youtube.com/watch?v=X4K3VQnhs3Q) — 120,000 (30d old)<br>[The Terrifying Reality of the Most Violent Stretch of Water on Earth](https://www.youtube.com/watch?v=yhG0OLptVJM) — 114,000 (30d old) |
 | [Terrarum](https://www.youtube.com/channel/UCH4oz5-gLiX-zAmt40zC2bg) | science | 40-61 | 2026-02-22 | 20 | 2.3 | 5,240 | 769,793 | [Why We Can't Truly Explore the Deepest Parts of the Congo](https://www.youtube.com/watch?v=TmS69K8hNSU) — 239,000 (30d old)<br>[Why We Can't Explore Antarctica like the Arctic](https://www.youtube.com/watch?v=-D0J3VyKsV4) — 163,000 (30d old)<br>[Why We Can't Truly Explore the Deepest Parts of the Amazon Rainforest ](https://www.youtube.com/watch?v=Wmk-fqAmIIQ) — 123,000 (30d old) |
 | [Armies Of History](https://www.youtube.com/channel/UCcYCfk23-EVIx0hUf4zza6w) | military_history | 56-61 | 2026-10-05 | 19 | 2.2 | 485 | 243,459 | [U.S. ARMY IN WORLD WAR II: The Force That Fought Across Europe and the](https://www.youtube.com/watch?v=IPl1TRTvnn8) — 221,068 (54d old)<br>[U.S. ARMY IN WORLD WAR I: The Force That Entered Europe in 1917 | Amer](https://www.youtube.com/watch?v=tqAzy45Q2BI) — 9,434 (55d old)<br>[BRITISH ARMY: The Redcoat Army That Built a Global Empire | European H](https://www.youtube.com/watch?v=9IZGSZZRH-o) — 3,400 (30d old) |
+| [Age of Rails](https://www.youtube.com/channel/UCsIFYmdveIszZDXwxdVC3tg) | railroads | 61-91 | 2026-09-21 | 25 | 1.9 | 414 | 319,102 | [The Incredible Engineering of Union Pacific's Gas Turbine Locomotives](https://www.youtube.com/watch?v=yyG5N9GxgXs) — 215,767 (16d old)<br>[Steam Locomotives Scrapped Decades Ago are Being Built Again](https://www.youtube.com/watch?v=IY2N4THaLaY) — 76,620 (10d old)<br>[The Incredible Engineering of the Union Pacific Big Boy](https://www.youtube.com/watch?v=TqpnVG7CpOA) — 3,300 (30d old) |
 | [Earth Beyond Limits](https://www.youtube.com/channel/UCRP7HLPBcHvKn3pa8dIn6Fg) | engineering | 27 | 2026-11-05 | 9 | 2.4 | 1,290 | 241,832 | [IMPOSSIBLE MEGAPROJECTS: Engineering Beyond Human Control | 4K Documen](https://www.youtube.com/watch?v=SAc2bqBlkTI) — 204,121 (27d old)<br>[IMPOSSIBLE MEGAPROJECTS: The Hidden Side of Modern Engineering | 4K Tr](https://www.youtube.com/watch?v=QCGMF0_dY84) — 20,537 (5d old)<br>[IMPOSSIBLE DESERT MEGAPROJECTS | Engineering Beyond Imagination | 4K D](https://www.youtube.com/watch?v=NAI8_1hJGsg) — 5,140 (3d old) |
+| [Right of Way Files.](https://www.youtube.com/channel/UCA72gOZqh3hr8GgIOZsxWdw) | railroads | 30-61 | 2026-09-30 | 26 | 3.0 | 765 | 494,125 | [In 1961, Two American Railroads Bought German Diesels. By 1968, All 6 ](https://www.youtube.com/watch?v=AubW6HhAhyU) — 196,751 (29d old)<br>[In 1946, New York Central Raced Its Best Steam Engine Against a Diesel](https://www.youtube.com/watch?v=H3vsvB9iHSg) — 71,972 (22d old)<br>[In 1926, Union Pacific Built 88 Engines With 12 Driving Wheels. Nobody](https://www.youtube.com/watch?v=GeIBdz0pYQg) — 66,000 (30d old) |
 | [The Last Restoration](https://www.youtube.com/channel/UCsFxwG0Q4yeHvhPbwjrZWQA) | railroads | 30-61 | 2026-09-25 | 28 | 3.2 | 1,030 | 388,326 | [She Bought a Broken Bulldozer for $500 — Then the County Came Looking ](https://www.youtube.com/watch?v=gAagzYNH9qM) — 181,000 (30d old)<br>[She Bought an Abandoned Railroad Yard for $1,000 — Then Found a Locomo](https://www.youtube.com/watch?v=PGARYPQ2KkA) — 128,000 (30d old)<br>[Everyone Called Her 14-Ton Lathe Scrap, Until the U.S. Navy Ordered 11](https://www.youtube.com/watch?v=VDbUeuqbMto) — 23,000 (30d old) |
 | [Ontario Living](https://www.youtube.com/channel/UCG1Y_o5FLGM9hvsc8iKPAZQ) | nostalgia | 31-61 | 2020-02-25 (restarted) | 17 | 2.0 | 2,310 | 555,267 | [25 Ontario Companies Everyone Knew in the 1970s, Then Vanished](https://www.youtube.com/watch?v=vr6UYl1qGdA) — 178,910 (12d old)<br>[10 Ontario Towns Where Locals Warn You: "Don't Even Stop for Gas"](https://www.youtube.com/watch?v=ec3kgtlUKCY) — 128,777 (22d old)<br>[Famous Filming Locations in Ontario That You Can STILL VISIT Today](https://www.youtube.com/watch?v=YhQGxi-nhPU) — 94,100 (14d old) |
 | [Farm And Ocean](https://www.youtube.com/channel/UCnTxGumOJ6iXpId6nwc957g) | industry_mining | 7 | 2026-11-02 | 7 | 7.0 | 479 | 245,385 | [Butchering a $16,000 Walrus to Feed an Arctic Village | Fishing Docume](https://www.youtube.com/watch?v=m4Kur4WtGys) — 174,862 (6d old)<br>[Butchering a Narwhal to Feed an Arctic Village – Why Do Inuit Still Hu](https://www.youtube.com/watch?v=MU0ohBPQwac) — 42,521 (2d old)<br>[Inside Japan's Massive Whaling Industry – How Giant Whales Are Hunted ](https://www.youtube.com/watch?v=xBdA0M6ddJQ) — 22,832 (5d old) |
 | [Northern Grounds](https://www.youtube.com/channel/UCYVKtw3BY1qHdjDyMfYYKfQ) | great_lakes | 61-91 | 2019-05-13 (restarted) | 27 | 2.1 | 1,190 | 415,485 | [We Drained Lake Superior. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=g3kKI35lMEM) — 172,195 (26d old)<br>[Manitoba Is Sitting On Something Nobody Talks About](https://www.youtube.com/watch?v=02BB2shOAqQ) — 101,000 (30d old)<br>[Why Southern Manitoba Is Sitting On The Most Valuable Land In Human Hi](https://www.youtube.com/watch?v=-2aoE5dpM1c) — 47,942 (31d old) |
 | [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA) | science | 31 | 2026-10-30 | 15 | 3.4 | 6,750 | 731,889 | [What Happens When Electrons Are Actually Forced Into Protons?](https://www.youtube.com/watch?v=sJbsUr8mzhs) — 170,935 (22d old)<br>[What ACTUALLY Happens at the Planck Length (The Real Answer)](https://www.youtube.com/watch?v=MPg_u7jhy-0) — 162,689 (18d old)<br>[Why Matter Curves Space-Time (SHOCKING!)](https://www.youtube.com/watch?v=fwLZ8KblDp4) — 120,763 (27d old) |
+| [Detroit Days](https://www.youtube.com/channel/UCP8bhGGWFC9HaMbz_Mr7tbA) | nostalgia | 61-91 | 2024-09-18 (restarted) | 16 | 1.2 | 1,480 | 465,744 | [12 Detroit Restaurant Chains That Disappeared (You Forgot #7 Existed)](https://www.youtube.com/watch?v=M9b4QrI8hRc) — 168,646 (25d old)<br>[25 Detroit Companies Everyone Knew in the 1970s, Then Vanished](https://www.youtube.com/watch?v=D82B5-Bkxpg) — 86,732 (8d old)<br>[The Mafia’s Favorite Detroit Restaurants (That Are STILL OPEN Today)](https://www.youtube.com/watch?v=JSAIEj69o_E) — 66,281 (48d old) |
 | [Synman South Africa](https://www.youtube.com/channel/UCi4L2WIiB0Srpg7rX8mJT3w) | nostalgia | 21-28 | 2015-10-16 (restarted) | 23 | 5.8 | 4,980 | 1,355,726 | [10 South African Towns Where Homes Cost Under R300k, And Why Nobody Is](https://www.youtube.com/watch?v=TLSxrMwbFyE) — 166,762 (4d old)<br>[10 South African Towns So Weird You Will Swear They Cannot Be Real](https://www.youtube.com/watch?v=2QGxTgQHli0) — 164,000 (21d old)<br>[20 Cheapest Coastal Towns in South Africa Where You Can Live by the Se](https://www.youtube.com/watch?v=xx3AKS7OSoM) — 159,228 (2d old) |
 | [Saur Facto](https://www.youtube.com/channel/UCFLM3_zcV58WuKLQWGRkz5g) | geography | 30-61 | 2026-07-31 | 23 | 2.6 | 390 | 170,091 | [10 Geography Mysteries That Will Blow Your Mind! 🌍](https://www.youtube.com/watch?v=IykdN7sXC18) — 141,000 (30d old)<br>[Amazing World Facts You Won't Believe! 🌍 | Countries, Maps & Geography](https://www.youtube.com/watch?v=Urqu1jh98ec) — 11,000 (30d old)<br>[Why Are Country Borders So Weird? 🌍 The Strange Geography of Our World](https://www.youtube.com/watch?v=4nxDJufvkSA) — 8,700 (30d old) |
 | [Cars Revealed](https://www.youtube.com/channel/UCbVJYWVMSEBDHDhrBa1e8wQ) | aviation | 16 | 2026-11-18 | 14 | 6.3 | 497 | 204,189 | [Why Thousands of Cars Are Stored in the Desert](https://www.youtube.com/watch?v=4TU7_qclEk8) — 140,802 (13d old)<br>[What happens to abandoned cars at airports?](https://www.youtube.com/watch?v=NstKvR0c6-U) — 53,613 (4d old)<br>[What Happens to Cars That Dealerships Cannot Sell?](https://www.youtube.com/watch?v=v1oDBSxC9Fs) — 5,548 (12d old) |
@@ -172,34 +193,45 @@ New channels in the sample (first listed upload at most 92 days ago, all videos 
 | [Before Easy](https://www.youtube.com/channel/UCVp6d0gLUJ9xawYuTvIs9Hw) | industry_mining | 14-21 | 2026-10-22 | 17 | 5.7 | 241 | 192,996 | [What Winter Was Actually Like for Poor Families During the Great Depre](https://www.youtube.com/watch?v=FQDup9dYA1Q) — 127,000 (14d old)<br>[Before Food Stamps, How Did Families Survive the Great Depression?](https://www.youtube.com/watch?v=zO6i9T3fwyc) — 27,664 (8d old)<br>[Before Chainsaws, How Did Lumberjacks Survive the Winter?](https://www.youtube.com/watch?v=-9Rvh_NygWI) — 22,586 (12d old) |
 | [Frontier Heart Stories](https://www.youtube.com/channel/UC_EP3UcAa7tnJyZLCYIV1MQ) | old_west_frontier | 10 | 2026-08-09 | 3 | 2.0 | 571 | 183,762 | [No One Helped the Apache Girl… Until One Nameless Cowboy Walked Throug](https://www.youtube.com/watch?v=t1dPoWRqGlY) — 125,026 (10d old)<br>[The West Does Not Forgive Slow Men," Said the Stranger… 3 Gunmen Chall](https://www.youtube.com/watch?v=Mmpe80W9ke4) — 58,700 (2d old)<br>[How We Make Our Stories | Behind the Scenes at Frontier Heart Stories](https://www.youtube.com/watch?v=kDwt6xgapOE) — 36 (1d old) |
 | [Hello Michigan ](https://www.youtube.com/channel/UCnLNEWW7zb55-w4oHGpjI9Q) | nostalgia | 61-91 | 2026-09-13 | 25 | 1.9 | 2,240 | 540,550 | [These 12 New Michigan Laws Are Insane (In A GOOD Way)!](https://www.youtube.com/watch?v=7Msamhz5uD4) — 113,000 (30d old)<br>[10 Legendary Small-Town Michigan Eateries Worth Driving Hours For](https://www.youtube.com/watch?v=pxQSLYVJaHg) — 99,000 (30d old)<br>[Michigan's Winter Is About To Be VERY Different...](https://www.youtube.com/watch?v=zYo4usoNd1Q) — 72,592 (25d old) |
+| [Science Meets Sci-Fi Tyson](https://www.youtube.com/channel/UC4QN0R5ZSMBSLX9kxzkkE4w) | science | 30-61 | 2026-10-12 | 25 | 2.9 | 1,510 | 328,360 | [The Search for Extraterrestrial Life and Space Exploration with Bill N](https://www.youtube.com/watch?v=d1OdHb6mM2A) — 104,000 (30d old)<br>[Why Physics and Math Still Struggle to Explain Human Consciousness ft.](https://www.youtube.com/watch?v=X0GN2oa5O_U) — 26,000 (14d old)<br>[Parallel Universes, Antimatter Asymmetry, and Quantum Realities with  ](https://www.youtube.com/watch?v=IkmYZU664sU) — 22,000 (14d old) |
 | [Bygone America](https://www.youtube.com/channel/UC0U6xziAyGe7bn4U2Ka1oEw) | nostalgia | 28 | 2026-11-02 | 11 | 2.7 | 910 | 159,657 | [What Your Life Was Really Like If You Were Born in 1900](https://www.youtube.com/watch?v=B42LsBmGL1E) — 101,090 (9d old)<br>[Why 1920s American Homes Felt So Different from Modern Houses](https://www.youtube.com/watch?v=p9bm32trr-s) — 42,187 (4d old)<br>[How Native Americans Survived -40° Winters in Earth Lodges](https://www.youtube.com/watch?v=sPXY2jT3Zw4) — 6,236 (24d old) |
 | [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w) | aviation | 21-28 | 2026-11-12 | 20 | 5.0 | 1,230 | 309,301 | [The Arctic Airport That Rescues Stranded Jumbo Jets](https://www.youtube.com/watch?v=Uxv5uei6_6E) — 91,000 (14d old)<br>[Porter Spent 17 Years Flying Propellers. Then It Bought 75 Jets?](https://www.youtube.com/watch?v=0szIaccD1vs) — 51,701 (11d old)<br>[Air Canada's Longest Flight Is Ending. Here's Why?](https://www.youtube.com/watch?v=GvX6aZM6QV0) — 41,343 (12d old) |
 | [Newton wfk](https://www.youtube.com/channel/UCaXKqT7j4u91OoQoYzIsFQA) | industry_mining | 21 | 2026-10-02 | 11 | 3.6 | 683 | 108,616 | [A Scrap Dealer Bought 297 Steam Engines and Let 213 Escape: Barry, Wal](https://www.youtube.com/watch?v=COqQvP5VnK8) — 90,721 (18d old)<br>[This Is How the Welsh Valleys Lived: 100 Years of Coal | Full Document](https://www.youtube.com/watch?v=8tEZhIMxTXk) — 4,722 (12d old)<br>[The Biggest Coal Port on Earth Was Built Over a Penny: Barry](https://www.youtube.com/watch?v=cnBjaDW_8ic) — 3,997 (21d old) |
+| [Simply Physics](https://www.youtube.com/channel/UCpCTGqvVqUtYuMz6Kiadfaw) | science | 30-61 | 2026-05-22 | 23 | 2.6 | 1,650 | 270,967 | [What Is Energy Made Of According to Quantum Physics?](https://www.youtube.com/watch?v=38ucGIg4f2w) — 87,287 (17d old)<br>[What Happens in the Gap When an Electron Jumps?](https://www.youtube.com/watch?v=3jJQPM2qpCE) — 47,819 (20d old)<br>[Why Does Gravity Travel at the Speed of Light?](https://www.youtube.com/watch?v=9411hWmo35A) — 29,849 (4d old) |
+| [The Keeper's Logbook](https://www.youtube.com/channel/UCky7jE2swZmwTE-YKBIVVeQ) | great_lakes | 30-61 | 2026-08-23 | 20 | 2.3 | 545 | 171,490 | [The Edmund Fitzgerald: From the First Rivet to the Bell](https://www.youtube.com/watch?v=XjRLWVFQX2A) — 85,430 (24d old)<br>[The William Clay Ford: Searching for the Edmund Fitzgerald](https://www.youtube.com/watch?v=iFGyTgpCT64) — 36,000 (21d old)<br>[The Arthur M. Anderson: The Ship That Went Back Out](https://www.youtube.com/watch?v=tO9mBgkJDrQ) — 20,000 (28d old) |
 | [Forgotten Valor](https://www.youtube.com/channel/UCOt4zLyfqEN2-e8e6xp1N6w) | military_history | 50-61 | 2026-10-06 | 16 | 1.8 | 1,160 | 145,007 | [American Revolution: The Battle of Kings Mountain, 1780](https://www.youtube.com/watch?v=_2LgU06saUU) — 82,391 (31d old)<br>[American Revolution: Turning the Tide at Guilford Court House, 1781](https://www.youtube.com/watch?v=NFbT-QArJBY) — 39,033 (39d old)<br>[American Revolution: The Siege of Yorktown, 1781](https://www.youtube.com/watch?v=S7M4K8DwkjE) — 8,713 (29d old) |
 | [The Sterling Archive](https://www.youtube.com/channel/UCyX6ev3e3JFuZg1NEad8iPg) | aviation | 11 | 2013-10-01 (restarted) | 11 | 6.7 | 2,260 | 296,127 | [The ENTIRE History of the CIA - Full Documentary (Real Archive Film)](https://www.youtube.com/watch?v=xQ0Rt414694) — 79,101 (5d old)<br>[The ENTIRE History of the Mossad - Full Documentary](https://www.youtube.com/watch?v=67xUyA7MAX8) — 61,960 (6d old)<br>[The ENTIRE History of MI6 - Full Documentary (Real Archive Film)](https://www.youtube.com/watch?v=F6s73ECfrYA) — 34,952 (7d old) |
 | [Frontier Chronicles](https://www.youtube.com/channel/UCSJ-IgzUwrksXK4EvJ2pwMA) | farming_rural | 30-61 | 2026-10-10 | 26 | 3.0 | 255 | 100,199 | [What Did A Frontier Fort Do When There Was No Attack?](https://www.youtube.com/watch?v=2ZGnhMkbDQ4) — 75,000 (30d old)<br>[What Happened To A Soldier Who Deserted The Fort?](https://www.youtube.com/watch?v=oATsNnCvh2E) — 13,000 (30d old)<br>[What Happened On A Trooper's First Day In The Cavalry?](https://www.youtube.com/watch?v=H4R-T96td0U) — 2,400 (30d old) |
 | [Way Back Then Stories](https://www.youtube.com/channel/UCS9ElKZgbCIP1_XNJnYMUKg) | nostalgia | 12 | 2016-09-11 (restarted) | 12 | 7.1 | 616 | 286,851 | [18 More Forgotten Scottish Shops We Still Miss](https://www.youtube.com/watch?v=cKFqlacZnAk) — 74,217 (5d old)<br>[18 Cheap Dinners Scottish Mums Made After Work in the 1970s](https://www.youtube.com/watch?v=hWrj3jg3jS8) — 44,154 (4d old)<br>[12 Forgotten Scottish Snacks Only 70s and 80s Kids Remember](https://www.youtube.com/watch?v=UXZc9U4COyU) — 40,954 (9d old) |
+| [The Last Flag](https://www.youtube.com/channel/UCb1EgsmItUiyOry2wrk_wcQ) | business_history | 16 | 2026-11-13 | 12 | 5.2 | 348 | 104,089 | [The ENTIRE History Of Ireland's Black And Tans In 18 Minutes](https://www.youtube.com/watch?v=QaNonK3X3u8) — 74,010 (15d old)<br>[The ENTIRE History of Ireland's Penal Laws In 20 Minutes](https://www.youtube.com/watch?v=M539nw1xMf4) — 14,426 (10d old)<br>[101 Dark Facts About IRELAND Under British Rule](https://www.youtube.com/watch?v=8N_tlyUApK4) — 5,837 (2d old) |
+| [Indiana Revealed](https://www.youtube.com/channel/UCWCFYuknppw8EAp_gUAg8PQ) | nostalgia | 41-61 | 2026-10-09 | 19 | 2.2 | 1,270 | 248,711 | [Indiana's Most Redneck Towns (Yes, They Exist)](https://www.youtube.com/watch?v=063qPq1KrQQ) — 73,647 (30d old)<br>[13 Forbidden Places in Indiana You're Not Allowed To Visit](https://www.youtube.com/watch?v=9LWqO4MshtI) — 52,947 (12d old)<br>[13 Weirdest and Most Isolated Towns in Indiana](https://www.youtube.com/watch?v=mNk29aGqTqE) — 31,054 (27d old) |
 | [The Food Globe](https://www.youtube.com/channel/UCevRCvPv4MN0T8wO7vJr43Q) | food_history | 42 | 2026-10-08 | 11 | 1.8 | 489 | 211,531 | [Inside Japan’s Incredible Food Culture | Street Food, Traditions & Fla](https://www.youtube.com/watch?v=PBMDYaTQdck) — 71,403 (22d old)<br>[Inside Peru’s Incredible Food Culture | Street Food, Traditions & Flav](https://www.youtube.com/watch?v=uJeFhmLjeoE) — 65,941 (29d old)<br>[How People Really Eat in Sweden | Incredible Food Culture You Never Kn](https://www.youtube.com/watch?v=i5qCWPLinAc) — 50,278 (4d old) |
 | [WW2 Lost Chronicles](https://www.youtube.com/channel/UCXkWqjbJG4SHWzUwcC_Jcgg) | maritime | 16 | 2026-11-14 | 11 | 4.9 | 1,060 | 210,921 | [A German POW Expected to Dig His Own Grave. What Happened Next Will Sh](https://www.youtube.com/watch?v=JQHGAQ1jarA) — 69,522 (3d old)<br>[What D-Day Pilots Actually Saw and Why It Saved the Invasion | Real Gu](https://www.youtube.com/watch?v=VvYwUwgc7qg) — 47,087 (8d old)<br>[Herta Oberheuser walked free, until her victims found her | Full Docum](https://www.youtube.com/watch?v=R6F8q4gu0DY) — 24,769 (9d old) |
 | [Build History](https://www.youtube.com/channel/UCpEZ8wgBHKd5uPbccFjlMRg) | industry_mining | 10 | 2015-10-05 (restarted) | 9 | 6.1 | 66 | 71,809 | [America’s First New Aluminum Smelter in 45 Years Has One Huge Problem](https://www.youtube.com/watch?v=QQNBJYkSzO0) — 67,335 (4d old)<br>[America’s Biggest Steel Mill Plan Has One Huge Problem](https://www.youtube.com/watch?v=rtra9zHGrdI) — 4,072 (2d old)<br>[America Shut Down This Aluminum Smelter — Now AI Wants the Site](https://www.youtube.com/watch?v=MgLbt434N7U) — 226 (1d old) |
+| [physics21](https://www.youtube.com/channel/UCNG56f-Xcglx2aTKfcOrQqw) | science | 30-61 | 2026-10-28 | 24 | 2.8 | 774 | 186,926 | [What is the source of the speed of light (incredible)](https://www.youtube.com/watch?v=4xc3kLvGsqs) — 66,000 (30d old)<br>[Why Doesn't Light Escape Gravity If It Has No Mass.Einstein's Theory o](https://www.youtube.com/watch?v=iy_XcaqBKjg) — 50,000 (30d old)<br>[Why Does the Universe Have a Speed Limit at All](https://www.youtube.com/watch?v=7gG7fDtNtsA) — 22,289 (20d old) |
 | [The American Sidefile ](https://www.youtube.com/channel/UC8AUfpcF_qbhZov1Y3AfLfw) | railroads | 17 | 2026-03-28 | 12 | 4.8 | 310 | 107,266 | [The PRR S-2: The Steam Locomotive That Was Supposed to Change American](https://www.youtube.com/watch?v=n7TRA7cJ144) — 65,614 (16d old)<br>[H-24-66 Train Master: Fairbanks-Morse's Engineering Gamble That Failed](https://www.youtube.com/watch?v=DxYcg8dSu3E) — 10,275 (12d old)<br>[GE U25B: The Locomotive That Started a New Rivalry with ALCO in Americ](https://www.youtube.com/watch?v=5M_apZmGymU) — 6,802 (5d old) |
+| [Discovering Louisiana](https://www.youtube.com/channel/UCtBmLFOQBa6twq9HRTMXoBQ) | nostalgia | 45 | 2026-10-19 | 8 | 1.2 | 1,340 | 291,752 | [The Best Old School Meat Markets in Louisiana (#1 Isn’t Where You’d Ex](https://www.youtube.com/watch?v=wa1ZvEjEGeU) — 64,460 (12d old)<br>[10 Places In Louisiana The Mafia Used To Control](https://www.youtube.com/watch?v=1jByz1CloP4) — 58,065 (17d old)<br>[12 Louisiana Towns Millionaires Are Quietly Buying Up](https://www.youtube.com/watch?v=KyEVl0icaTQ) — 57,986 (21d old) |
 | [History Uncovered Docs](https://www.youtube.com/channel/UCRuuekKnvGSpbYWRu6oKpZg) | industry_mining | 30-61 | 2026-10-22 | 22 | 2.5 | 812 | 353,819 | [Opening the Copper Scroll: John Allegro's Forbidden Treasure Hunt](https://www.youtube.com/watch?v=W8y2tsz7oMA) — 62,036 (16d old)<br>[Montezuma’s Gold in Kanab: Freddy Crystal’s Cave and the Cursed Lake](https://www.youtube.com/watch?v=7v-wqREDWlc) — 61,522 (20d old)<br>[The Gold Buddha of Baguio: Roger Rojas vs Marcos and Yamashita's Gold](https://www.youtube.com/watch?v=T0DvOCwsjtM) — 61,016 (12d old) |
 | [Operators Standing By](https://www.youtube.com/channel/UCzXDiJRHKq3mVMObbx-2PVA) | business_history | 14 | 2026-11-18 | 7 | 3.6 | 325 | 163,755 | [The Rise and Ugly Fall of Ronco: Set It and Forget It… Then Bankrupt](https://www.youtube.com/watch?v=M2TfY_69mKU) — 60,908 (11d old)<br>[The Rise and Ugly Fall of Billy Mays: What the Autopsy Found](https://www.youtube.com/watch?v=UPoFpvUJq2E) — 42,547 (5d old)<br>[The Rise and Ugly Fall of Bowflex: How It Went From Every Garage to Ba](https://www.youtube.com/watch?v=tiiTpLH0hzA) — 27,388 (8d old) |
+| [The Hidden Outpost](https://www.youtube.com/channel/UCAGwf4anPvjIKPXNj6Rs7AQ) | great_lakes | 24 | 2026-08-15 | 8 | 2.4 | 69 | 61,873 | [West Michigan Is Hiding 21 Things Nobody Talks About](https://www.youtube.com/watch?v=qm82XREbIe4) — 60,735 (24d old)<br>[Northern Michigan Is Hiding 21 Things Nobody Talks About](https://www.youtube.com/watch?v=XM4MTXfbFnU) — 280 (3d old)<br>[Northwest Ohio Is Hiding 22 Things Nobody Talks About](https://www.youtube.com/watch?v=hpAqSLdlfEY) — 239 (17d old) |
 | [Beyond the Sand](https://www.youtube.com/channel/UCLd1UNt2nmtmsVIAXWHn7Uw) | old_west_frontier | 61-91 | 2026-09-24 | 30 | 2.3 | 87 | 77,239 | [What You Could Actually Buy in a Wild West General Store #frontierlife](https://www.youtube.com/watch?v=NOEftZyVb4w) — 59,000 (30d old)<br>[What Happened When a Cowboy Couldn't Pay His Debt at the General Store](https://www.youtube.com/watch?v=UFog5PEUCt8) — 2,007 (29d old)<br>[What You Could NOT Buy in a Wild West General Store #wildwest  #railro](https://www.youtube.com/watch?v=A9J_Ptg5_a4) — 1,959 (35d old) |
+| [Last Known Depth TV](https://www.youtube.com/channel/UCWrTgsjAZoCcwXWv9HtFtNg) | great_lakes | 13 | 2026-11-20 | 12 | 6.3 | 94 | 74,841 | [NOAA Found a Schooner Standing Upright After 129 Years. Masts Still Up](https://www.youtube.com/watch?v=I4GO6i60dxg) — 58,046 (6d old)<br>[Japan's Sub Sank It Off Washington in 1942. NOAA Found It.](https://www.youtube.com/watch?v=lUptSW5RiD0) — 8,430 (5d old)<br>[NOAA Scanned a Ship That Vanished With 9 Men in 1875. Her Wheat Is Sti](https://www.youtube.com/watch?v=yJzVt4jR7rE) — 7,189 (3d old) |
+| [The Lunch Pail Years](https://www.youtube.com/channel/UCFyEIw_XZ2m8Z-Qc4sRvcDw) | nostalgia | 30-61 | 2026-10-18 | 20 | 2.3 | 1,330 | 255,355 | [What Life on a 1960s US Air Force Base Was Really Like](https://www.youtube.com/watch?v=ay_DTX8jBXg) — 55,146 (20d old)<br>[20 Things Every 1960s Navy Boot Camp Had That Are Gone Forever](https://www.youtube.com/watch?v=I6Uo6R03l9k) — 45,064 (27d old)<br>[What Arriving in Vietnam in the 1960s Was Really Like](https://www.youtube.com/watch?v=ZkRyBZIqE0U) — 39,981 (23d old) |
 | [The Fifties](https://www.youtube.com/channel/UC25lMQKv6QgrKEAmhMbK0gQ) | aviation | 21-28 | 2026-11-09 | 21 | 5.2 | 466 | 75,235 | [Flying in the 1950s: The Dark Side of the Golden Age](https://www.youtube.com/watch?v=1mOxyzDE--g) — 55,000 (14d old)<br>[Let’s Buy a Brand New Car in 1957 ](https://www.youtube.com/watch?v=tzHXY0dp3GE) — 11,519 (7d old)<br>[The Golden Age of Flying: A Day in the Life of a 1950s Airline Pilot](https://www.youtube.com/watch?v=o8sv3qRPNOE) — 2,721 (1d old) |
 | [Orbit Archive](https://www.youtube.com/channel/UC4Cgru1kYd8dShi8wJHxP7g) | space | 37-61 | 2026-10-23 | 20 | 2.3 | 679 | 158,675 | [What Happened to Every Man Who Walked on the Moon | Real NASA Footage](https://www.youtube.com/watch?v=Dm18gE8whYM) — 52,734 (14d old)<br>[What Went Wrong on Every Apollo Mission | Real NASA Footage](https://www.youtube.com/watch?v=4t7uCV9V8_M) — 52,569 (30d old)<br>[What Went Wrong on Every Gemini Space Mission | Real NASA Footage](https://www.youtube.com/watch?v=zDl6tjDIAWk) — 21,703 (24d old) |
 | [Stone Wall Table](https://www.youtube.com/channel/UCAN7d63gXzGTyn4kg3HHK6A) | us_regions | 21-28 | 2026-11-10 | 24 | 6.0 | 421 | 190,485 | [10 Foods That Are Normal in New England But Nowhere Else (#1 Scares To](https://www.youtube.com/watch?v=1v_8r048_-M) — 51,909 (6d old)<br>[9 Best Old-School Clam Shacks in New England (#1 Isn't Where You'd Exp](https://www.youtube.com/watch?v=Mvdnpd67I8c) — 34,000 (14d old)<br>[12 Best Grinders in New England (#1 Isn't Where You'd Expect)](https://www.youtube.com/watch?v=BzI__WEtWcM) — 14,000 (14d old) |
 
 ### Direct test of the 14-day target
 
-- Channels whose first upload was 14 days ago or less: 63. Median total views 155; with 40,000+ total views: 10 (16%); with 100,000+: 6; with 1,000+ subscribers: 3.
-- Channels whose first upload was 21 days ago or less: 112. Median total views 296; with 40,000+ total views: 17 (15%); with 100,000+: 13; with 1,000+ subscribers: 6.
-- Channels whose first upload was 31 days ago or less: 175. Median total views 401; with 40,000+ total views: 32 (18%); with 100,000+: 26; with 1,000+ subscribers: 17.
+- Channels whose first upload was 14 days ago or less: 92. Median total views 154; with 40,000+ total views: 12 (13%); with 100,000+: 6; with 1,000+ subscribers: 3.
+- Channels whose first upload was 21 days ago or less: 160. Median total views 282; with 40,000+ total views: 23 (14%); with 100,000+: 15; with 1,000+ subscribers: 8.
+- Channels whose first upload was 31 days ago or less: 241. Median total views 423; with 40,000+ total views: 40 (17%); with 100,000+: 29; with 1,000+ subscribers: 22.
 
 | Channel | Found under | First upload (days ago) | Videos | Subscribers | Total visible views |
 |---|---|---|---|---|---|
 | [Ethan Cowboy History](https://www.youtube.com/channel/UCkI-YlyqLjBSRi80xnMEyvw) | farming_rural | 13 | 4 | 5,800 | 2,576,067 |
 | [Battle Calendar](https://www.youtube.com/channel/UCJvS3kGOHsyej5OP9qunupg) | military_history | 16 | 5 | 2,160 | 911,557 |
+| [Ember History](https://www.youtube.com/channel/UCqYisXeiTkfOi-hlYnMH65A) | military_history | 21 | 7 | 1,960 | 478,869 |
 | [The Sterling Archive](https://www.youtube.com/channel/UCyX6ev3e3JFuZg1NEad8iPg) | aviation | 11 | 11 | 2,260 | 296,127 |
 | [Way Back Then Stories](https://www.youtube.com/channel/UCS9ElKZgbCIP1_XNJnYMUKg) | nostalgia | 12 | 12 | 616 | 286,851 |
 | [The Final Clue](https://www.youtube.com/channel/UChqGoT4La7epVvLUsB1QHXQ) | true_crime | 21 | 16 | 1,170 | 265,380 |
@@ -211,9 +243,14 @@ New channels in the sample (first listed upload at most 92 days ago, all videos 
 | [Operators Standing By](https://www.youtube.com/channel/UCzXDiJRHKq3mVMObbx-2PVA) | business_history | 14 | 7 | 325 | 163,755 |
 | [Canada’s Lost West](https://www.youtube.com/channel/UCnkNPOoAPdI4wItA82VLOlA) | industry_mining | 19 | 13 | 306 | 111,310 |
 | [The American Sidefile ](https://www.youtube.com/channel/UC8AUfpcF_qbhZov1Y3AfLfw) | railroads | 17 | 12 | 310 | 107,266 |
+| [The Last Flag](https://www.youtube.com/channel/UCb1EgsmItUiyOry2wrk_wcQ) | business_history | 16 | 12 | 348 | 104,089 |
+| [End of Track](https://www.youtube.com/channel/UChbbtR8qbgh_N54EyNnOJFg) | railroads | 16 | 10 | 378 | 87,235 |
+| [Last Known Depth TV](https://www.youtube.com/channel/UCWrTgsjAZoCcwXWv9HtFtNg) | great_lakes | 13 | 12 | 94 | 74,841 |
 | [Build History](https://www.youtube.com/channel/UCpEZ8wgBHKd5uPbccFjlMRg) | industry_mining | 10 | 9 | 66 | 71,809 |
 | [Mundo nas entrelinhas](https://www.youtube.com/channel/UCE0eP9AtrSyAp8f1laG-1Fw) | space | 4 | 3 | 767 | 66,180 |
 | [Emberwood History](https://www.youtube.com/channel/UCPGz2i30XkQ-MfkNDv9leYw) | roads_infrastructure | 5 | 6 | 87 | 65,264 |
+| [Forgotten New York](https://www.youtube.com/channel/UC7g1LO3jvfdCgcZ66WHOOCQ) | business_history | 21 | 16 | 464 | 61,691 |
+| [Britain Explains](https://www.youtube.com/channel/UCR9ITgC952nnV3Pf5HMYa4A) | railroads | 9 | 4 | 625 | 48,281 |
 | [The Oak Expedition](https://www.youtube.com/channel/UCXPQfdt7l_9Bo5yNNx71ksQ) | old_west_frontier | 13 | 12 | 196 | 46,163 |
 | [Kleos History Documentaries](https://www.youtube.com/channel/UC_ydqY3aDVDDgDqBTXmvX5w) | old_west_frontier | 21 | 25 | 398 | 35,296 |
 | [Rust & Rails](https://www.youtube.com/channel/UCdYXSHTMHWbGHZTAxfFaeQg) | railroads | 14 | 15 | 70 | 29,929 |
@@ -221,23 +258,17 @@ New channels in the sample (first listed upload at most 92 days ago, all videos 
 | [Britain’s Lost Railways](https://www.youtube.com/channel/UCjtvTYrnIikANZN5zcTijvw) | railroads | 3 | 2 | 120 | 18,992 |
 | [Edward Thompson](https://www.youtube.com/channel/UCQ1KdL7H-Zv6Fh43KxPHjYw) | old_trades_machines | 10 | 11 | 74 | 18,796 |
 | [Historic Machinery](https://www.youtube.com/channel/UClUdMN6RdbUXKpAreWOSrCw) | canals_rivers | 21 | 21 | 140 | 17,769 |
+| [HOW THE UNIVERSE WORKS N O W](https://www.youtube.com/channel/UCabMoWohn3yBJSLl5D_WzsA) | science | 21 | 17 | 387 | 17,217 |
+| [TheWorldExplained ](https://www.youtube.com/channel/UCHW-g7Iuq6vFL0tsp6b5PwA) | science | 18 | 12 | 230 | 4,068 |
 | [Woodland Iron](https://www.youtube.com/channel/UCwlmbtWW3cEKgrqG9jN8M-Q) | industry_mining | 15 | 7 | 7 | 3,128 |
+| [Back Roads with Walt](https://www.youtube.com/channel/UCnhY1U4toCcamgrCkVQq34w) | great_lakes | 21 | 15 | 10 | 2,783 |
 | [Old Ways Survival](https://www.youtube.com/channel/UC47fEf3I6ks5NVeI26ysQGw) | farming_rural | 20 | 11 | 7 | 2,110 |
+| [Open Studios Originals](https://www.youtube.com/channel/UCCGuQ-2aacZ1Oa-DOwWxsdA) | military_history | 9 | 5 | 2 | 1,930 |
+| [Apex Fallout](https://www.youtube.com/channel/UCJvuqGyESlZWCZKQ-9Ke-rA) | railroads | 10 | 7 | 5 | 1,713 |
 | [Vanished Kingdoms](https://www.youtube.com/channel/UCOT48_fpY8xXv5ppwkI5Q3w) | industry_mining | 13 | 19 | 2 | 1,513 |
+| [After the Ambition](https://www.youtube.com/channel/UCuzB0RzdlCJ2KkhGIBlOMgw) | great_lakes | 14 | 14 | 6 | 1,353 |
 | [Last Postmark](https://www.youtube.com/channel/UCIByCNb2XmNzATBxMEepl3A) | us_places_towns | 14 | 6 | 9 | 1,280 |
-| [How It Was Built](https://www.youtube.com/channel/UCtJQy19_pFBO7WH08988i3w) | engineering | 21 | 5 | 18 | 1,256 |
-| [Time Holds Everything](https://www.youtube.com/channel/UCqXnQYXEsJzzJj_FV04RnNg) | cities_architecture | 13 | 6 | 6 | 1,229 |
-| [Pascal Knows Why](https://www.youtube.com/channel/UCcJZyK1dMrAj4UIq0So8gQg) | geography | 21 | 10 | 1 | 976 |
-| [Built To Break](https://www.youtube.com/channel/UCrBO55TgeXfDChDbicKu1dw) | roads_infrastructure | 11 | 12 | 95 | 938 |
-| [The last Century](https://www.youtube.com/channel/UCctP8H4Qxm0CKqoDjJ827Zg) | canada_uk_aus | 7 | 8 | 15 | 922 |
-| [History & Mystery](https://www.youtube.com/channel/UCrd8jK3JWSBYXxGPc3Lsuig) | roads_infrastructure | 21 | 11 | 35 | 904 |
-| [The Brutal Past](https://www.youtube.com/channel/UCxrxbkmo9zNl1svPM4rw-lw) | food_history | 7 | 4 | 3 | 886 |
-| [The Failure Ledger](https://www.youtube.com/channel/UCiAYvF-ZWmWvapuT8VcO6rQ) | disasters | 12 | 12 | 15 | 866 |
-| [Histivo](https://www.youtube.com/channel/UCWLUNJjQR94ojNQY9MEq7dg) | canada_uk_aus | 21 | 24 | 2 | 859 |
-| [TerraVeya](https://www.youtube.com/channel/UCNUmjvit1mDWbB8Ki_ax0Xw) | geography | 13 | 11 | 1 | 752 |
-| [TerraScan](https://www.youtube.com/channel/UCIQsBLc9FvNoZTn0d6ZOukg) | geography | 20 | 5 | 5 | 698 |
-| [Ancient Reckoning](https://www.youtube.com/channel/UCEonouFIQJS8MKG8hCjsslw) | us_places_towns | 21 | 10 | 6 | 644 |
-| [ODDLY YOU](https://www.youtube.com/channel/UC0OQhiGS0kPYGtoJtu84C6g) | farming_rural | 21 | 13 | 62 | 595 |
+| [Talkin' Trucks](https://www.youtube.com/channel/UCOIJR2nFJ3w9O0lHaD6dgIQ) | business_history | 15 | 3 | 2 | 1,280 |
 
 ## Step 5. Subscribers per 100 views
 
@@ -271,9 +302,9 @@ Only channels whose whole long-form catalogue is visible (so visible views are c
 | roads_infrastructure | 5 | 0.29 | 0.17-1.08 | 0.29 | 5, 0.29 |
 | geography | 7 | 0.23 | 0.18-0.48 | 0.47 | 5, 0.23 |
 | us_places_towns | 3 | 0.21 | 0.14-0.30 | 0.29 | 1, 0.21 |
-| **All** | 171 | 0.45 | | | |
+| **All** | 227 | 0.47 | | | |
 
-New channels only (n=114): median 0.41 subscribers per 100 views, middle half 0.24-0.58.
+New channels only (n=149): median 0.42 subscribers per 100 views, middle half 0.24-0.60.
 
 ## Step 6. How crowded each lane is right now
 
@@ -352,246 +383,44 @@ New channel = first listed upload at most 92 days ago, 30 or fewer videos, all v
 | ai_tools | 1 | 0 | 1 | 0 | 0% | 100% |
 | **All** | 177 | 43 | 127 | 7 | 24% | 72% |
 
+**The seven deepened lanes, rounds 1 and 2 together**
+
+| Niche | New channels | With a hit | Struggling | In between | Hit share | Struggling share |
+|---|---|---|---|---|---|---|
+| nostalgia | 33 | 12 | 21 | 0 | 36% | 64% |
+| science | 20 | 7 | 13 | 0 | 35% | 65% |
+| military_history | 27 | 8 | 18 | 1 | 30% | 67% |
+| railroads | 36 | 10 | 19 | 7 | 28% | 53% |
+| business_history | 30 | 8 | 22 | 0 | 27% | 73% |
+| great_lakes | 29 | 7 | 22 | 0 | 24% | 76% |
+| everyday_life | 23 | 2 | 21 | 0 | 9% | 91% |
+| **All** | 198 | 54 | 136 | 8 | 27% | 69% |
+
 ## Step 7. What titles win
 
-4,651 titles from 235 small channels (under 20,000 subscribers, 5+ long videos) in: ai_tools, archaeology, aviation, business_history, canada_uk_aus, canals_rivers, cars_trucks, cities_architecture, disasters, energy_power, engineering, farming_rural, finance, food_history, geography, great_lakes, history_general, industry_mining, maritime, military_history, nature_weather, nostalgia, old_trades_machines, old_west_frontier, railroads, roads_infrastructure, science, sleep_history, space, true_crime, us_places_towns, us_regions. Breakout = at least 3x the channel's own median. Baseline breakout rate: 20.1% (933 of 4651).
+4,403 titles from 224 small channels (under 20,000 subscribers, 5+ long videos) in: great_lakes, railroads, nostalgia, military_history, science, industry_mining, business_history, everyday_life, old_trades_machines, roads_infrastructure, canals_rivers, geography, us_regions, aviation. Breakout = at least 3x the channel's own median. Baseline breakout rate: 19.6% (865 of 4403).
 
 | Title feature | Titles with it | Breakouts | Breakout rate | vs baseline | 95% interval |
 |---|---|---|---|---|---|
-| America / American / US | 624 | 141 | 22.6% | 1.13x | 19-26% |
-| hype words | 218 | 49 | 22.5% | 1.12x | 17-28% |
-| starts with Why | 375 | 84 | 22.4% | 1.12x | 18-27% |
-| number in title | 2035 | 424 | 20.8% | 1.04x | 19-23% |
-| most/biggest/last/first/only | 502 | 104 | 20.7% | 1.03x | 17-24% |
-| forgotten / lost / abandoned / vanished | 418 | 85 | 20.3% | 1.01x | 17-24% |
-| length under 50 characters | 856 | 174 | 20.3% | 1.01x | 18-23% |
-| length over 90 | 463 | 93 | 20.1% | 1.00x | 17-24% |
-| never / nobody / no one | 290 | 58 | 20.0% | 1.00x | 16-25% |
-| length 50 to 90 | 3332 | 666 | 20.0% | 1.00x | 19-21% |
-| two sentences | 1907 | 370 | 19.4% | 0.97x | 18-21% |
-| still | 89 | 17 | 19.1% | 0.95x | 12-28% |
-| hiding / nobody talks about | 139 | 26 | 18.7% | 0.93x | 13-26% |
-| has a year (1500-2029) | 628 | 115 | 18.3% | 0.91x | 15-22% |
-| question mark | 467 | 81 | 17.3% | 0.86x | 14-21% |
-| danger words | 232 | 37 | 15.9% | 0.80x | 12-21% |
-| starts with How | 237 | 32 | 13.5% | 0.67x | 10-18% |
+| still | 105 | 25 | 23.8% | 1.21x | 17-33% |
+| hiding / nobody talks about | 109 | 24 | 22.0% | 1.12x | 15-31% |
+| starts with Why | 464 | 102 | 22.0% | 1.12x | 18-26% |
+| forgotten / lost / abandoned / vanished | 403 | 86 | 21.3% | 1.09x | 18-26% |
+| hype words | 80 | 17 | 21.2% | 1.08x | 14-31% |
+| danger words | 189 | 40 | 21.2% | 1.08x | 16-28% |
+| has a year (1500-2029) | 884 | 184 | 20.8% | 1.06x | 18-24% |
+| number in title | 1940 | 399 | 20.6% | 1.05x | 19-22% |
+| length 50 to 90 | 3228 | 651 | 20.2% | 1.03x | 19-22% |
+| America / American / US | 675 | 136 | 20.1% | 1.03x | 17-23% |
+| most/biggest/last/first/only | 373 | 73 | 19.6% | 1.00x | 16-24% |
+| length under 50 characters | 791 | 149 | 18.8% | 0.96x | 16-22% |
+| never / nobody / no one | 301 | 55 | 18.3% | 0.93x | 14-23% |
+| two sentences | 1784 | 313 | 17.5% | 0.89x | 16-19% |
+| length over 90 | 384 | 65 | 16.9% | 0.86x | 14-21% |
+| starts with How | 274 | 44 | 16.1% | 0.82x | 12-21% |
+| question mark | 498 | 78 | 15.7% | 0.80x | 13-19% |
 
 ### Biggest breakouts on small channels, by niche (word for word)
-
-**ai_tools**
-
-- [Finally! China Just Dropped FREE AI Video Tools to Challenge Higgsfield!](https://www.youtube.com/watch?v=2RJsuf1Y1Cw) — 89,561 views, 9x median, [Becky the Ai Girl](https://www.youtube.com/channel/UCUdNGNsg5Th_U3q1TS35VSw)
-- [FINALLY! China Just Dropped 3 FREE AI Video Generators (No Sign-Up, 100% FREE)](https://www.youtube.com/watch?v=dqqmn5zew54) — 48,000 views, 5x median, [Becky the Ai Girl](https://www.youtube.com/channel/UCUdNGNsg5Th_U3q1TS35VSw)
-- [Stop Paying for Higgsfield! China Just Dropped 3 FREE AI Video Generators (No Sign-Up, Unlimited)](https://www.youtube.com/watch?v=H2lBtBGi6Sk) — 38,960 views, 4x median, [Becky the Ai Girl](https://www.youtube.com/channel/UCUdNGNsg5Th_U3q1TS35VSw)
-- [Stop Paying for AI Videos! 4 FREE Tools for Unlimited Images & Videos (No Sign-Up, Open Source)](https://www.youtube.com/watch?v=I7l2HkInBaE) — 29,000 views, 3x median, [Becky the Ai Girl](https://www.youtube.com/channel/UCUdNGNsg5Th_U3q1TS35VSw)
-
-**archaeology**
-
-- [19,000-Year-Old Discovery in Pennsylvania Rewrites American History](https://www.youtube.com/watch?v=mbXcNTdFbNE) — 579,613 views, 166x median, [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA)
-- [Scientists Can't Explain Why These 12 Animals Were FLASH FROZEN](https://www.youtube.com/watch?v=3_WNHFNWUCU) — 415,000 views, 46x median, [Oddly Explained](https://www.youtube.com/channel/UC1L2LpVK1Y6WYp-QBWEZtFA)
-- [Scientists Can't Explain Why These 12 Ancient Ruins Are MELTED](https://www.youtube.com/watch?v=vF0RG9E5Lfk) — 228,000 views, 25x median, [Oddly Explained](https://www.youtube.com/channel/UC1L2LpVK1Y6WYp-QBWEZtFA)
-- [24,000-Year-Old Discovery in the Yukon Rewrites American History](https://www.youtube.com/watch?v=udbanBKEcY0) — 140,146 views, 40x median, [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA)
-- [Archeologists Found Something in Kansas That Has No Modern Equivalent](https://www.youtube.com/watch?v=wKwRQcvfENY) — 122,549 views, 35x median, [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA)
-- [10 Ancient Artifacts Museums Refuse To Display (Too Dangerous)](https://www.youtube.com/watch?v=T1diD2vJ8oY) — 112,000 views, 12x median, [Oddly Explained](https://www.youtube.com/channel/UC1L2LpVK1Y6WYp-QBWEZtFA)
-- [An Ancient Discovery in Maine Is Leaving Experts Without Explanation](https://www.youtube.com/watch?v=GVxY4TbL56U) — 98,095 views, 28x median, [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA)
-- [14,500-Year-Old Discovery in Florida Rewrites American History](https://www.youtube.com/watch?v=MqNfTpRO4GM) — 76,908 views, 22x median, [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA)
-- [Scientists Discovered Something in Montana That Doesn't Fit Any Historical Record](https://www.youtube.com/watch?v=USuxuSk2KtU) — 74,594 views, 21x median, [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA)
-- [The Falling Sky: 12 Ancient Texts That Speak of a Forgotten Cataclysm](https://www.youtube.com/watch?v=sn2DGOBiRTA) — 56,242 views, 6x median, [Oddly Explained](https://www.youtube.com/channel/UC1L2LpVK1Y6WYp-QBWEZtFA)
-- [13 Physical Scars That Prove The Earth Was Violently Flooded](https://www.youtube.com/watch?v=KiF9EKBOxLI) — 52,486 views, 6x median, [Oddly Explained](https://www.youtube.com/channel/UC1L2LpVK1Y6WYp-QBWEZtFA)
-- [Scientists Discovered Something in Alaska That Doesn't Fit Any Historical Record](https://www.youtube.com/watch?v=BHGpf5DQFMc) — 42,888 views, 12x median, [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA)
-- [Why Can't Modern Engineers Lift These 12 Ancient Megaliths?](https://www.youtube.com/watch?v=TrUAyIOHjN4) — 33,000 views, 4x median, [Oddly Explained](https://www.youtube.com/channel/UC1L2LpVK1Y6WYp-QBWEZtFA)
-- [This Ancient Discovery in Texas Is Leaving Archaeologists Baffled](https://www.youtube.com/watch?v=nrhLoV_YSDc) — 30,524 views, 9x median, [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA)
-- [Why Do These 12 Maps Show Antarctica Without Ice? (Impossible Evidence)](https://www.youtube.com/watch?v=JKENTWBiZkk) — 28,000 views, 3x median, [Oddly Explained](https://www.youtube.com/channel/UC1L2LpVK1Y6WYp-QBWEZtFA)
-
-**aviation**
-
-- [The Arctic Airport That Rescues Stranded Jumbo Jets](https://www.youtube.com/watch?v=Uxv5uei6_6E) — 91,000 views, 17x median, [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w)
-- [Porter Spent 17 Years Flying Propellers. Then It Bought 75 Jets?](https://www.youtube.com/watch?v=0szIaccD1vs) — 51,701 views, 10x median, [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w)
-- [Air Canada's Longest Flight Is Ending. Here's Why?](https://www.youtube.com/watch?v=GvX6aZM6QV0) — 41,343 views, 8x median, [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w)
-- [The Biggest Airport on Earth That Canada Abandoned](https://www.youtube.com/watch?v=jN0aE6KMG2w) — 41,000 views, 8x median, [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w)
-- [Why Budget Airlines Keep Crashing and Burning in Canada?](https://www.youtube.com/watch?v=4f52Bi3azwQ) — 21,491 views, 4x median, [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w)
-
-**business_history**
-
-- [The ENTIRE History of NETFLIX Explained in 14 Minutes || Brand Anatomy ](https://www.youtube.com/watch?v=b30QO5-_Esw) — 342,389 views, 59x median, [Brand Anatomy ](https://www.youtube.com/channel/UCmlWDbajWnuftsAGNm4IEng)
-- [How an 18-Second Zoo Video Built a Billion-Dollar Empire || Explained in 12 Minutes ](https://www.youtube.com/watch?v=On-vjuxoYZM) — 20,330 views, 4x median, [Brand Anatomy ](https://www.youtube.com/channel/UCmlWDbajWnuftsAGNm4IEng)
-- [Richest person in the world history (Elon musk isn’t #1)](https://www.youtube.com/watch?v=3gsZleh-4Y8) — 1,746 views, 4x median, [MAGNITUDE](https://www.youtube.com/channel/UCdUBdIdcCoe1stxK2ZZu9aw)
-- [He Built a $2 Billion Home — His Reason Will  Shock You](https://www.youtube.com/watch?v=i2hGdEZ8gJo) — 1,432 views, 3x median, [MAGNITUDE](https://www.youtube.com/channel/UCdUBdIdcCoe1stxK2ZZu9aw)
-- [What Happened to Sears? The Rise and Fall of America's Everything Store](https://www.youtube.com/watch?v=TqWJcgwBXZM) — 43 views, 5x median, [Empire to Zero Files](https://www.youtube.com/channel/UCEp5AYeQj440D6Elt70rQPQ)
-- [What Happened to Circuit City? (Documentary) The Store That Fired Its Best Workers](https://www.youtube.com/watch?v=BP7w_qmoF3I) — 42 views, 5x median, [Empire to Zero Files](https://www.youtube.com/channel/UCEp5AYeQj440D6Elt70rQPQ)
-
-**canada_uk_aus**
-
-- [History of England | How did a small nation rule the world?](https://www.youtube.com/watch?v=WJXfer1Hkk4) — 387,213 views, 6x median, [History Stories by Gajini Bhargav](https://www.youtube.com/channel/UC-URfiHRln7FzJlzyJy52Bg)
-- [15 of the UK's Most Avoided Council Estates (Locals Warn You Not to Walk Through)](https://www.youtube.com/watch?v=x_CqTBHeuZA) — 72,000 views, 55x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [11 Tunnels Beneath Britain (Still Unexplained)](https://www.youtube.com/watch?v=AIk-dxRsn3Y) — 43,000 views, 33x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [Could You Live in Britain's Cheapest Town? 10 Places to Check Out](https://www.youtube.com/watch?v=DxLMjSSObNU) — 38,000 views, 29x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [10 British Graves That Were Locked Shut (The Reason Will Disturb You)](https://www.youtube.com/watch?v=DELQFTEKfSU) — 11,000 views, 8x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [10 British Towns Everyone Is Leaving In 2026 — Why?](https://www.youtube.com/watch?v=U_8Yu3BaTCQ) — 8,173 views, 6x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [I Took the Missus to Pudding Lane | The Great Fire of London Explained](https://www.youtube.com/watch?v=fCADqkVfixg) — 7,300 views, 4x median, [The History Husband](https://www.youtube.com/channel/UCS8WEIBTlxhjYN5m_x-4sBg)
-- [10 UK Towns So Cheap It Feels Like a Scam](https://www.youtube.com/watch?v=GrMHb3f5TzE) — 5,732 views, 4x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [10 UK Railway Stations Where Staff Refused to Work Alone](https://www.youtube.com/watch?v=JPKQ-8_dVzU) — 5,200 views, 4x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [10 Of Britain's Most Forbidden Places - What Are They Hiding?](https://www.youtube.com/watch?v=VjfQs6g-QuY) — 5,138 views, 4x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [10 Abandoned UK Seaside Towns The Postcard Didn't Show](https://www.youtube.com/watch?v=BVsNVfg-eGM) — 4,300 views, 3x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [10 Worst UK Towns - The Data Doesn't Lie](https://www.youtube.com/watch?v=7xpy_pnzHjs) — 4,100 views, 3x median, [Curious Britain](https://www.youtube.com/channel/UCV2OhUlOMRRS5LHzD0XjM2A)
-- [Shropshire’s 5 Lost Medieval Castles documentary 4k world](https://www.youtube.com/watch?v=SzO-uj2BKbE) — 1,174 views, 10x median, [suresh prabakaran](https://www.youtube.com/channel/UC0pS_FuAKd1-BShQAX25a8g)
-- [London's Lost Cathedral: Old St Paul's Before the Fire](https://www.youtube.com/watch?v=Ab7vr_Nl2c0) — 228 views, 18x median, [Rewound History](https://www.youtube.com/channel/UCV2dG8aMwWan5rNIr9E6WMQ)
-- [How a Medieval Manuscript Was Made — In Gold Leaf and Ink](https://www.youtube.com/watch?v=dPhBdRy0zyY) — 177 views, 14x median, [Rewound History](https://www.youtube.com/channel/UCV2dG8aMwWan5rNIr9E6WMQ)
-
-**canals_rivers**
-
-- [The Hudson River Is Not What You Think](https://www.youtube.com/watch?v=Lu3DxVWGW7w) — 303,247 views, 13x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [We Drained the Mississippi River. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=hil1ohlY15U) — 213,761 views, 13x median, [Redline Geography](https://www.youtube.com/channel/UCKoL3B2xbBnTTVR3OJFFhCg)
-- [We Drained the Gulf of Mexico. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=NApvYhfA9cQ) — 185,926 views, 11x median, [Redline Geography](https://www.youtube.com/channel/UCKoL3B2xbBnTTVR3OJFFhCg)
-- [Indiana is hiding something... you need to see this](https://www.youtube.com/watch?v=jd7EVnbhu1s) — 183,000 views, 8x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [The Illinois River Is Not What You Think](https://www.youtube.com/watch?v=iJWZeRWOuSw) — 182,174 views, 8x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [Minnesota River is Not What You Think](https://www.youtube.com/watch?v=HhWBKNcWCX0) — 168,000 views, 7x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [The Potomac Isn’t Really a River](https://www.youtube.com/watch?v=bTsu6YXIYT8) — 163,272 views, 7x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [The Wabash River Is Hiding Something… You Need to See This](https://www.youtube.com/watch?v=BTmMb037R6U) — 151,573 views, 7x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [Why the Columbia River Should Not Exist](https://www.youtube.com/watch?v=a0o8Lvx3HwY) — 136,000 views, 6x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [The Florida Keys Are Hiding Something… You Need to See This](https://www.youtube.com/watch?v=YPnpdBX3Bf8) — 110,989 views, 5x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [Columbia River Is Not What You Think](https://www.youtube.com/watch?v=gHLSAEYFnIY) — 103,844 views, 5x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [Why the Susquehanna River Should Not Exist](https://www.youtube.com/watch?v=XNNaQURxRUk) — 99,000 views, 4x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-- [We Drained Lake Pontchartrain. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=qOyzaAL9bZs) — 77,764 views, 5x median, [Redline Geography](https://www.youtube.com/channel/UCKoL3B2xbBnTTVR3OJFFhCg)
-- [We Drained Galveston Bay. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=yHnqIUkQnok) — 71,839 views, 4x median, [Redline Geography](https://www.youtube.com/channel/UCKoL3B2xbBnTTVR3OJFFhCg)
-- [Why Nebraska's Sandhills Aren't What You Think](https://www.youtube.com/watch?v=gvLHDsCUbkc) — 69,000 views, 3x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
-
-**cars_trucks**
-
-- [10 Biggest Pickup Trucks Ever Built](https://www.youtube.com/watch?v=xJ4co9oFv38) — 551,000 views, 116x median, [True Trucks](https://www.youtube.com/channel/UCsdSeyy-ofjbLF23BGg8fZQ)
-- [Germany's Craziest Delivery Van: The Tempo Story](https://www.youtube.com/watch?v=Bm97nQJsIrc) — 173,392 views, 7x median, [Space of car history](https://www.youtube.com/channel/UCh1aeeCrkxcWuweUSXvydwg)
-- [TATA 1210: How a Truck Without a Cab Carried India](https://www.youtube.com/watch?v=Vf2bP3eHc7Q) — 144,237 views, 6x median, [Space of car history](https://www.youtube.com/channel/UCh1aeeCrkxcWuweUSXvydwg)
-- [What Happened To The Muncie Four Speed? The Gearbox Behind America's Muscle Cars](https://www.youtube.com/watch?v=5ui1Gx6NO1g) — 140,172 views, 12x median, [Unseen History ](https://www.youtube.com/channel/UCJK8xQM3PJLAoIS1VYJSw0A)
-- [What Happened To The American Inline Six? The Engine That Powered Millions](https://www.youtube.com/watch?v=kUBCK6yg-sY) — 116,000 views, 10x median, [Unseen History ](https://www.youtube.com/channel/UCJK8xQM3PJLAoIS1VYJSw0A)
-- [What Happened to Ford's Twin I-Beam? The Front Suspension Under Millions of Pickups](https://www.youtube.com/watch?v=9GYFUK3cxNM) — 100,750 views, 8x median, [Unseen History ](https://www.youtube.com/channel/UCJK8xQM3PJLAoIS1VYJSw0A)
-- [Why Did This Finnish Truck Have No Rivals? The Secret of Sisu M-Series](https://www.youtube.com/watch?v=QFbvixesuP4) — 81,000 views, 3x median, [Space of car history](https://www.youtube.com/channel/UCh1aeeCrkxcWuweUSXvydwg)
-- [King of the Autobahn or an Italian Mistake? | The Story of the Iveco TurboStar](https://www.youtube.com/watch?v=5FkvlfQyRfo) — 79,000 views, 3x median, [Space of car history](https://www.youtube.com/channel/UCh1aeeCrkxcWuweUSXvydwg)
-- [Framo: The Wooden Trucks That Saved Germany’s Logistics](https://www.youtube.com/watch?v=Ze6JEFethSw) — 73,886 views, 3x median, [Space of car history](https://www.youtube.com/channel/UCh1aeeCrkxcWuweUSXvydwg)
-- [What Happened to Two-Speed Rear Axles? The Split Gear Trucks Shifted With a Button.](https://www.youtube.com/watch?v=FAk0QPc0T2s) — 69,317 views, 6x median, [Unseen History ](https://www.youtube.com/channel/UCJK8xQM3PJLAoIS1VYJSw0A)
-- [America Had No Car A/C In 1939 — So Packard Built It Instead](https://www.youtube.com/watch?v=07dZnC1HNFQ) — 65,000 views, 5x median, [Unseen History ](https://www.youtube.com/channel/UCJK8xQM3PJLAoIS1VYJSw0A)
-- [10 Most Iconic Cab Over Trucks of All Time](https://www.youtube.com/watch?v=xoMmBhvqqgQ) — 62,000 views, 13x median, [True Trucks](https://www.youtube.com/channel/UCsdSeyy-ofjbLF23BGg8fZQ)
-- [What Happened To Chain Drive Trucks? The Exposed Chains That Once Hauled America](https://www.youtube.com/watch?v=LOOvm2sZtxE) — 51,367 views, 4x median, [Unseen History ](https://www.youtube.com/channel/UCJK8xQM3PJLAoIS1VYJSw0A)
-- [The Piper Aircraft Factory: How Corporate Greed Destroyed and Sold America's WWII Plane to Brunei](https://www.youtube.com/watch?v=IxE9ciTE-5U) — 50,000 views, 4x median, [Unseen History ](https://www.youtube.com/channel/UCJK8xQM3PJLAoIS1VYJSw0A)
-- [What Happened to the 12-Valve Cummins? The Mechanical Diesel Pickup Owners Still Swear By](https://www.youtube.com/watch?v=ty7KsvPCsbI) — 47,959 views, 4x median, [Unseen History ](https://www.youtube.com/channel/UCJK8xQM3PJLAoIS1VYJSw0A)
-
-**cities_architecture**
-
-- [How Kentucky Is Building America's Newest Mega City](https://www.youtube.com/watch?v=tXZWUsdk9R0) — 183,269 views, 4x median, [The Invisible Map](https://www.youtube.com/channel/UCWb45FfLRQIdnYpeHn8fC7A)
-- [Ranking The Most Racist States in America](https://www.youtube.com/watch?v=dEEnToOma-I) — 180,986 views, 22x median, [Go Find America](https://www.youtube.com/channel/UCfT8LMtHB5bU11RUOaU_9lQ)
-- [How Arkansas Is Building America's Newest Mega City](https://www.youtube.com/watch?v=AVGNw7xA5XY) — 157,323 views, 3x median, [The Invisible Map](https://www.youtube.com/channel/UCWb45FfLRQIdnYpeHn8fC7A)
-- [Why Fresno Is the Opposite of Every U.S. City](https://www.youtube.com/watch?v=-iVMVvecsFI) — 147,839 views, 3x median, [The Invisible Map](https://www.youtube.com/channel/UCWb45FfLRQIdnYpeHn8fC7A)
-- [The Worst Designed City in America that Make No Sense](https://www.youtube.com/watch?v=sanIOplWIYQ) — 122,920 views, 15x median, [Go Find America](https://www.youtube.com/channel/UCfT8LMtHB5bU11RUOaU_9lQ)
-- [Ranking The POOREST American Towns That Feel Like a 3rd World Country](https://www.youtube.com/watch?v=jDynrwwnzNo) — 67,000 views, 8x median, [Go Find America](https://www.youtube.com/channel/UCfT8LMtHB5bU11RUOaU_9lQ)
-- [Top 10 Most Dangerous Place in Illinois - Don't Stop Here](https://www.youtube.com/watch?v=wqSO-gekbVk) — 56,000 views, 7x median, [Go Find America](https://www.youtube.com/channel/UCfT8LMtHB5bU11RUOaU_9lQ)
-- [The Whitest States in America](https://www.youtube.com/watch?v=8GKEbRZKneo) — 44,279 views, 5x median, [Go Find America](https://www.youtube.com/channel/UCfT8LMtHB5bU11RUOaU_9lQ)
-- [Inside the World’s Most Extraordinary Skyscrapers | Building To The Sky](https://www.youtube.com/watch?v=zOhYaOQwk0E) — 42,000 views, 42x median, [Inside Engineering](https://www.youtube.com/channel/UCj-dx-NVdx6-QTzuIi4n1Xg)
-- [America's MOST DANGEROUS CITIES Where You Won't Survive - Part 2](https://www.youtube.com/watch?v=f-GLleogy2c) — 38,000 views, 5x median, [Go Find America](https://www.youtube.com/channel/UCfT8LMtHB5bU11RUOaU_9lQ)
-- [Why Were Tartarian Staircases Built Too Big For Humans?](https://www.youtube.com/watch?v=qezhexqTmxM) — 37,000 views, 4x median, [The Tartarian Archive](https://www.youtube.com/channel/UCR-fC8ixIU0dbJiC3VdjeJw)
-- [The Tartarian Fountains That Shouldn't Have Been Possible](https://www.youtube.com/watch?v=5SN6wgeL7tw) — 34,000 views, 4x median, [The Tartarian Archive](https://www.youtube.com/channel/UCR-fC8ixIU0dbJiC3VdjeJw)
-- [Why London Demolished Its Grandest Palaces](https://www.youtube.com/watch?v=pwNzZJAChd0) — 31,061 views, 39x median, [Structures Untold](https://www.youtube.com/channel/UCEDfvk8alhoUzhT21SNPxsA)
-- [Ranking The Most Dangerous Places in Indiana – Don’t Stop Here](https://www.youtube.com/watch?v=NoRGw6wXGg8) — 26,000 views, 3x median, [Go Find America](https://www.youtube.com/channel/UCfT8LMtHB5bU11RUOaU_9lQ)
-- [The Incredible Engineering Behind The Petronas Towers | FULL DOCUMENTARY](https://www.youtube.com/watch?v=sKXsjCWUoA0) — 14,000 views, 14x median, [Inside Engineering](https://www.youtube.com/channel/UCj-dx-NVdx6-QTzuIi4n1Xg)
-
-**disasters**
-
-- [(1972) The Erie Canal Soda Pop Festival: America’s Most Chaotic Concert Disaster | Documentary](https://www.youtube.com/watch?v=xSbmb8me_MA) — 90,768 views, 44x median, [Forgotten Disasters](https://www.youtube.com/channel/UCi044zIDe8DgARYXzEyx_zA)
-- [How Did 20 People Die in the 2018 Schoharie Limousine Crash?](https://www.youtube.com/watch?v=QvmBovKnKxc) — 24,061 views, 12x median, [Forgotten Disasters](https://www.youtube.com/channel/UCi044zIDe8DgARYXzEyx_zA)
-- [The Night 86 People Died in the Hammond Circus Train Wreck | History](https://www.youtube.com/watch?v=uCqpxLSmKF8) — 8,300 views, 4x median, [Forgotten Disasters](https://www.youtube.com/channel/UCi044zIDe8DgARYXzEyx_zA)
-- [The Tragic Story of the Fox River Grove School Bus Disaster of 1995](https://www.youtube.com/watch?v=eN-extVLmMg) — 7,000 views, 3x median, [Forgotten Disasters](https://www.youtube.com/channel/UCi044zIDe8DgARYXzEyx_zA)
-- [Tour de Fred Northern Ireland S2E1 | Wexford Climb to Slieve Coillte for Epic Views](https://www.youtube.com/watch?v=jQGkh__eNN0) — 2,603 views, 4x median, [River Reichel](https://www.youtube.com/channel/UCpIN4ViF6FhfmDUgDAW9i-Q)
-- [The $327 Million Mistake: NASA's Mars Disaster](https://www.youtube.com/watch?v=vGTdvWx_vmA) — 465 views, 5x median, [ExpensiveMistakes](https://www.youtube.com/channel/UCLp0b3e7TN2ua0G2-9wA5Zw)
-- [78 Dead: The Dam That Slid, Then Was Filled Again | The Austin Dam Disaster of 1911](https://www.youtube.com/watch?v=CcfJM0nGyPo) — 38 views, 3x median, [Days That Scarred](https://www.youtube.com/channel/UCnpdvFB9U3sS8g70R6nFprA)
-- [Why Skyscrapers Sway in Strong Wind (And Don't Fall)](https://www.youtube.com/watch?v=mOIO9ZXXEFM) — 14 views, 5x median, [Mega Xplained](https://www.youtube.com/channel/UCxVlCX7Cgya8WDYakY9_zsA)
-- [The Bridge That Tore Itself Apart in a Steady Wind](https://www.youtube.com/watch?v=ucTGm0Qzdp0) — 9 views, 3x median, [Mega Xplained](https://www.youtube.com/channel/UCxVlCX7Cgya8WDYakY9_zsA)
-
-**energy_power**
-
-- [How Do You Restart a Dead Power Grid?](https://www.youtube.com/watch?v=z7DhMsbb0GU) — 343 views, 8x median, [Grid Explained](https://www.youtube.com/channel/UC8bUPefOwcLnMPP-ZnKPtPQ)
-- [This Train Goes 554 MPH Combined Speed... And Survives #chinahighspeedrail #trending ](https://www.youtube.com/watch?v=qf6qsGCirfA) — 250 views, 25x median, [Future Machines ⭐](https://www.youtube.com/channel/UCQK9VqCHVF57KU_Oxc8cSQg)
-- [The Desert That Swallows Everything... China Built a Railway Through It Anyway](https://www.youtube.com/watch?v=qbhFGkcMGeA) — 220 views, 22x median, [Future Machines ⭐](https://www.youtube.com/channel/UCQK9VqCHVF57KU_Oxc8cSQg)
-- [50 or 60 Hz: Why Every Power Grid Beats at One of Two Numbers](https://www.youtube.com/watch?v=Q6ZGHXrMKLo) — 200 views, 5x median, [Grid Explained](https://www.youtube.com/channel/UC8bUPefOwcLnMPP-ZnKPtPQ)
-- [China Just Made Solar Panels TWICE As Powerful #world #technology #new ](https://www.youtube.com/watch?v=6RY73RpzEcU) — 153 views, 15x median, [Future Machines ⭐](https://www.youtube.com/channel/UCQK9VqCHVF57KU_Oxc8cSQg)
-- [China Is Making Diamonds in 7 Days — The Diamond Industry Is in Trouble #china #trending ](https://www.youtube.com/watch?v=CttXhKJ1PJo) — 50 views, 5x median, [Future Machines ⭐](https://www.youtube.com/channel/UCQK9VqCHVF57KU_Oxc8cSQg)
-- [China Is Building 7-Story Towers Out of... Grass?](https://www.youtube.com/watch?v=ubswSvKhT7Q) — 38 views, 4x median, [Future Machines ⭐](https://www.youtube.com/channel/UCQK9VqCHVF57KU_Oxc8cSQg)
-
-**engineering**
-
-- [IMPOSSIBLE MEGAPROJECTS: Engineering Beyond Human Control | 4K Documentary](https://www.youtube.com/watch?v=SAc2bqBlkTI) — 204,121 views, 69x median, [Earth Beyond Limits](https://www.youtube.com/channel/UCRP7HLPBcHvKn3pa8dIn6Fg)
-- [Inside China’s Greatest Engineering Marvels That Seem Impossible | 4K Documentary](https://www.youtube.com/watch?v=Ixzpe1I_lGs) — 73,000 views, 10x median, [Unseen Earth ](https://www.youtube.com/channel/UC4Jcf-2idDEvmhHwzsH4MuQ)
-- [Inside China’s Most Advanced Mega Projects Reshaping the Future | 4K Documentary ](https://www.youtube.com/watch?v=8pnjjlykrpA) — 46,000 views, 6x median, [Unseen Earth ](https://www.youtube.com/channel/UC4Jcf-2idDEvmhHwzsH4MuQ)
-- [Inside China’s Most Insane Mega Projects That Amaze the World | 4K Documentary](https://www.youtube.com/watch?v=Rnbft32A9ZE) — 37,477 views, 5x median, [Unseen Earth ](https://www.youtube.com/channel/UC4Jcf-2idDEvmhHwzsH4MuQ)
-- [Inside China’s Mega Bridges & Transportation Networks That Shocked the World | 4K Documentary](https://www.youtube.com/watch?v=6V6yR0aDK5I) — 30,000 views, 4x median, [Unseen Earth ](https://www.youtube.com/channel/UC4Jcf-2idDEvmhHwzsH4MuQ)
-- [Inside the UAE’s Most Advanced Mega Projects That Will Leave You Speechless | 4K Documentary](https://www.youtube.com/watch?v=lUNq7fZ70AM) — 26,484 views, 4x median, [Unseen Earth ](https://www.youtube.com/channel/UC4Jcf-2idDEvmhHwzsH4MuQ)
-- [Inside the Parthenon — Ancient Greeks Built a Temple That Has No Straight Lines](https://www.youtube.com/watch?v=HqRpnnuBSVs) — 22,000 views, 27x median, [Industrial Evolution](https://www.youtube.com/channel/UCA4yHVmKiOmBOHLLCn-QERw)
-- [IMPOSSIBLE MEGAPROJECTS: The Hidden Side of Modern Engineering | 4K Travel Documentary](https://www.youtube.com/watch?v=QCGMF0_dY84) — 20,537 views, 7x median, [Earth Beyond Limits](https://www.youtube.com/channel/UCRP7HLPBcHvKn3pa8dIn6Fg)
-- [How Singapore Poured 500 Million Tons of Sand to Build an Impossible City](https://www.youtube.com/watch?v=dA5tdG3VAtw) — 17,000 views, 20x median, [Industrial Evolution](https://www.youtube.com/channel/UCA4yHVmKiOmBOHLLCn-QERw)
-- [How the Channel Tunnel Was Dug Under the Sea](https://www.youtube.com/watch?v=tx4MyDYQRs8) — 12,000 views, 343x median, [How it’s built ](https://www.youtube.com/channel/UCIG8JfPtti6uxxpbAB_ycrw)
-- [How the Great Wall of China Was Built](https://www.youtube.com/watch?v=FkeFKg4K4uY) — 9,400 views, 269x median, [How it’s built ](https://www.youtube.com/channel/UCIG8JfPtti6uxxpbAB_ycrw)
-- [Britain Is Building Its First New Oil Refinery in 53 Years — And It's Made for British Oil](https://www.youtube.com/watch?v=BgXvMfvCn_8) — 6,903 views, 11x median, [Britain Vision 2030](https://www.youtube.com/channel/UC24DnBW14Ein8zY_gZYyAMQ)
-- [Inside the Great Pyramid — How the World's Largest Megaproject Was Built With Primitive Tools](https://www.youtube.com/watch?v=GC3WBlaGLy4) — 6,600 views, 8x median, [Industrial Evolution](https://www.youtube.com/channel/UCA4yHVmKiOmBOHLLCn-QERw)
-- [The $100B AI Lie: Inside the Data Center Crash](https://www.youtube.com/watch?v=Z2g-3_O2aKQ) — 6,300 views, 35x median, [The Ambition Audit](https://www.youtube.com/channel/UCArp6Dr--vZkz-4H1D9u2Lw)
-- [Britain’s New Mega Ship Looks Like It’s From the FUTURE — And Shakes the Entire Shipping Industry!](https://www.youtube.com/watch?v=RuUxsSpGB_I) — 5,700 views, 9x median, [Britain Vision 2030](https://www.youtube.com/channel/UC24DnBW14Ein8zY_gZYyAMQ)
-
-**farming_rural**
-
-- [The Rise and Fall of Harvestore: The Blue Silo Every Farmer Wanted](https://www.youtube.com/watch?v=PZ-DYHQMYsY) — 490,000 views, 41x median, [Old Glory Iron](https://www.youtube.com/channel/UCIG0iylwBroJOiY2uwA3pmQ)
-- [The History of Stump Pullers — Why America Built Giant Machines to Rip 30-Ton Trees From The Ground](https://www.youtube.com/watch?v=KUSOT3FW0TA) — 335,000 views, 50x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-- [The History of Fieldstone Walls — Why New England Farmers Built America’s Largest Handmade Rock B...](https://www.youtube.com/watch?v=UBLzu5a6X0Y) — 215,000 views, 32x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-- [The History of Farm Windmills — Why America Built 6 Million of Them to Settle the Plains](https://www.youtube.com/watch?v=T6KHmTLtxkw) — 130,000 views, 19x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-- [The History of Log Flumes — Why America Built 50-Mile Wooden Water Slides](https://www.youtube.com/watch?v=e_XMX2qohz0) — 84,000 views, 13x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-- [The IH 2+2: The Backwards Tractor That Shocked American Farming](https://www.youtube.com/watch?v=zN8oLj1WcUU) — 67,000 views, 6x median, [Old Glory Iron](https://www.youtube.com/channel/UCIG0iylwBroJOiY2uwA3pmQ)
-- [The History of Farm Silos — Why Every American Farm Built a Concrete Tower It No Longer Uses](https://www.youtube.com/watch?v=pQv-5rnA-GQ) — 66,814 views, 10x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-- [The Fascinating Story of Kinze: The Iowa Welder Who Took On John Deere](https://www.youtube.com/watch?v=jQkE0YtcCQw) — 56,000 views, 5x median, [Old Glory Iron](https://www.youtube.com/channel/UCIG0iylwBroJOiY2uwA3pmQ)
-- [The History of Logging Railroads — Why America Built 15,000 Miles of Track Just to Move Timber](https://www.youtube.com/watch?v=liF6u2ocJOU) — 52,000 views, 8x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-- [The Fascinating Story of Killbros: The Wagon on Every Corn Belt Farm](https://www.youtube.com/watch?v=YDU17-wQl4k) — 45,796 views, 4x median, [Old Glory Iron](https://www.youtube.com/channel/UCIG0iylwBroJOiY2uwA3pmQ)
-- [The History of Mountain Tunnels — How America Cut Rail Passages Through Rock Before Modern Drills](https://www.youtube.com/watch?v=_RHzaKH8NIk) — 45,000 views, 7x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-- [The Prairie Skyscraper: The Grain Elevator That Built Every Farm Town](https://www.youtube.com/watch?v=4h3PxFpdxmE) — 43,739 views, 4x median, [Old Glory Iron](https://www.youtube.com/channel/UCIG0iylwBroJOiY2uwA3pmQ)
-- [The Gehl Mix-All: The Machine Cattle Came Running For](https://www.youtube.com/watch?v=EmmoeCFu22s) — 42,000 views, 3x median, [Old Glory Iron](https://www.youtube.com/channel/UCIG0iylwBroJOiY2uwA3pmQ)
-- [The History of Telegraph Poles — Why America Planted 27,500 Poles Across 2,000 Miles in 4 Months](https://www.youtube.com/watch?v=tOV1WT2zXo4) — 26,000 views, 4x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-- [The History of Round Barns — Why America Built Barns With No Corners and Then Stopped](https://www.youtube.com/watch?v=qPplxDfG8FU) — 21,347 views, 3x median, [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg)
-
-**finance**
-
-- [If I Had 12 Months to Fix My Finances, Here’s Exactly What I’d Do](https://www.youtube.com/watch?v=1jJufNVpexY) — 168,000 views, 76x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-- [The $50 Rule That Quietly Builds a Year of Savings (It Actually Works)](https://www.youtube.com/watch?v=mpJc1ittfm4) — 87,993 views, 40x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-- [Pay Off Debt or Invest First? The SMARTEST Order for Your Money](https://www.youtube.com/watch?v=AsajpxGqPpY) — 49,000 views, 22x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-- [How to Build a 6 Month Emergency Fund From Scratch (Even If You’re Starting at $0)](https://www.youtube.com/watch?v=ZhdzXTT9OEY) — 45,000 views, 20x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-- [Can You Really Retire in 10 Years Starting With $0? (Here's What It Takes)](https://www.youtube.com/watch?v=xmSNToL6WAg) — 36,933 views, 17x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-- [How to Double Your Money Using The Rule of 72](https://www.youtube.com/watch?v=m956XkFpsCU) — 33,564 views, 6x median, [Pinoy.PersonalFinance](https://www.youtube.com/channel/UCkQA8OxvAOFet9IED4qfnHQ)
-- [How to BUY Your First ETF | PINOY ULTIMATE GUIDE](https://www.youtube.com/watch?v=t6PRV2GMD3Q) — 30,000 views, 5x median, [Pinoy.PersonalFinance](https://www.youtube.com/channel/UCkQA8OxvAOFet9IED4qfnHQ)
-- [Simple investing for 2026: The 3 Fund portfolio (beginner friendly)](https://www.youtube.com/watch?v=nqog5aiJh2s) — 29,000 views, 5x median, [Pinoy.PersonalFinance](https://www.youtube.com/channel/UCkQA8OxvAOFet9IED4qfnHQ)
-- [5 Asset Classes Explained: Saan Dapat Mag-Invest ang Filipino Investor?](https://www.youtube.com/watch?v=2Ocqtsw_B78) — 26,335 views, 5x median, [Pinoy.PersonalFinance](https://www.youtube.com/channel/UCkQA8OxvAOFet9IED4qfnHQ)
-- [If You Are Over 40 and Walang Saving... Watch This](https://www.youtube.com/watch?v=1GEfFwYpxdA) — 19,000 views, 3x median, [Pinoy.PersonalFinance](https://www.youtube.com/channel/UCkQA8OxvAOFet9IED4qfnHQ)
-- [If I Were Starting to Invest From $0 in 2027, Here's Exactly What I'd Do](https://www.youtube.com/watch?v=oFjBQYUM7iE) — 17,761 views, 8x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-- [Where You Should Actually Keep Your Emergency Fund (Most People Get This Wrong)](https://www.youtube.com/watch?v=Kn-zscFty_k) — 12,000 views, 5x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-- [Explaining Basic Financial Concepts YOU Should Understand](https://www.youtube.com/watch?v=UEJVMY0dkaw) — 11,720 views, 68x median, [Market Toons](https://www.youtube.com/channel/UCn-e2cPBxLe2X1H1-D4aXfg)
-- [4 Financial Moves to Close the Gap When You Start Late (Even at 45)](https://www.youtube.com/watch?v=1-X5L_wrJwo) — 8,200 views, 4x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-- [What Investing $100 a Month for 20 Years Looks Like I Did the Math](https://www.youtube.com/watch?v=HaG_TaQV41o) — 8,176 views, 4x median, [Hannah Invests](https://www.youtube.com/channel/UCNF5Np30COaoOZSYu9hKa7A)
-
-**food_history**
-
-- [Inside Japan’s Incredible Food Culture | Street Food, Traditions & Flavors | 4K](https://www.youtube.com/watch?v=PBMDYaTQdck) — 71,403 views, 27x median, [The Food Globe](https://www.youtube.com/channel/UCevRCvPv4MN0T8wO7vJr43Q)
-- [Inside Peru’s Incredible Food Culture | Street Food, Traditions & Flavors | 4K](https://www.youtube.com/watch?v=uJeFhmLjeoE) — 65,941 views, 25x median, [The Food Globe](https://www.youtube.com/channel/UCevRCvPv4MN0T8wO7vJr43Q)
-- [How People Really Eat in Sweden | Incredible Food Culture You Never Knew About | 4K](https://www.youtube.com/watch?v=i5qCWPLinAc) — 50,278 views, 19x median, [The Food Globe](https://www.youtube.com/channel/UCevRCvPv4MN0T8wO7vJr43Q)
-- [Inside India’s Incredible Food Culture | Street Food, Traditions & Flavors | 4K](https://www.youtube.com/watch?v=EYX_bcaGWdc) — 10,324 views, 4x median, [The Food Globe](https://www.youtube.com/channel/UCevRCvPv4MN0T8wO7vJr43Q)
-
-**geography**
-
-- [Living on Anticosti Island | The World’s Richest Island, Yet Only 200 People Call It Home | 4K](https://www.youtube.com/watch?v=yGinqeli4gQ) — 668,000 views, 35x median, [Impossible Places Global](https://www.youtube.com/channel/UCMqezKrzG1ky_YHiZwpAPhw)
-- [Living in CHINA: How People Live in a Future Country Amid Destructive Floods | 4K Travel Documentary](https://www.youtube.com/watch?v=KqJNoQBuFy0) — 629,000 views, 39x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
-- [Living on Atiu Island | How Just 400 People Survive on a Remote Pacific Island | 4K Travel](https://www.youtube.com/watch?v=Cba-qxQyvCc) — 169,000 views, 9x median, [Impossible Places Global](https://www.youtube.com/channel/UCMqezKrzG1ky_YHiZwpAPhw)
-- [Living in HONG KONG: You Won’t Believe These Homes Exist in One of the World’s Richest Cities | 4K](https://www.youtube.com/watch?v=qop3HyrIVgk) — 147,924 views, 9x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
-- [10 Geography Mysteries That Will Blow Your Mind! 🌍](https://www.youtube.com/watch?v=IykdN7sXC18) — 141,000 views, 372x median, [Saur Facto](https://www.youtube.com/channel/UCFLM3_zcV58WuKLQWGRkz5g)
-- [Living in Newfoundland | Why People Refuse to Leave This Giant Rock on the Atlantic Edge | 4K Travel](https://www.youtube.com/watch?v=wyxbyqkWnR8) — 137,000 views, 7x median, [Impossible Places Global](https://www.youtube.com/channel/UCMqezKrzG1ky_YHiZwpAPhw)
-- [Living in Marajó | The Isolated Island Where Buffaloes Are Kings | 4K Travel Documentary](https://www.youtube.com/watch?v=ACIrRHc7RDg) — 131,000 views, 7x median, [Impossible Places Global](https://www.youtube.com/channel/UCMqezKrzG1ky_YHiZwpAPhw)
-- [Living in Nome, Alaska | How Life Works on the Gold Beach at the Edge of America | 4K Documentary](https://www.youtube.com/watch?v=dPYsxN4RjiM) — 111,000 views, 19x median, [Remote Earth Journeys](https://www.youtube.com/channel/UC1APoCkcNBcRD6Mx9wTRkFg)
-- [Living in Bangkok: How People Live in Thailand’s Modern City Amid Devastating Floods｜4K Documentary](https://www.youtube.com/watch?v=_Fa9ohxKRHo) — 104,000 views, 6x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
-- [15 Dream Destinations to Visit in 2027 Without Breaking the Bank](https://www.youtube.com/watch?v=j7XDxErWfwk) — 101,000 views, 91x median, [Retirement Unlocked](https://www.youtube.com/channel/UCj8SBH9DESbEjlGa72HT6uA)
-- [Living in Tory | The Isolated Island With the World's Most Powerful King | 4K Travel Documentary](https://www.youtube.com/watch?v=le1-YxCNtsw) — 86,000 views, 4x median, [Impossible Places Global](https://www.youtube.com/channel/UCMqezKrzG1ky_YHiZwpAPhw)
-- [Living in CUBA: Real Life on the World's Most Forbidden Island That Defied America | 4K Documentary](https://www.youtube.com/watch?v=9FELdb-63x8) — 85,831 views, 5x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
-- [UNSEEN KENYA: How People Really Live in East Africa’s Beautiful Danger | 4K Travel Documentary](https://www.youtube.com/watch?v=JljmAo9Got8) — 67,000 views, 4x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
-- [Living in Gambell, Alaska | How Life Works Where Food Is Hunted and Flown In | 4K Travel Documentary](https://www.youtube.com/watch?v=r9gByxSdyyw) — 55,000 views, 10x median, [Remote Earth Journeys](https://www.youtube.com/channel/UC1APoCkcNBcRD6Mx9wTRkFg)
-- [Living in QATAR: Real Life in the World’s Richest Desert Nation Changing Faster Than Anywhere | 4K](https://www.youtube.com/watch?v=z7_wDItsy7w) — 49,357 views, 3x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
 
 **great_lakes**
 
@@ -599,35 +428,89 @@ New channel = first listed upload at most 92 days ago, 30 or fewer videos, all v
 - [The Real Reason Ships Sink in the Great Lakes](https://www.youtube.com/watch?v=PfuIPGF_HZk) — 327,172 views, 43x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
 - [We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden](https://www.youtube.com/watch?v=58agCjwnQ4g) — 293,538 views, 39x median, [Great Lakes Files](https://www.youtube.com/channel/UC_sXYTwobEsuT4-k_RU9DzQ)
 - [Why The Great Lakes Are Deadlier Than The Ocean](https://www.youtube.com/watch?v=xGrgOZ8fFjw) — 210,000 views, 28x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [The Terrifying Mountain Hidden Beneath Lake Superior](https://www.youtube.com/watch?v=A8dLpND37lM) — 201,654 views, 27x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [What We Would Find If We Drained The Great Lakes](https://www.youtube.com/watch?v=QmOJxUHHv9M) — 187,000 views, 25x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [Why the Government Made the Edmund Fitzgerald Off-Limits](https://www.youtube.com/watch?v=NssWmgLvGpo) — 143,046 views, 19x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
 - [Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense](https://www.youtube.com/watch?v=aWo0gVdwdH8) — 100,627 views, 13x median, [Great Lakes Files](https://www.youtube.com/channel/UC_sXYTwobEsuT4-k_RU9DzQ)
-- [The 'Three Sisters': The Phenomenon That Sinks Giant Ships](https://www.youtube.com/watch?v=0q99KzP0wQM) — 95,000 views, 13x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [Why The Government Made This Great Lakes Island Illegal To Visit](https://www.youtube.com/watch?v=4aXk3vwjsqM) — 84,408 views, 11x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [What's Left of the Edmund Fitzgerald?](https://www.youtube.com/watch?v=dN_u5AVTKg4) — 60,171 views, 8x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [The Terrifying Truth About How Bad The Drake Passage Really Is](https://www.youtube.com/watch?v=Utzmj4Hb_Lo) — 50,790 views, 7x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [What We Would See If We Drained the Edmund Fitzgerald](https://www.youtube.com/watch?v=rm9PHxp2dJ8) — 42,117 views, 6x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [Why Engineers Said the Mackinac Bridge Was Impossible](https://www.youtube.com/watch?v=mAHziuVgZwc) — 36,981 views, 5x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
-- [The Day The Great Lakes Froze Instantly: The White Hurricane](https://www.youtube.com/watch?v=GrSScfM3d7A) — 26,000 views, 3x median, [HiddenHistoryForSleep](https://www.youtube.com/channel/UCEoEMlLE1o27-y66sIRVxsQ)
+- [The Edmund Fitzgerald: From the First Rivet to the Bell](https://www.youtube.com/watch?v=XjRLWVFQX2A) — 85,430 views, 57x median, [The Keeper's Logbook](https://www.youtube.com/channel/UCky7jE2swZmwTE-YKBIVVeQ)
+- [West Michigan Is Hiding 21 Things Nobody Talks About](https://www.youtube.com/watch?v=qm82XREbIe4) — 60,735 views, 343x median, [The Hidden Outpost](https://www.youtube.com/channel/UCAGwf4anPvjIKPXNj6Rs7AQ)
+- [The Wreck of the Edmund Fitzgerald and Swiss Cheese Model | Fall Asleep To | Wreck Atlas](https://www.youtube.com/watch?v=26584lr-vSU) — 56,000 views, 615x median, [Before the Flood](https://www.youtube.com/channel/UCGcdLqrHd_XVkZ3LbXGhTyw)
+- [The William Clay Ford: Searching for the Edmund Fitzgerald](https://www.youtube.com/watch?v=iFGyTgpCT64) — 36,000 views, 24x median, [The Keeper's Logbook](https://www.youtube.com/channel/UCky7jE2swZmwTE-YKBIVVeQ)
+- [One Ship, Twice Sunk: The Story of the A.A. Parker](https://www.youtube.com/watch?v=rXts2a0B_W0) — 25,547 views, 6x median, [Great Lakes Shipwreck Historical Society](https://www.youtube.com/channel/UCiffBOG356Myzj79sp_QQGg)
+- [Lake Superior: The Incredible Story of the Greatest Lake on Earth](https://www.youtube.com/watch?v=WJssqhig2bE) — 21,000 views, 69x median, [Explore With MAT](https://www.youtube.com/channel/UCKuOTL0ZaQ4Zdz67uFD_eVA)
+- [Manitoulin Island 🇨🇦: The World's Largest Freshwater Island Nobody Talks About](https://www.youtube.com/watch?v=95NNNsZUUTw) — 20,661 views, 68x median, [Explore With MAT](https://www.youtube.com/channel/UCKuOTL0ZaQ4Zdz67uFD_eVA)
+- [The Arthur M. Anderson: The Ship That Went Back Out](https://www.youtube.com/watch?v=tO9mBgkJDrQ) — 20,000 views, 13x median, [The Keeper's Logbook](https://www.youtube.com/channel/UCky7jE2swZmwTE-YKBIVVeQ)
+- [Lake Huron: 30,000 Islands, Ancient Shipwrecks & Hidden Wonders](https://www.youtube.com/watch?v=1cLbmwH_zfg) — 17,000 views, 56x median, [Explore With MAT](https://www.youtube.com/channel/UCKuOTL0ZaQ4Zdz67uFD_eVA)
+- [We Finished Their Journey: The Story of the Edmund Fitzgerald Memorial Swim](https://www.youtube.com/watch?v=aGeii9ziFhU) — 12,114 views, 3x median, [Great Lakes Shipwreck Historical Society](https://www.youtube.com/channel/UCiffBOG356Myzj79sp_QQGg)
 
-**history_general**
+**railroads**
 
-- [Bad Neighborhoods in Victorian England](https://www.youtube.com/watch?v=EJTYxHVh1xw) — 47,076 views, 31x median, [Old World Living](https://www.youtube.com/channel/UCBKuvYdJhnjw5G2rwhj1eLA)
-- [20 Brutal Truths About the Disgusting Hygiene Practices Inside a Victorian House](https://www.youtube.com/watch?v=FGbg_vSVkXw) — 32,000 views, 48x median, [The Victorian Undressed](https://www.youtube.com/channel/UCQxsqo0a70JypURD8RTEGOA)
-- [Everyday Life in History: Practical Living History with Ruth Goodman | Interview at Harvington Hall](https://www.youtube.com/watch?v=Kr0MuepkOwU) — 29,000 views, 21x median, [British History](https://www.youtube.com/channel/UCENV6bjvjU8F5XrLh1YsBPg)
-- [Inside Britain's Forgotten Back to Back Houses](https://www.youtube.com/watch?v=xMEVcQDjPak) — 23,496 views, 16x median, [Old World Living](https://www.youtube.com/channel/UCBKuvYdJhnjw5G2rwhj1eLA)
-- [Why the Winter of 878 Was the Most BRUTAL in English History](https://www.youtube.com/watch?v=kQvX3QeyiOc) — 20,655 views, 8x median, [Big Wind](https://www.youtube.com/channel/UCEQVBmrBdrMYTkR9j7c3XJw)
-- [The House of Boleyn with Tracy Borman | Youtube Edit](https://www.youtube.com/watch?v=4lPCh5I1_uU) — 20,000 views, 14x median, [British History](https://www.youtube.com/channel/UCENV6bjvjU8F5XrLh1YsBPg)
-- [Why Winter Travel by Victorian Stagecoach Was BRUTAL](https://www.youtube.com/watch?v=zw1KlgpKO_g) — 19,000 views, 8x median, [Big Wind](https://www.youtube.com/channel/UCEQVBmrBdrMYTkR9j7c3XJw)
-- [The Hidden Lives of Unmarried Women in the 1800s](https://www.youtube.com/watch?v=4LDHtJRt9_k) — 18,000 views, 7x median, [Big Wind](https://www.youtube.com/channel/UCEQVBmrBdrMYTkR9j7c3XJw)
-- [Bad Neighborhoods in Tudor England](https://www.youtube.com/watch?v=-3_H9MWpbds) — 11,139 views, 7x median, [Old World Living](https://www.youtube.com/channel/UCBKuvYdJhnjw5G2rwhj1eLA)
-- [22 Brutal Truths About Victorian Toilet Practices](https://www.youtube.com/watch?v=aDwpDWYav8g) — 10,367 views, 16x median, [The Victorian Undressed](https://www.youtube.com/channel/UCQxsqo0a70JypURD8RTEGOA)
-- [How Single Women Survived Victorian London Alone](https://www.youtube.com/watch?v=TgU3wWI1z_Q) — 8,469 views, 3x median, [Big Wind](https://www.youtube.com/channel/UCEQVBmrBdrMYTkR9j7c3XJw)
-- [Tracy Borman | Stolen Crown interview | Youtube edit](https://www.youtube.com/watch?v=pla68yS58gM) — 8,200 views, 6x median, [British History](https://www.youtube.com/channel/UCENV6bjvjU8F5XrLh1YsBPg)
-- [Why You Wouldn't Survive a Week as a Victorian Servant ](https://www.youtube.com/watch?v=xmhTJNwo_e0) — 7,671 views, 19x median, [The Documentary Room](https://www.youtube.com/channel/UCCe5f6t_4RdYGFbxy8rog3A)
-- [A Day in the Life of a Rich Victorian Family – Hour by Hour](https://www.youtube.com/watch?v=FXB-P0crJEY) — 7,333 views, 18x median, [The Documentary Room](https://www.youtube.com/channel/UCCe5f6t_4RdYGFbxy8rog3A)
-- [Inside Henry VIII’s Big English Castle 🏰 45,000m2/484,000sqft](https://www.youtube.com/watch?v=VuM0bN8rkL8) — 6,900 views, 5x median, [Old World Living](https://www.youtube.com/channel/UCBKuvYdJhnjw5G2rwhj1eLA)
+- [Why Railroads Leave Old Ties Lying by the Tracks](https://www.youtube.com/watch?v=ea4gHnw7BPU) — 394,561 views, 152x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
+- [The Incredible Engineering of Union Pacific's Gas Turbine Locomotives](https://www.youtube.com/watch?v=yyG5N9GxgXs) — 215,767 views, 235x median, [Age of Rails](https://www.youtube.com/channel/UCsIFYmdveIszZDXwxdVC3tg)
+- [In 1961, Two American Railroads Bought German Diesels. By 1968, All 6 Were Retired](https://www.youtube.com/watch?v=AubW6HhAhyU) — 196,751 views, 95x median, [Right of Way Files.](https://www.youtube.com/channel/UCA72gOZqh3hr8GgIOZsxWdw)
+- [Why Railroads Leave Rails Lying in the Grass?](https://www.youtube.com/watch?v=muiy6Li9jrw) — 186,000 views, 72x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
+- [Main Line Steam Routes - Steam in the 1960s (Volume One) 1988](https://www.youtube.com/watch?v=KwWR6uGEUZY) — 181,804 views, 44x median, [Railway Archives](https://www.youtube.com/channel/UCADD4uOma9evUKAXqt6o_LA)
+- [Why Railroad Bridges Have Extra Rails Down the Middle](https://www.youtube.com/watch?v=3S9UoHocnt8) — 181,484 views, 70x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
+- [10 Giant Locomotives Built To Haul Impossible Trains](https://www.youtube.com/watch?v=yKmXXeEOaJg) — 122,000 views, 30x median, [Railway Giants](https://www.youtube.com/channel/UCApY49aGFpUawY0bJT6Xrjw)
+- [Why Railroads Leave Old Spikes Scattered Beside the Tracks](https://www.youtube.com/watch?v=tAY6CPPofE8) — 103,000 views, 83x median, [American Ironworks](https://www.youtube.com/channel/UC4_71Fpwff5QjGP0LaX_04A)
+- [Steam Locomotives Scrapped Decades Ago are Being Built Again](https://www.youtube.com/watch?v=IY2N4THaLaY) — 76,620 views, 84x median, [Age of Rails](https://www.youtube.com/channel/UCsIFYmdveIszZDXwxdVC3tg)
+- [Every Major French TGV High Speed Train Generation Explained](https://www.youtube.com/watch?v=U3Y_cob7il0) — 72,000 views, 5x median, [Locomotive Anatomy](https://www.youtube.com/channel/UClOmqmF02qqomzcHbg86S9g)
+- [In 1946, New York Central Raced Its Best Steam Engine Against a Diesel. By 1956, All 27 Were Scrap](https://www.youtube.com/watch?v=H3vsvB9iHSg) — 71,972 views, 35x median, [Right of Way Files.](https://www.youtube.com/channel/UCA72gOZqh3hr8GgIOZsxWdw)
+- [Why Railroads Leave Piles of Old Ties Beside the Tracks for Years](https://www.youtube.com/watch?v=vKCAHWNAIug) — 70,000 views, 57x median, [American Ironworks](https://www.youtube.com/channel/UC4_71Fpwff5QjGP0LaX_04A)
+- [In 1926, Union Pacific Built 88 Engines With 12 Driving Wheels. Nobody Else Wanted One](https://www.youtube.com/watch?v=GeIBdz0pYQg) — 66,000 views, 32x median, [Right of Way Files.](https://www.youtube.com/channel/UCA72gOZqh3hr8GgIOZsxWdw)
+- [The PRR S-2: The Steam Locomotive That Was Supposed to Change American Railroads](https://www.youtube.com/watch?v=n7TRA7cJ144) — 65,614 views, 18x median, [The American Sidefile ](https://www.youtube.com/channel/UC8AUfpcF_qbhZov1Y3AfLfw)
+- [Britain Scrapped All Six of These Giants. Now It's Building a Seventh.](https://www.youtube.com/watch?v=rof7D_EgLFM) — 54,000 views, 20x median, [Locomotive Geek](https://www.youtube.com/channel/UCRpibJBMzdzqod1Q79-zLMg)
+
+**nostalgia**
+
+- [100 Things From 1980s America We'll Never See Again](https://www.youtube.com/watch?v=JwzHpwCzVMk) — 453,000 views, 300x median, [Lost America](https://www.youtube.com/channel/UC05uTJXL8gLnxPwqUXUZebQ)
+- [12 Big US Restaurant Chains That Raised Prices Too Far — Now They're In Trouble](https://www.youtube.com/watch?v=5oefHETjFpI) — 395,701 views, 140x median, [Retail Reality](https://www.youtube.com/channel/UCp__nD4cwhRVEbek8aUfHwA)
+- [Every Childhood Snack That Was Actually Dangerous](https://www.youtube.com/watch?v=VPBpBG6ss84) — 341,000 views, 26x median, [Food Mark](https://www.youtube.com/channel/UCLO0jqgEPIhF4FFran41tlg)
+- [10 Famous MTV Songs From 1980s People Didn’t Realize Were Filthy](https://www.youtube.com/watch?v=-dGJPb9s4d0) — 293,555 views, 45x median, [Nostalgicologist](https://www.youtube.com/channel/UClfnvPXNrvfcWB8kSwR-8VQ)
+- [Inside the American Home: Everyday Life in the 1950s](https://www.youtube.com/watch?v=7x5OVx50vek) — 283,000 views, 31x median, [Curious Banana](https://www.youtube.com/channel/UCagy4zyu4tx6y8B36YAJweg)
+- [1980-1989 nostalgia vibes ~nostalgia playlist](https://www.youtube.com/watch?v=31syVP9Vuo4) — 281,000 views, 186x median, [Amazing Playlist](https://www.youtube.com/channel/UCeH8Dui8hx_JHtmdn6zdy-Q)
+- [8 Big US Restaurant Chains That Got Too Pricey — Now They’re In Trouble](https://www.youtube.com/watch?v=rd4s70lnPbA) — 269,064 views, 95x median, [Retail Reality](https://www.youtube.com/channel/UCp__nD4cwhRVEbek8aUfHwA)
+- [10 Forgotten Store-Brand Guns — And Who REALLY Made Them](https://www.youtube.com/watch?v=wIjAh6gUyyE) — 253,848 views, 30x median, [Forgotten American Weapons](https://www.youtube.com/channel/UC5vH3Goef09AUi6sZKtbBng)
+- [Why Generation Jones Doesn’t Feel Old (Born 1954–1965)](https://www.youtube.com/watch?v=IEoLqGJYYhI) — 244,000 views, 130x median, [Quiet Focus](https://www.youtube.com/channel/UC2CtFoq86nhSgXuy9cCOg2A)
+- [30 Forgotten American Companies That Once Dominated the World](https://www.youtube.com/watch?v=_-fSkbERuYI) — 243,000 views, 106x median, [When American Brands Ruled the World](https://www.youtube.com/channel/UCIbS6dudwaYbJ0vwBnGgtCA)
+- [A Quiet Autumn in Vermont, 1961 | Peaceful Nostalgic Americana Music](https://www.youtube.com/watch?v=3rCzVWdHTNw) — 228,000 views, 22x median, [Endless Americana](https://www.youtube.com/channel/UCS-2ekxdFoa6GWPEFxWicCA)
+- [We Were the Jukebox Dreamers 🎶✨ | Full Album | 1950s Americana Doo Wop, Rock & Roll & Oldies](https://www.youtube.com/watch?v=jVpLvhCpJww) — 195,685 views, 12x median, [The Jukebox Dreamers](https://www.youtube.com/channel/UCCMaO8xUjxLiH-pj7kyJv7w)
+- [The Last Train Home for Christmas, America 1958 | Nostalgic Americana Music](https://www.youtube.com/watch?v=_NiTqmAqlHs) — 190,920 views, 18x median, [Endless Americana](https://www.youtube.com/channel/UCS-2ekxdFoa6GWPEFxWicCA)
+- [12 Detroit Restaurant Chains That Disappeared (You Forgot #7 Existed)](https://www.youtube.com/watch?v=M9b4QrI8hRc) — 168,646 views, 26x median, [Detroit Days](https://www.youtube.com/channel/UCP8bhGGWFC9HaMbz_Mr7tbA)
+- [Every Dangerous 90s TV Dinner They Tried to Hide Explained](https://www.youtube.com/watch?v=ZdGEunjpxIU) — 168,423 views, 13x median, [Food Mark](https://www.youtube.com/channel/UCLO0jqgEPIhF4FFran41tlg)
+
+**military_history**
+
+- [The ENTIRE History of the Vietnam War in 17 Minutes](https://www.youtube.com/watch?v=OqKTrSlQXSA) — 986,998 views, 41x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
+- [The Six Day War Explained (Day by Day)](https://www.youtube.com/watch?v=fGNqaRLYUpo) — 881,637 views, 182x median, [Battle Calendar](https://www.youtube.com/channel/UCJvS3kGOHsyej5OP9qunupg)
+- [They Asked Rundstedt What Surprised Germany About Russia. He Named One Thing.](https://www.youtube.com/watch?v=tvIE2G2IZwQ) — 460,852 views, 39x median, [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ)
+- [The ENTIRETY of World War II, Explained](https://www.youtube.com/watch?v=bm-X5cp8sQM) — 456,974 views, 96x median, [Ember History](https://www.youtube.com/channel/UCqYisXeiTkfOi-hlYnMH65A)
+- [World War 1 | Hindenburg’s Trap at Tannenberg: How an Army Was Destroyed](https://www.youtube.com/watch?v=t_iqdttsQM0) — 393,557 views, 111x median, [History 101](https://www.youtube.com/channel/UC9n3N6XpqfY5rwa9Bpp7rGw)
+- [Every Major War and How It Ended](https://www.youtube.com/watch?v=kglaEKjC0bc) — 372,606 views, 20x median, [History Suitcase](https://www.youtube.com/channel/UC483L4SuemzQWgvArrFrXqw)
+- [The Battle for Mosul | Full Documentary on the Fight Against ISIS](https://www.youtube.com/watch?v=7OtY9yPF_VM) — 330,000 views, 549x median, [Valorous TV Documentaries & History](https://www.youtube.com/channel/UCKSJwyV6wB49CL5VpyUBeGA)
+- [The Korean War Explained in 17 Minutes](https://www.youtube.com/watch?v=Kl6j9ECLSEQ) — 291,952 views, 12x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
+- [How Ulysses S. Grant Broke Lee's Army, and Why No Other Union General Could](https://www.youtube.com/watch?v=bXI2gG15sNA) — 230,408 views, 9x median, [The Civil War Archive](https://www.youtube.com/channel/UCDHByN_U4H-XdfU4GHcZToA)
+- [U.S. ARMY IN WORLD WAR II: The Force That Fought Across Europe and the Pacific | History Documentary](https://www.youtube.com/watch?v=IPl1TRTvnn8) — 221,068 views, 392x median, [Armies Of History](https://www.youtube.com/channel/UCcYCfk23-EVIx0hUf4zza6w)
+- [The Crises and Conflicts That Led to WW I | 1870-1914](https://www.youtube.com/watch?v=Kcrllqs0s-Y) — 193,000 views, 54x median, [History 101](https://www.youtube.com/channel/UC9n3N6XpqfY5rwa9Bpp7rGw)
+- [Two Days Inside a Megafire | Fireline | Full Firefighter Documentary](https://www.youtube.com/watch?v=DXAQrC_E_rM) — 167,000 views, 278x median, [Valorous TV Documentaries & History](https://www.youtube.com/channel/UCKSJwyV6wB49CL5VpyUBeGA)
+- [They Asked Rundstedt Why Germany Let the British Army Escape at Dunkirk. He Named One Order.](https://www.youtube.com/watch?v=07ypeEs0Le4) — 158,651 views, 13x median, [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ)
+- [From Rise to Fall: Bismarck's Germany](https://www.youtube.com/watch?v=p4trqY07P_8) — 152,000 views, 43x median, [History 101](https://www.youtube.com/channel/UC9n3N6XpqfY5rwa9Bpp7rGw)
+- [How Joshua Chamberlain’s 386 Men Saved The Entire Union Army In 20 Minutes — Little Round Top ](https://www.youtube.com/watch?v=Q7yGDto1BOw) — 132,263 views, 5x median, [The Civil War Archive](https://www.youtube.com/channel/UCDHByN_U4H-XdfU4GHcZToA)
+
+**science**
+
+- [10 Horrifying Distances in Space the Human Brain Can’t Process](https://www.youtube.com/watch?v=h-wnf7dPMLQ) — 797,341 views, 19x median, [New Cosmic Explorer](https://www.youtube.com/channel/UCyj-eSQ81S0fdD8aVGT6rrg)
+- [300 Million Years Ago: When INSECTS Were Bigger Than Us](https://www.youtube.com/watch?v=FmSmJFxrsh0) — 621,000 views, 141x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
+- [The Complete History of Earth’s First Plants | Full Documentary](https://www.youtube.com/watch?v=d-VVgeWGqL8) — 398,000 views, 90x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
+- [What Earth Looked Like 100 Million Years Ago: The CRETACEOUS | Full Documentary](https://www.youtube.com/watch?v=e7GDUUJrltA) — 250,000 views, 57x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
+- [The Deeper You Go Into the Congo Jungle, the Stranger It Gets](https://www.youtube.com/watch?v=NLbNrLT2CDQ) — 178,759 views, 119x median, [Boring Planet](https://www.youtube.com/channel/UCwuGPqvDW3EvvK8AMsIpfMQ)
+- [What Happens When Electrons Are Actually Forced Into Protons?](https://www.youtube.com/watch?v=sJbsUr8mzhs) — 170,935 views, 11x median, [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA)
+- [8 Terrifying Truths About What's Inside Every Atom](https://www.youtube.com/watch?v=vEyS6jm1MFo) — 166,088 views, 4x median, [New Cosmic Explorer](https://www.youtube.com/channel/UCyj-eSQ81S0fdD8aVGT6rrg)
+- [What ACTUALLY Happens at the Planck Length (The Real Answer)](https://www.youtube.com/watch?v=MPg_u7jhy-0) — 162,689 views, 11x median, [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA)
+- [Why Matter Curves Space-Time (SHOCKING!)](https://www.youtube.com/watch?v=fwLZ8KblDp4) — 120,763 views, 8x median, [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA)
+- [The Search for Extraterrestrial Life and Space Exploration with Bill Nye - StarTalk](https://www.youtube.com/watch?v=d1OdHb6mM2A) — 104,000 views, 12x median, [Science Meets Sci-Fi Tyson](https://www.youtube.com/channel/UC4QN0R5ZSMBSLX9kxzkkE4w)
+- [I Believe Electron Spin Is Telling Us Space Is Not What We Think| Brian Greene](https://www.youtube.com/watch?v=qeOB9PU12Zk) — 99,954 views, 61x median, [quantum physics](https://www.youtube.com/channel/UCdRdkbS4927kblmGL4esiIw)
+- [The Creepiest Theories About What's Outside Our Universe](https://www.youtube.com/watch?v=2cjdTMIdaZk) — 88,292 views, 161x median, [Cosmic Hives](https://www.youtube.com/channel/UC1Z3-C1322nOnptw0j3Tbew)
+- [What Is Energy Made Of According to Quantum Physics?](https://www.youtube.com/watch?v=38ucGIg4f2w) — 87,287 views, 29x median, [Simply Physics](https://www.youtube.com/channel/UCpCTGqvVqUtYuMz6Kiadfaw)
+- [TINY WORLDS | The Incredible Lives of the Ocean’s Smallest Creatures | FULL DOCUMENTARY](https://www.youtube.com/watch?v=dxEfGwVUkww) — 87,000 views, 21x median, [The Ocean Planet](https://www.youtube.com/channel/UCFZ_h_YPm3lRy_Eg4mxqMfA)
+- [Scientists Found Evidence That Life on Earth May Have Begun Twice](https://www.youtube.com/watch?v=plIJ3JbUcCg) — 80,000 views, 14x median, [Sleepy Science Mysteries](https://www.youtube.com/channel/UC1V1vTmZIX_dVWonhi7GCAg)
 
 **industry_mining**
 
@@ -639,83 +522,49 @@ New channel = first listed upload at most 92 days ago, 30 or fewer videos, all v
 - [The Gold Buddha of Baguio: Roger Rojas vs Marcos and Yamashita's Gold](https://www.youtube.com/watch?v=T0DvOCwsjtM) — 61,016 views, 12x median, [History Uncovered Docs](https://www.youtube.com/channel/UCRuuekKnvGSpbYWRu6oKpZg)
 - [I Found Mysterious Structures On Top Of A Mountain...I Went To Investigate](https://www.youtube.com/watch?v=7WtqgkiBNlU) — 55,481 views, 24x median, [Western Adventures](https://www.youtube.com/channel/UCHVoO2cuBhiyEhPE6_XXjnA)
 - [Butchering a Narwhal to Feed an Arctic Village – Why Do Inuit Still Hunt It | Fishing Documentary](https://www.youtube.com/watch?v=MU0ohBPQwac) — 42,521 views, 11x median, [Farm And Ocean](https://www.youtube.com/channel/UCnTxGumOJ6iXpId6nwc957g)
-- [The Deathbed Map and Adolph Ruth's Skull - Lost Dutchman Mine](https://www.youtube.com/watch?v=I41lqt0S7GI) — 26,000 views, 5x median, [History Uncovered Docs](https://www.youtube.com/channel/UCRuuekKnvGSpbYWRu6oKpZg)
-- [Himmler's Hunt for Tacitus' Germania: The Lost Essinas Codex](https://www.youtube.com/watch?v=fWF8w2zwW9U) — 26,000 views, 5x median, [History Uncovered Docs](https://www.youtube.com/channel/UCRuuekKnvGSpbYWRu6oKpZg)
-- [Treasure Mountain’s Cursed Gold: LeBlanc’s Map and the Del Norte Cave](https://www.youtube.com/watch?v=9nvhmoqAKW0) — 24,250 views, 5x median, [History Uncovered Docs](https://www.youtube.com/channel/UCRuuekKnvGSpbYWRu6oKpZg)
-- [Arthur Evans Unearths Knossos: Linear B Tablets and the Minotaur Myth](https://www.youtube.com/watch?v=p-0P1-xR8rY) — 23,671 views, 5x median, [History Uncovered Docs](https://www.youtube.com/channel/UCRuuekKnvGSpbYWRu6oKpZg)
 - [Inside Japan's Massive Whaling Industry – How Giant Whales Are Hunted | Fishing Documentary](https://www.youtube.com/watch?v=xBdA0M6ddJQ) — 22,832 views, 6x median, [Farm And Ocean](https://www.youtube.com/channel/UCnTxGumOJ6iXpId6nwc957g)
-- [The Lost Face of God? Paul Bader and the Manapello Veronica](https://www.youtube.com/watch?v=LX7L_9Satzw) — 16,000 views, 3x median, [History Uncovered Docs](https://www.youtube.com/channel/UCRuuekKnvGSpbYWRu6oKpZg)
 - [I Found An Incredible Mining Complex In The Mountains](https://www.youtube.com/watch?v=8Ud7jsQXFWA) — 7,700 views, 3x median, [Western Adventures](https://www.youtube.com/channel/UCHVoO2cuBhiyEhPE6_XXjnA)
+- [Inside America's Forgotten Logging Mills | How Timber Became America's Foundation In The 1900s](https://www.youtube.com/watch?v=VZlycg2RvR4) — 6,765 views, 10x median, [Loggers Legacy](https://www.youtube.com/channel/UCAbRV8lJVVb204xpO-IbjIw)
+- [This Is How the Welsh Valleys Lived: 100 Years of Coal | Full Documentary](https://www.youtube.com/watch?v=8tEZhIMxTXk) — 4,722 views, 3x median, [Newton wfk](https://www.youtube.com/channel/UCaXKqT7j4u91OoQoYzIsFQA)
+- [Logging Machines & Timber Harvesting: How Trees Become Logs](https://www.youtube.com/watch?v=utfedhK0INI) — 1,662 views, 6x median, [Woodland Iron](https://www.youtube.com/channel/UCwlmbtWW3cEKgrqG9jN8M-Q)
+- [Why Did Ancient Humans Evolve In Africa   ?](https://www.youtube.com/watch?v=0hQgxNTiw5w) — 85 views, 21x median, [Nova Rush](https://www.youtube.com/channel/UCZSDXfGHprYHFkH_xyZwvVQ)
+- [How Did Humans Invent Steel?](https://www.youtube.com/watch?v=UunEQWV9mqw) — 37 views, 9x median, [Nova Rush](https://www.youtube.com/channel/UCZSDXfGHprYHFkH_xyZwvVQ)
 
-**maritime**
+**business_history**
 
-- [Reynisfjara: The Beautiful Beach That Kills Without Warning - 4K Video](https://www.youtube.com/watch?v=JwGBJRPL_zA) — 289,000 views, 55x median, [CB Media Travel](https://www.youtube.com/channel/UClerGNAQs_kKyD12ZVkj-Xw)
-- [The Black Sea: The Most Inhospitable Sea on Earth - 4K Documentary](https://www.youtube.com/watch?v=HwQWyWdaIB8) — 149,000 views, 28x median, [CB Media Travel](https://www.youtube.com/channel/UClerGNAQs_kKyD12ZVkj-Xw)
-- [Agulhas Current: The Deadliest Shipping Lane on Earth - 4K Documentary](https://www.youtube.com/watch?v=PkfpbSplgLs) — 145,532 views, 27x median, [CB Media Travel](https://www.youtube.com/channel/UClerGNAQs_kKyD12ZVkj-Xw)
-- [The Edmund Fitzgerald & The Inland Seas – Full PBS Documentary](https://www.youtube.com/watch?v=xTOXGK4DKwI) — 101,251 views, 5x median, [Culture Quest with Ian Grant](https://www.youtube.com/channel/UCmXOKhilfu3LIkrLgrtcUuw)
-- [Giant Ships: The Biggest Vessels Ever Lost at Sea - 4K Documentary](https://www.youtube.com/watch?v=cfBmJyki_sM) — 75,854 views, 14x median, [CB Media Travel](https://www.youtube.com/channel/UClerGNAQs_kKyD12ZVkj-Xw)
-- [The Truk Lagoon Project](https://www.youtube.com/watch?v=8mMG3KjtkWA) — 62,268 views, 16x median, [ Max Gleeson's Shipwrecks of the World](https://www.youtube.com/channel/UCi18NfQhzXbigv5xfaJq9gQ)
-- [Whirlpools: The Ocean’s Most Feared Trap - 4K Documentary](https://www.youtube.com/watch?v=1eONUzLx2Vc) — 50,403 views, 10x median, [CB Media Travel](https://www.youtube.com/channel/UClerGNAQs_kKyD12ZVkj-Xw)
-- [25 Unwritten Rules Sailors Learned the Hard Way on a 1960s U.S. Navy Destroyer](https://www.youtube.com/watch?v=G7UHFYZHb_I) — 48,474 views, 6x median, [American Navy Life Remembered](https://www.youtube.com/channel/UC2M4hGYezcw0meR1hGtbW8Q)
-- [The Loss of the SS Bombo](https://www.youtube.com/watch?v=YjJiPQspZrg) — 37,870 views, 10x median, [ Max Gleeson's Shipwrecks of the World](https://www.youtube.com/channel/UCi18NfQhzXbigv5xfaJq9gQ)
-- [The Wrecks of Rabaul](https://www.youtube.com/watch?v=MOU1cw3I6w0) — 33,154 views, 9x median, [ Max Gleeson's Shipwrecks of the World](https://www.youtube.com/channel/UCi18NfQhzXbigv5xfaJq9gQ)
-- [A Night Watch on a U.S. Navy Destroyer in 1966 — While Everyone Else Tried to Sleep](https://www.youtube.com/watch?v=ryd0XDsLXAw) — 33,040 views, 4x median, [American Navy Life Remembered](https://www.youtube.com/channel/UC2M4hGYezcw0meR1hGtbW8Q)
-- [A Young American Sailor’s First 24 Hours Aboard a Navy Destroyer in 1968](https://www.youtube.com/watch?v=wMkrheNBAwo) — 28,000 views, 3x median, [American Navy Life Remembered](https://www.youtube.com/channel/UC2M4hGYezcw0meR1hGtbW8Q)
-- [Shipwrecks of Sydney Harbour..Australian Maritime History](https://www.youtube.com/watch?v=DhYYVIRlqOI) — 26,000 views, 7x median, [ Max Gleeson's Shipwrecks of the World](https://www.youtube.com/channel/UCi18NfQhzXbigv5xfaJq9gQ)
-- [Mystery wreck north of Cairns, North Queensland](https://www.youtube.com/watch?v=oX4pB1HETz4) — 23,796 views, 6x median, [ Max Gleeson's Shipwrecks of the World](https://www.youtube.com/channel/UCi18NfQhzXbigv5xfaJq9gQ)
-- [In the wake of the SS Dunmore. NSW Maritime History](https://www.youtube.com/watch?v=M4ZsVg1X49M) — 19,000 views, 5x median, [ Max Gleeson's Shipwrecks of the World](https://www.youtube.com/channel/UCi18NfQhzXbigv5xfaJq9gQ)
+- [50 American Companies Everyone Knew in the 1970s — Then Vanished](https://www.youtube.com/watch?v=KtyulGBErik) — 389,000 views, 691x median, [The Made in USA Years](https://www.youtube.com/channel/UCjKo0VZEfuhDCOxjB9QoRZQ)
+- [The ENTIRE History of NETFLIX Explained in 14 Minutes || Brand Anatomy ](https://www.youtube.com/watch?v=b30QO5-_Esw) — 342,389 views, 59x median, [Brand Anatomy ](https://www.youtube.com/channel/UCmlWDbajWnuftsAGNm4IEng)
+- [20 Old American Tools You Should Never Pass Up at a Yard Sale](https://www.youtube.com/watch?v=8m04S54m4Ok) — 111,293 views, 198x median, [The Made in USA Years](https://www.youtube.com/channel/UCjKo0VZEfuhDCOxjB9QoRZQ)
+- [Former COO: Why Companies Suddenly Find Money When You Quit](https://www.youtube.com/watch?v=uF8vfUuZrtQ) — 100,229 views, 11x median, [Career Transformation Hub](https://www.youtube.com/channel/UCLU17Rcp_QQB81In4-Z-xqA)
+- [Former COO: Why Companies Hold You Accountable Without Giving You Authority](https://www.youtube.com/watch?v=Hmcdo-K0dqI) — 62,002 views, 7x median, [Career Transformation Hub](https://www.youtube.com/channel/UCLU17Rcp_QQB81In4-Z-xqA)
+- [10 Forgotten New York City Companies That Everyone Knew in the 1970s](https://www.youtube.com/watch?v=grrXgtaLUrI) — 34,885 views, 76x median, [Forgotten New York](https://www.youtube.com/channel/UC7g1LO3jvfdCgcZ66WHOOCQ)
+- [How an 18-Second Zoo Video Built a Billion-Dollar Empire || Explained in 12 Minutes ](https://www.youtube.com/watch?v=On-vjuxoYZM) — 20,330 views, 4x median, [Brand Anatomy ](https://www.youtube.com/channel/UCmlWDbajWnuftsAGNm4IEng)
+- [The Strange Business of Buying Companies That Have Already Failed](https://www.youtube.com/watch?v=zZo8Y9zomxU) — 15,691 views, 80x median, [Cash Autopsy](https://www.youtube.com/channel/UC-meqK9_LTEJRyKiEkhTZXQ)
+- [15 American Companies Whose Products Lasted 50 Years, Then Vanished](https://www.youtube.com/watch?v=4ZIVaHMPDV4) — 14,981 views, 58x median, [The Factories That Built Us](https://www.youtube.com/channel/UCP6WpzOTkZgZEcIBSEsidxA)
+- [10 New York Restaurant Chains We Grew Up With — Where Did They Go?](https://www.youtube.com/watch?v=CqtZG_vObos) — 8,660 views, 19x median, [Forgotten New York](https://www.youtube.com/channel/UC7g1LO3jvfdCgcZ66WHOOCQ)
+- [10 New York Railroads Your Grandfather Knew — Then Vanished](https://www.youtube.com/watch?v=ONrhg_jftNk) — 8,552 views, 19x median, [Forgotten New York](https://www.youtube.com/channel/UC7g1LO3jvfdCgcZ66WHOOCQ)
+- [40 American Brands That Once Owned Every Main Street — Then Disappeared](https://www.youtube.com/watch?v=6n-RDEED55Y) — 8,000 views, 14x median, [The Made in USA Years](https://www.youtube.com/channel/UCjKo0VZEfuhDCOxjB9QoRZQ)
+- [Why Some Stores Refund You Without Taking the Product Back](https://www.youtube.com/watch?v=5SjdIt0b1_s) — 5,468 views, 28x median, [Cash Autopsy](https://www.youtube.com/channel/UC-meqK9_LTEJRyKiEkhTZXQ)
+- [The ENTIRE History of ASML in 12 Minutes](https://www.youtube.com/watch?v=RajHSenTqjc) — 4,788 views, 14x median, [Billed To You](https://www.youtube.com/channel/UC3dI5PIKlGDMjhJ54bbOQlQ)
+- [15 American Tool Brands Your Grandfather Trusted: The Names Survived, the Factories Didn’t](https://www.youtube.com/watch?v=zv8206rEvuE) — 2,060 views, 8x median, [The Factories That Built Us](https://www.youtube.com/channel/UCP6WpzOTkZgZEcIBSEsidxA)
 
-**military_history**
+**everyday_life**
 
-- [The ENTIRE History of the Vietnam War in 17 Minutes](https://www.youtube.com/watch?v=OqKTrSlQXSA) — 986,998 views, 41x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
-- [The Six Day War Explained (Day by Day)](https://www.youtube.com/watch?v=fGNqaRLYUpo) — 881,637 views, 182x median, [Battle Calendar](https://www.youtube.com/channel/UCJvS3kGOHsyej5OP9qunupg)
-- [They Asked Rundstedt What Surprised Germany About Russia. He Named One Thing.](https://www.youtube.com/watch?v=tvIE2G2IZwQ) — 460,852 views, 39x median, [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ)
-- [Every Major War and How It Ended](https://www.youtube.com/watch?v=kglaEKjC0bc) — 372,606 views, 20x median, [History Suitcase](https://www.youtube.com/channel/UC483L4SuemzQWgvArrFrXqw)
-- [The Korean War Explained in 17 Minutes](https://www.youtube.com/watch?v=Kl6j9ECLSEQ) — 291,952 views, 12x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
-- [U.S. ARMY IN WORLD WAR II: The Force That Fought Across Europe and the Pacific | History Documentary](https://www.youtube.com/watch?v=IPl1TRTvnn8) — 221,068 views, 392x median, [Armies Of History](https://www.youtube.com/channel/UCcYCfk23-EVIx0hUf4zza6w)
-- [They Asked Rundstedt Why Germany Let the British Army Escape at Dunkirk. He Named One Order.](https://www.youtube.com/watch?v=07ypeEs0Le4) — 158,651 views, 13x median, [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ)
-- [3000 Years of Israel History in 49 Minutes](https://www.youtube.com/watch?v=_VTribjIjHc) — 119,541 views, 6x median, [History Suitcase](https://www.youtube.com/channel/UC483L4SuemzQWgvArrFrXqw)
-- [The War in Afghanistan Explained in 17 Minutes](https://www.youtube.com/watch?v=WZSGmI1m-GI) — 111,055 views, 5x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
-- [The ENTIRE History of the Afrika Korps in 13 Minutes](https://www.youtube.com/watch?v=p0x5yfbwo-I) — 108,000 views, 4x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
-- [The ENTIRE History of the Luftwaffe in 14 Minutes](https://www.youtube.com/watch?v=6bW0yKgcljI) — 106,000 views, 4x median, [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A)
-- [American Revolution: The Battle of Kings Mountain, 1780](https://www.youtube.com/watch?v=_2LgU06saUU) — 82,391 views, 138x median, [Forgotten Valor](https://www.youtube.com/channel/UCOt4zLyfqEN2-e8e6xp1N6w)
-- [Nazi Leaders Reveal Why Germany REALLY Lost WW2 (Full Documentary)](https://www.youtube.com/watch?v=j8yX8eSADXE) — 71,519 views, 6x median, [Reich on Record](https://www.youtube.com/channel/UCT_2Y5mmAwVB3ZXwp5AnOVQ)
-- [Did Hitler Almost Win WW2?](https://www.youtube.com/watch?v=Nf3RaTQYlwQ) — 63,000 views, 8x median, [History Nerds](https://www.youtube.com/channel/UCH_yg50P7uflAFkYRlwf4gg)
-- [How Britain Lost the World's Money to America (Bretton Woods 1944) Documentary History](https://www.youtube.com/watch?v=dwFr2tGUBbg) — 47,236 views, 34x median, [TheDeclassifiedPast](https://www.youtube.com/channel/UC0uU92xGlrMUi4HHPes3Inw)
-
-**nature_weather**
-
-- [The Storm That Buried America Alive: The 1993 Super Blizzard](https://www.youtube.com/watch?v=f2pxtPRGIhI) — 219,000 views, 24x median, [321 MPH](https://www.youtube.com/channel/UCI09lptkCs_cL4dUC5FUhqA)
-- [The Storm That Buried America's Biggest Cities Alive — The Great Blizzard of 1888](https://www.youtube.com/watch?v=awrZFNieeWo) — 156,352 views, 17x median, [321 MPH](https://www.youtube.com/channel/UCI09lptkCs_cL4dUC5FUhqA)
-- [Into the Unknown: The First Expedition to Earth’s Last Unexplored Place  - Full Nature Documentary](https://www.youtube.com/watch?v=Ooy-YWfiIvU) — 123,000 views, 135x median, [Easy Documentary Nature](https://www.youtube.com/channel/UCU46OjqSzu4IDAWiruWYuYQ)
-- [The Scariest Tornado of All Time - Cordova](https://www.youtube.com/watch?v=Ux39f3af8qQ) — 84,000 views, 9x median, [321 MPH](https://www.youtube.com/channel/UCI09lptkCs_cL4dUC5FUhqA)
-- [The Hurricane That Made 117 Tornadoes in 24 Hours - Ivan](https://www.youtube.com/watch?v=O0rCykgPcuQ) — 43,706 views, 5x median, [321 MPH](https://www.youtube.com/channel/UCI09lptkCs_cL4dUC5FUhqA)
-- [The Winter That Buried Colonial America — The Great Snow of 1717](https://www.youtube.com/watch?v=q_NmPV8CHHs) — 31,750 views, 4x median, [321 MPH](https://www.youtube.com/channel/UCI09lptkCs_cL4dUC5FUhqA)
-- [Himalayan Gold: The Strange Fungus Worth More Than Gold - Full Nature Documentary](https://www.youtube.com/watch?v=72O_Yo8mS3I) — 14,263 views, 16x median, [Easy Documentary Nature](https://www.youtube.com/channel/UCU46OjqSzu4IDAWiruWYuYQ)
-- [The Lost World of Madagascar - Part 1: Into the Stone Forest - Full Nature Documentary](https://www.youtube.com/watch?v=DezqqBV_aic) — 11,000 views, 12x median, [Easy Documentary Nature](https://www.youtube.com/channel/UCU46OjqSzu4IDAWiruWYuYQ)
-- [The Forest Doctor: How One Bird Keeps an Entire Forest Alive - Full Nature Documentary](https://www.youtube.com/watch?v=4EvQwaVmPiA) — 8,200 views, 9x median, [Easy Documentary Nature](https://www.youtube.com/channel/UCU46OjqSzu4IDAWiruWYuYQ)
-- [Life in Montana: Surviving in America’s Wild North - Full Nature Documentary](https://www.youtube.com/watch?v=moBIuMsR_IA) — 7,400 views, 8x median, [Easy Documentary Nature](https://www.youtube.com/channel/UCU46OjqSzu4IDAWiruWYuYQ)
-- [Wild Australia: Mating, Rivalry and the Fight for Love - Full Nature Documentary](https://www.youtube.com/watch?v=dRH68T741bo) — 4,600 views, 5x median, [Easy Documentary Nature](https://www.youtube.com/channel/UCU46OjqSzu4IDAWiruWYuYQ)
-- [The Lost World of Madagascar - Part 2: Secrets of the Last Wilderness - Full Nature Documentary](https://www.youtube.com/watch?v=9fhuc8Q9-JM) — 4,500 views, 5x median, [Easy Documentary Nature](https://www.youtube.com/channel/UCU46OjqSzu4IDAWiruWYuYQ)
-- [Which Country Has the Most Volcanoes? (USA vs Japan vs Indonesia)](https://www.youtube.com/watch?v=zeO5CB4I2jI) — 318 views, 7x median, [Disaster Archives Documentary](https://www.youtube.com/channel/UCC2ISqgtB9e4fChIr9tq3Zg)
-
-**nostalgia**
-
-- [100 Things From 1980s America We'll Never See Again](https://www.youtube.com/watch?v=JwzHpwCzVMk) — 453,000 views, 300x median, [Lost America](https://www.youtube.com/channel/UC05uTJXL8gLnxPwqUXUZebQ)
-- [Every Childhood Snack That Was Actually Dangerous](https://www.youtube.com/watch?v=VPBpBG6ss84) — 341,000 views, 26x median, [Food Mark](https://www.youtube.com/channel/UCLO0jqgEPIhF4FFran41tlg)
-- [10 Famous MTV Songs From 1980s People Didn’t Realize Were Filthy](https://www.youtube.com/watch?v=-dGJPb9s4d0) — 293,555 views, 45x median, [Nostalgicologist](https://www.youtube.com/channel/UClfnvPXNrvfcWB8kSwR-8VQ)
-- [1980-1989 nostalgia vibes ~nostalgia playlist](https://www.youtube.com/watch?v=31syVP9Vuo4) — 281,000 views, 186x median, [Amazing Playlist](https://www.youtube.com/channel/UCeH8Dui8hx_JHtmdn6zdy-Q)
-- [10 Forgotten Store-Brand Guns — And Who REALLY Made Them](https://www.youtube.com/watch?v=wIjAh6gUyyE) — 253,848 views, 30x median, [Forgotten American Weapons](https://www.youtube.com/channel/UC5vH3Goef09AUi6sZKtbBng)
-- [30 Forgotten American Companies That Once Dominated the World](https://www.youtube.com/watch?v=_-fSkbERuYI) — 243,000 views, 106x median, [When American Brands Ruled the World](https://www.youtube.com/channel/UCIbS6dudwaYbJ0vwBnGgtCA)
-- [Every Dangerous 90s TV Dinner They Tried to Hide Explained](https://www.youtube.com/watch?v=ZdGEunjpxIU) — 168,423 views, 13x median, [Food Mark](https://www.youtube.com/channel/UCLO0jqgEPIhF4FFran41tlg)
-- [Every Toxic School Lunch That Poisoned A Generation Explained](https://www.youtube.com/watch?v=kGIlPVGyukM) — 162,000 views, 12x median, [Food Mark](https://www.youtube.com/channel/UCLO0jqgEPIhF4FFran41tlg)
-- [10 WORST 1980s Music Videos Ever Aired on MTV](https://www.youtube.com/watch?v=W9u2Zl-LQhk) — 144,087 views, 22x median, [Nostalgicologist](https://www.youtube.com/channel/UClfnvPXNrvfcWB8kSwR-8VQ)
-- [100 Things From 1960s America We'll Never See Again](https://www.youtube.com/watch?v=1IFwT2AC4uY) — 126,000 views, 83x median, [Lost America](https://www.youtube.com/channel/UC05uTJXL8gLnxPwqUXUZebQ)
-- [15 Forgotten American Air Rifles Built to Hunt — Not Just Shoot Tin Cans](https://www.youtube.com/watch?v=YXApPhigSI4) — 85,000 views, 10x median, [Forgotten American Weapons](https://www.youtube.com/channel/UC5vH3Goef09AUi6sZKtbBng)
-- [Every Childhood Food That Was Actually Dangerous Explained](https://www.youtube.com/watch?v=MhDoSFl5SyE) — 83,004 views, 6x median, [Food Mark](https://www.youtube.com/channel/UCLO0jqgEPIhF4FFran41tlg)
-- [10 Gun-Storage Mistakes That Can Ruin the Weapon You're Counting On](https://www.youtube.com/watch?v=CLCLcRXwXVo) — 82,000 views, 10x median, [Forgotten American Weapons](https://www.youtube.com/channel/UC5vH3Goef09AUi6sZKtbBng)
-- [12 Songs From 1980s Kids Today Would Never Understand](https://www.youtube.com/watch?v=JPi8i3eKU18) — 81,600 views, 12x median, [Nostalgicologist](https://www.youtube.com/channel/UClfnvPXNrvfcWB8kSwR-8VQ)
-- [30 Forgotten American Car Brands That Once Ruled the World's Roads](https://www.youtube.com/watch?v=ye4c0HgT4UQ) — 81,000 views, 35x median, [When American Brands Ruled the World](https://www.youtube.com/channel/UCIbS6dudwaYbJ0vwBnGgtCA)
+- [A Day in 1926 America: How Ordinary Families Lived Exactly 100 Years Ago](https://www.youtube.com/watch?v=myWb_NuP6RA) — 626,297 views, 151x median, [Back in Time](https://www.youtube.com/channel/UCFU0fJOB4cXWeqG1pwhcg4g)
+- [A Grocery Trip in 1926 America: How Ordinary Families Bought Food 100 Years Ago](https://www.youtube.com/watch?v=HkPd11kHgIk) — 292,360 views, 70x median, [Back in Time](https://www.youtube.com/channel/UCFU0fJOB4cXWeqG1pwhcg4g)
+- [Life Inside a 1750 Colonial Farmhouse During the Hardest Winter | History for Sleep](https://www.youtube.com/watch?v=dpU_3YPiXs0) — 121,000 views, 36x median, [Sleepy Lost World](https://www.youtube.com/channel/UCUd4r3dx7qISkHklC_oB16w)
+- [A Day in 1933 America: How Ordinary Families Survived the Great Depression](https://www.youtube.com/watch?v=dNo0Y29YhbM) — 109,048 views, 26x median, [Back in Time](https://www.youtube.com/channel/UCFU0fJOB4cXWeqG1pwhcg4g)
+- [How an Ordinary Family Survived the Great Blizzard of 1888 | History for Sleep](https://www.youtube.com/watch?v=rjvIB2QUhis) — 102,557 views, 31x median, [Sleepy Lost World](https://www.youtube.com/channel/UCUd4r3dx7qISkHklC_oB16w)
+- [How People Slept Inside a Medieval Tower in Winter | History for Sleep](https://www.youtube.com/watch?v=EUbSidMIZLw) — 84,000 views, 30x median, [Sleepy Quiet Historian](https://www.youtube.com/channel/UClNq-P2k7NowmhK5ZOoAK9Q)
+- [15 Places Poor Families Secretly Lived in the Great Depression — 3 of Them Were Deadly](https://www.youtube.com/watch?v=-sR4yPB_daw) — 49,000 views, 54x median, [Forgotten American Hearth](https://www.youtube.com/channel/UCVk_24PSpl5tFLylpc_PhQw)
+- [What It Was Like Living All Winter in a Tiny Frontier Cabin | Relaxing History to Fall Asleep](https://www.youtube.com/watch?v=UulU4ZxPqj4) — 48,303 views, 13x median, [Gentle History for Deep Sleep](https://www.youtube.com/channel/UCvKQJAY8-FXC2g0TycIea9w)
+- [How Pioneer Families Turned a Covered Wagon Into a Winter Home | History for Sleep](https://www.youtube.com/watch?v=lIHlVk5qHCI) — 45,506 views, 23x median, [History That Makes You Sleepy](https://www.youtube.com/channel/UCXkj4Q95PJVlWUW5A_oTb6A)
+- [What Daily Life Was REALLY Like in America in 1776  | Relaxing History to Fall Asleep](https://www.youtube.com/watch?v=D4CdU7nCdKU) — 41,129 views, 11x median, [Whispered History](https://www.youtube.com/channel/UCsI1TDZhpiJdZulaA1xQtSw)
+- [What Life Was Like Living ON Medieval London Bridge, 1350 | History for Sleep](https://www.youtube.com/watch?v=YsV1uhdSXjo) — 38,908 views, 14x median, [Sleepy Quiet Historian](https://www.youtube.com/channel/UClNq-P2k7NowmhK5ZOoAK9Q)
+- [What Everyday Life Was REALLY Like in 1840s America | Relaxing History to Fall Asleep](https://www.youtube.com/watch?v=wu5yFsy4vds) — 33,833 views, 9x median, [Whispered History](https://www.youtube.com/channel/UCsI1TDZhpiJdZulaA1xQtSw)
+- [What Was Life Really Like on the Oregon Trail in 1843? | Relaxing History to Fall Asleep](https://www.youtube.com/watch?v=zKrWLj5n_qo) — 30,000 views, 8x median, [Whispered History](https://www.youtube.com/channel/UCsI1TDZhpiJdZulaA1xQtSw)
+- [How a Victorian Mansion Kept WARM in Freezing Winters | History for Sleep](https://www.youtube.com/watch?v=9QeZFDZXOm4) — 26,910 views, 8x median, [Sleepy Lost World](https://www.youtube.com/channel/UCUd4r3dx7qISkHklC_oB16w)
+- [The Strange Way England Got Its First King in the Dark Ages | History for Sleep](https://www.youtube.com/watch?v=EFBEA_ztpTw) — 21,000 views, 7x median, [Sleepy Quiet Historian](https://www.youtube.com/channel/UClNq-P2k7NowmhK5ZOoAK9Q)
 
 **old_trades_machines**
 
@@ -724,60 +573,22 @@ New channel = first listed upload at most 92 days ago, 30 or fewer videos, all v
 - [20 American Companies Still Making Things in America After 100 Years](https://www.youtube.com/watch?v=9304b8HijLY) — 79,681 views, 15x median, [When America Made Everything](https://www.youtube.com/channel/UCgYTGQaaVl--ma4BOX41-MA)
 - [30 American Factories That Once Ran 24 Hours a Day — Now Completely Silent](https://www.youtube.com/watch?v=prRjaoT4E5U) — 67,000 views, 13x median, [When America Made Everything](https://www.youtube.com/channel/UCgYTGQaaVl--ma4BOX41-MA)
 - [The LOST Doorstep Characters: If You Grew Up in the 1960s, You’ll Remember](https://www.youtube.com/watch?v=EenG2DtZPBM) — 53,000 views, 5x median, [Yesterday UK](https://www.youtube.com/channel/UCTzyb0vKqGdLQx8gbDCuvWA)
-- [30 American Factories So Big They Needed Their Own Railroads — Now Completely Silent](https://www.youtube.com/watch?v=O8bPeIsS6f0) — 35,000 views, 7x median, [When America Made Everything](https://www.youtube.com/channel/UCgYTGQaaVl--ma4BOX41-MA)
 - [Inside 1960s Britain: The Dirty Reality of Our working class Most Famous Pubs](https://www.youtube.com/watch?v=sqi5zuO5mV4) — 33,000 views, 3x median, [Yesterday UK](https://www.youtube.com/channel/UCTzyb0vKqGdLQx8gbDCuvWA)
-- [25 American Appliance Makers Whose Machines Still Run After the Company Disappeared](https://www.youtube.com/watch?v=X1_HxlE7aWc) — 21,000 views, 4x median, [When America Made Everything](https://www.youtube.com/channel/UCgYTGQaaVl--ma4BOX41-MA)
-- [25 Ohio Factories That Made Everything America Needed — Then Went Silent](https://www.youtube.com/watch?v=fCX3pFXv8oU) — 20,000 views, 4x median, [When America Made Everything](https://www.youtube.com/channel/UCgYTGQaaVl--ma4BOX41-MA)
 - [The 10 Best Vintage Sewing Machines Ever Made (Ranked)](https://www.youtube.com/watch?v=jX9x448xNjc) — 15,000 views, 39x median, [Stitch & Steel](https://www.youtube.com/channel/UCtx95WECAWxDbGpF8NnjDmw)
 - [20 Forgotten Mall Stores Every 1970s Kid Remembers](https://www.youtube.com/watch?v=Q1fUpBm8Lko) — 5,334 views, 105x median, [Back to Old America](https://www.youtube.com/channel/UCW3IgTWq9IZ_c_j2lx6srxA)
 - [Every Singer Model Ranked From Worst to Best](https://www.youtube.com/watch?v=LtlHDj5Q7NE) — 5,000 views, 13x median, [Stitch & Steel](https://www.youtube.com/channel/UCtx95WECAWxDbGpF8NnjDmw)
 - [How to Tell If Your Old Craftsman Tools Are Actually Worth Money — Part 2 (10 MORE Marks to Check)](https://www.youtube.com/watch?v=Vyg0gSxk72s) — 4,991 views, 11x median, [BeSafe](https://www.youtube.com/channel/UCpjB-tmivxv-D5pQ-6huDrw)
 - [The 7 Worst Sewing Machines Ever Sold to American Homes](https://www.youtube.com/watch?v=9paqbuvk4dE) — 4,200 views, 11x median, [Stitch & Steel](https://www.youtube.com/channel/UCtx95WECAWxDbGpF8NnjDmw)
 - [10 Rusty Old Farm Tools Worth Big Money! in 2026 (Never Toss These Away!)](https://www.youtube.com/watch?v=6NGPMLFw9jc) — 2,800 views, 4x median, [Graham's Handyman Antiques](https://www.youtube.com/channel/UCW9tLQiSA-piy7fBAWFhIdA)
-
-**old_west_frontier**
-
-- [Bonnie and Clyde Were WAY Worse Than the Movie Showed](https://www.youtube.com/watch?v=4izklOHFKzc) — 915,908 views, 261x median, [History in Moments](https://www.youtube.com/channel/UChZPk90Cq3FY8Sqdixqk-wg)
-- [Pioneer Woman Born in 1846 Talks About the Wagon Train That Abandoned Her - Enhanced Audio](https://www.youtube.com/watch?v=TBF5ory5vtU) — 556,000 views, 129x median, [Parallax Shift - 1800s](https://www.youtube.com/channel/UCIKOMDHW0S5JTBLB2kFTUeg)
-- [Frontier Wife Born in 1846 Talks About the Secret That Killed Her Marriage - Enhanced Audio](https://www.youtube.com/watch?v=JgSYii3uGLM) — 418,477 views, 97x median, [Parallax Shift - 1800s](https://www.youtube.com/channel/UCIKOMDHW0S5JTBLB2kFTUeg)
-- [How One Native American Tribe Ruled an Empire Bigger Than France](https://www.youtube.com/watch?v=48NH5lxLMKk) — 315,772 views, 253x median, [History for Sleep](https://www.youtube.com/channel/UCcXWEkmQOBQxAWcJ_r1TKDw)
-- [The Wars Native Americans Fought Before Europeans Arrived | History for Sleep](https://www.youtube.com/watch?v=NcytGbEwIv0) — 158,880 views, 127x median, [History for Sleep](https://www.youtube.com/channel/UCcXWEkmQOBQxAWcJ_r1TKDw)
-- [Orphan Train Survivor Born in 1857 Talks About the Family That Worked Her Like a Slave](https://www.youtube.com/watch?v=w0eYVPgLVdg) — 153,000 views, 36x median, [Parallax Shift - 1800s](https://www.youtube.com/channel/UCIKOMDHW0S5JTBLB2kFTUeg)
-- [What You Could Actually Buy in a Wild West General Store #frontierlife  #wildwest  #americanhistory](https://www.youtube.com/watch?v=NOEftZyVb4w) — 59,000 views, 139x median, [Beyond the Sand](https://www.youtube.com/channel/UCLd1UNt2nmtmsVIAXWHn7Uw)
-- [10 Old West Myths That Are Completely Fake But People Still Believes](https://www.youtube.com/watch?v=3iQBCg4Z_bA) — 40,279 views, 78x median, [Salbrity](https://www.youtube.com/channel/UCMN_P_eIeCO00UvPTVg_wqA)
-- [The Bronze Age Civilization That Survived the Collapse](https://www.youtube.com/watch?v=hM6_CmE2R38) — 38,000 views, 30x median, [History for Sleep](https://www.youtube.com/channel/UCcXWEkmQOBQxAWcJ_r1TKDw)
-- [Frontier Wife Born in 1846 Talks About the Man Who Abandoned Her in Indian Territory - Enhanced](https://www.youtube.com/watch?v=qxwu1UmDciI) — 35,000 views, 8x median, [Parallax Shift - 1800s](https://www.youtube.com/channel/UCIKOMDHW0S5JTBLB2kFTUeg)
-- [Pioneer Woman Born in 1844 Talks About the Man Who Sold Her Children - Enhanced Audio](https://www.youtube.com/watch?v=dVwh8w2NYwU) — 20,000 views, 5x median, [Parallax Shift - 1800s](https://www.youtube.com/channel/UCIKOMDHW0S5JTBLB2kFTUeg)
-- [Every Great Native American Nation and How It Fell](https://www.youtube.com/watch?v=JRGcUpPGhZo) — 19,287 views, 15x median, [History for Sleep](https://www.youtube.com/channel/UCcXWEkmQOBQxAWcJ_r1TKDw)
-- [The Native American Rebellion That Drove Spain Out of New Mexico](https://www.youtube.com/watch?v=efrAjSzWiqk) — 18,991 views, 15x median, [History for Sleep](https://www.youtube.com/channel/UCcXWEkmQOBQxAWcJ_r1TKDw)
-- [Hollywood Lied About Wells Fargo — The Real Story Is Far More Brutal](https://www.youtube.com/watch?v=nyJUTrnPj6Y) — 18,000 views, 5x median, [History in Moments](https://www.youtube.com/channel/UChZPk90Cq3FY8Sqdixqk-wg)
-- [09 STAGECOACH Travel in the OLD WEST Was WORSE Than You Think](https://www.youtube.com/watch?v=ixEtktL3lVE) — 17,000 views, 5x median, [History in Moments](https://www.youtube.com/channel/UChZPk90Cq3FY8Sqdixqk-wg)
-
-**railroads**
-
-- [Why Railroads Leave Old Ties Lying by the Tracks](https://www.youtube.com/watch?v=ea4gHnw7BPU) — 394,561 views, 152x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
-- [Why Railroads Leave Rails Lying in the Grass?](https://www.youtube.com/watch?v=muiy6Li9jrw) — 186,000 views, 72x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
-- [Why Railroad Bridges Have Extra Rails Down the Middle](https://www.youtube.com/watch?v=3S9UoHocnt8) — 181,484 views, 70x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
-- [Why Railroads Don't Pick Up Their Old Spikes](https://www.youtube.com/watch?v=eAc_hw_7DDE) — 144,479 views, 56x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
-- [10 Giant Locomotives Built To Haul Impossible Trains](https://www.youtube.com/watch?v=yKmXXeEOaJg) — 122,000 views, 30x median, [Railway Giants](https://www.youtube.com/channel/UCApY49aGFpUawY0bJT6Xrjw)
-- [Why Brand-New Cars Ride in Rusty-Looking Freight Cars](https://www.youtube.com/watch?v=4lBIB633tA4) — 120,232 views, 46x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
-- [Why Railroads Leave Old Spikes Scattered Beside the Tracks](https://www.youtube.com/watch?v=tAY6CPPofE8) — 103,000 views, 83x median, [American Ironworks](https://www.youtube.com/channel/UC4_71Fpwff5QjGP0LaX_04A)
-- [Why Railroads Leave Piles of Old Ties Beside the Tracks for Years](https://www.youtube.com/watch?v=vKCAHWNAIug) — 70,000 views, 57x median, [American Ironworks](https://www.youtube.com/channel/UC4_71Fpwff5QjGP0LaX_04A)
-- [The PRR S-2: The Steam Locomotive That Was Supposed to Change American Railroads](https://www.youtube.com/watch?v=n7TRA7cJ144) — 65,614 views, 18x median, [The American Sidefile ](https://www.youtube.com/channel/UC8AUfpcF_qbhZov1Y3AfLfw)
-- [10 Ugliest Locomotives That Were Actually Brilliant](https://www.youtube.com/watch?v=MZ_MOG7jNQs) — 47,601 views, 12x median, [Railway Giants](https://www.youtube.com/channel/UCApY49aGFpUawY0bJT6Xrjw)
-- [Why Amtrak Has to Wait for Freight Trains](https://www.youtube.com/watch?v=yUyKbt61QkM) — 47,000 views, 18x median, [Rail Mechanics](https://www.youtube.com/channel/UC_Z9gDxFg12-tzXgEchFLVw)
-- [The Rise and Fall of Australia's Most Luxurious Train: Spirit of Progress](https://www.youtube.com/watch?v=YMfYKaMUqsc) — 42,334 views, 6x median, [Australia’s Lost Journeys](https://www.youtube.com/channel/UCCmhlPsWzto9gYJurK7CnRQ)
-- [10 Locomotives That Looked Completely Wrong — But Worked](https://www.youtube.com/watch?v=HJxURVQcKuk) — 39,000 views, 9x median, [Railway Giants](https://www.youtube.com/channel/UCApY49aGFpUawY0bJT6Xrjw)
-- [The LNER W1 "Hush-Hush": Gresley's Revolutionary Steam Experiment That Never Quite Worked](https://www.youtube.com/watch?v=nrNRE76opWQ) — 32,349 views, 5x median, [The Hidden History](https://www.youtube.com/channel/UC7pB_w90u_cZO3lS-a5ZZJA)
-- [10 Weirdest Locomotives That Engineers Actually Put Into Service](https://www.youtube.com/watch?v=HgEgmmbCszQ) — 31,000 views, 8x median, [Railway Giants](https://www.youtube.com/channel/UCApY49aGFpUawY0bJT6Xrjw)
+- [10 Old Oil Cans in Your Garage Worth Thousands! (Don't Throw These Away!)](https://www.youtube.com/watch?v=xMmKYMbtdxc) — 2,400 views, 3x median, [Graham's Handyman Antiques](https://www.youtube.com/channel/UCW9tLQiSA-piy7fBAWFhIdA)
+- [He Sold His Dad's Craftsman Set for $60. One Wrench Resold for $900.](https://www.youtube.com/watch?v=SCxWaiv3HkE) — 2,200 views, 5x median, [BeSafe](https://www.youtube.com/channel/UCpjB-tmivxv-D5pQ-6huDrw)
+- [9 Cheap Garage Sale Tools Old-School Mechanics Grab Before Anyone Else](https://www.youtube.com/watch?v=gFifLemH2Is) — 1,891 views, 4x median, [BeSafe](https://www.youtube.com/channel/UCpjB-tmivxv-D5pQ-6huDrw)
 
 **roads_infrastructure**
 
 - [The Last Traffic Lights Between Sydney and Brisbane Are About to Go. The Old Highway Is Still There](https://www.youtube.com/watch?v=heAGJ9Ui-nU) — 153,564 views, 7x median, [Old Deviation](https://www.youtube.com/channel/UCOrS2O4r0GBkfW4OZDsKhrQ)
 - [Why the Road From Sydney to Newcastle Went 29 km the Long Way Round](https://www.youtube.com/watch?v=Dn2pjtNCa8A) — 116,288 views, 6x median, [Old Deviation](https://www.youtube.com/channel/UCOrS2O4r0GBkfW4OZDsKhrQ)
 - [Convicts Spent Ten Years Building a Road North From Sydney. Then the First Steamship Arrived](https://www.youtube.com/watch?v=6tE84xrOh5k) — 106,470 views, 5x median, [Old Deviation](https://www.youtube.com/channel/UCOrS2O4r0GBkfW4OZDsKhrQ)
-- [NSW Built Both Ends of a Railway Bridge in 1985 and Never Joined Them](https://www.youtube.com/watch?v=oqCwF0sMzQg) — 76,324 views, 4x median, [Old Deviation](https://www.youtube.com/channel/UCOrS2O4r0GBkfW4OZDsKhrQ)
-- [Australia’s Longest Bridge Was Failing Within a Year and Its Piers Are Still in the River](https://www.youtube.com/watch?v=biUCWBJWkrc) — 76,000 views, 4x median, [Old Deviation](https://www.youtube.com/channel/UCOrS2O4r0GBkfW4OZDsKhrQ)
 - [The Entire Story of The Lincoln Highway in 11 Minutes!](https://www.youtube.com/watch?v=ljijmW-En3E) — 52,000 views, 60x median, [For Old Times Sake](https://www.youtube.com/channel/UC3d_8NWC4B6FPPU0C1eGZZg)
 - [He Built a Three-Ton Stove Inside His Sod House — Then the Freeze Hit](https://www.youtube.com/watch?v=zw2xhx0brCg) — 34,731 views, 85x median, [Emberwood History](https://www.youtube.com/channel/UCPGz2i30XkQ-MfkNDv9leYw)
 - [Horrors of Driving Route 66 in 1955](https://www.youtube.com/watch?v=D2wFr9KdS7w) — 30,195 views, 35x median, [For Old Times Sake](https://www.youtube.com/channel/UC3d_8NWC4B6FPPU0C1eGZZg)
@@ -786,92 +597,37 @@ New channel = first listed upload at most 92 days ago, 30 or fewer videos, all v
 - [They Could Have Bypassed Route 30. They Widened It Instead](https://www.youtube.com/watch?v=UsfVEGcTX9E) — 12,103 views, 25x median, [RoadExplorerUSA](https://www.youtube.com/channel/UCI7HVVlWz-UPvUA7Vmh2beQ)
 - [He Dug a 40-Foot Tunnel to a Tiny Shed — Then the Locusts Came](https://www.youtube.com/watch?v=J9iiMJyBSjs) — 11,666 views, 29x median, [Emberwood History](https://www.youtube.com/channel/UCPGz2i30XkQ-MfkNDv9leYw)
 - [Why US 22 Abandoned Its Original Route Through Reading](https://www.youtube.com/watch?v=CG2_oXQ_b4o) — 11,017 views, 23x median, [RoadExplorerUSA](https://www.youtube.com/channel/UCI7HVVlWz-UPvUA7Vmh2beQ)
-- [The Story of The Last Steam Locomotive Built in America](https://www.youtube.com/watch?v=niBcitn89yk) — 9,400 views, 11x median, [For Old Times Sake](https://www.youtube.com/channel/UC3d_8NWC4B6FPPU0C1eGZZg)
-- [Lancaster’s Traffic Nightmare — Why They Finally Built a Bypass](https://www.youtube.com/watch?v=bcjMp1oHbs4) — 6,897 views, 14x median, [RoadExplorerUSA](https://www.youtube.com/channel/UCI7HVVlWz-UPvUA7Vmh2beQ)
+- [Crazy Horse Memorial: 75 Years, $100 Million, and the Lakota Leaders Who Were Never Finished](https://www.youtube.com/watch?v=XFtDkCqILWI) — 3,700 views, 82x median, [The Grand Construction](https://www.youtube.com/channel/UChN6e4S2RAI9T-NyH5KKoWw)
+- [World Trade Center: The Towers Built With Poison](https://www.youtube.com/watch?v=7gvMLb7XWEs) — 1,800 views, 40x median, [The Grand Construction](https://www.youtube.com/channel/UChN6e4S2RAI9T-NyH5KKoWw)
+- [Damascus Steel   The Lost Recipe Nobody Could Copy](https://www.youtube.com/watch?v=_ydDQXQwZGY) — 1,300 views, 23x median, [Makerlore](https://www.youtube.com/channel/UCuzgc7sD_J0YVs26-Zvwngg)
+- [One Wrong Step, 800 Feet Down: The True Cost of the New River Gorge Bridge](https://www.youtube.com/watch?v=EdJilAmrZfQ) — 1,100 views, 24x median, [The Grand Construction](https://www.youtube.com/channel/UChN6e4S2RAI9T-NyH5KKoWw)
 
-**science**
+**canals_rivers**
 
-- [300 Million Years Ago: When INSECTS Were Bigger Than Us](https://www.youtube.com/watch?v=FmSmJFxrsh0) — 621,000 views, 141x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
-- [The Complete History of Earth’s First Plants | Full Documentary](https://www.youtube.com/watch?v=d-VVgeWGqL8) — 398,000 views, 90x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
-- [What Earth Looked Like 100 Million Years Ago: The CRETACEOUS | Full Documentary](https://www.youtube.com/watch?v=e7GDUUJrltA) — 250,000 views, 57x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
-- [The Deeper You Go Into the Congo Jungle, the Stranger It Gets](https://www.youtube.com/watch?v=NLbNrLT2CDQ) — 178,759 views, 119x median, [Boring Planet](https://www.youtube.com/channel/UCwuGPqvDW3EvvK8AMsIpfMQ)
-- [500 Million Years Ago: The World No One Would Have Wanted to Live In](https://www.youtube.com/watch?v=NJIO6I7fEMM) — 171,000 views, 39x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
-- [What Happens When Electrons Are Actually Forced Into Protons?](https://www.youtube.com/watch?v=sJbsUr8mzhs) — 170,935 views, 11x median, [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA)
-- [What ACTUALLY Happens at the Planck Length (The Real Answer)](https://www.youtube.com/watch?v=MPg_u7jhy-0) — 162,689 views, 11x median, [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA)
-- [Why Matter Curves Space-Time (SHOCKING!)](https://www.youtube.com/watch?v=fwLZ8KblDp4) — 120,763 views, 8x median, [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA)
-- [TINY WORLDS | The Incredible Lives of the Ocean’s Smallest Creatures | FULL DOCUMENTARY](https://www.youtube.com/watch?v=dxEfGwVUkww) — 87,000 views, 21x median, [The Ocean Planet](https://www.youtube.com/channel/UCFZ_h_YPm3lRy_Eg4mxqMfA)
-- [An Electron Never Runs Out of Energy... Why Not? (This is Why?)](https://www.youtube.com/watch?v=PzRTDurv2pE) — 83,249 views, 6x median, [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA)
-- [PANGAEA: The Supercontinent That Was Born After Earth’s Worst Extinction](https://www.youtube.com/watch?v=jd5UZzYf5KM) — 77,000 views, 17x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
-- [Before Spiders: The ARACHNIDS That Left the Sea and Conquered the Land](https://www.youtube.com/watch?v=7m0zCVFDtC4) — 77,000 views, 17x median, [PlanetGeo](https://www.youtube.com/channel/UCfB1Zpb95_biKdXgA1stFTg)
-- [What Is a Quantum Field REALLY Made Of (Simplified!)](https://www.youtube.com/watch?v=X6zBB0dx95Q) — 75,417 views, 5x median, [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA)
-- [The Terrifying Reality of the Deep Congo Basin](https://www.youtube.com/watch?v=7LlOpwUhpbY) — 69,611 views, 46x median, [Boring Planet](https://www.youtube.com/channel/UCwuGPqvDW3EvvK8AMsIpfMQ)
-- [Indonesia’s Forgotten Islands: The Last Marine Paradise | Into The Blue | FD Ocean](https://www.youtube.com/watch?v=aiFkoyqekPQ) — 68,692 views, 4x median, [Free Documentary - Ocean](https://www.youtube.com/channel/UCriTcmpmaLmscOBQ88uOYsA)
+- [The Hudson River Is Not What You Think](https://www.youtube.com/watch?v=Lu3DxVWGW7w) — 303,247 views, 13x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
+- [We Drained the Mississippi River. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=hil1ohlY15U) — 213,761 views, 13x median, [Redline Geography](https://www.youtube.com/channel/UCKoL3B2xbBnTTVR3OJFFhCg)
+- [We Drained the Gulf of Mexico. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=NApvYhfA9cQ) — 185,926 views, 11x median, [Redline Geography](https://www.youtube.com/channel/UCKoL3B2xbBnTTVR3OJFFhCg)
+- [Indiana is hiding something... you need to see this](https://www.youtube.com/watch?v=jd7EVnbhu1s) — 183,000 views, 8x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
+- [The Illinois River Is Not What You Think](https://www.youtube.com/watch?v=iJWZeRWOuSw) — 182,174 views, 8x median, [Geography Docs](https://www.youtube.com/channel/UCSla_l_pqroAgon-v2wciIA)
+- [We Drained Lake Pontchartrain. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=qOyzaAL9bZs) — 77,764 views, 5x median, [Redline Geography](https://www.youtube.com/channel/UCKoL3B2xbBnTTVR3OJFFhCg)
 
-**sleep_history**
+**geography**
 
-- [Fall Asleep to the ENTIRE Story of Charlemagne — The Warrior King Who Changed Europe Forever](https://www.youtube.com/watch?v=hAqP1F4hIbw) — 158,000 views, 15x median, [Drift Through History](https://www.youtube.com/channel/UC32FF_oUYob2e4sdT82JDeA)
-- [CAUTION May Cause Laughter & Sleep | Boring History of Manners](https://www.youtube.com/watch?v=kBV7M953sOM) — 105,000 views, 4x median, [Stephen Dalton's Humorously Dull History for Sleep](https://www.youtube.com/channel/UCQgqt-VtLwadDZ9UmHdYGVw)
-- [What Ordinary Life Was Like Inside an Ice Age Cave, 20,000 Years Ago | History for Sleep](https://www.youtube.com/watch?v=KSIno36Llhw) — 80,000 views, 14x median, [Old History Nights](https://www.youtube.com/channel/UCet_fjbmYvPu8PPrL2uAhZg)
-- [Fall Asleep to the ENTIRE Story of Attila the Hun — The Conqueror Who Swept Across Europe](https://www.youtube.com/watch?v=xdTQz7qDYjI) — 47,000 views, 4x median, [Drift Through History](https://www.youtube.com/channel/UC32FF_oUYob2e4sdT82JDeA)
-- [Fall Asleep to the ENTIRE Story of William Wallace — The Rebel Who Defied the English Crown](https://www.youtube.com/watch?v=Dv1AJSWhD-Y) — 37,506 views, 3x median, [Drift Through History](https://www.youtube.com/channel/UC32FF_oUYob2e4sdT82JDeA)
-- [A Snowy Night Inside a Medieval Inn | History for Sleep](https://www.youtube.com/watch?v=Oggh0l1sZWM) — 28,976 views, 5x median, [Old History Nights](https://www.youtube.com/channel/UCet_fjbmYvPu8PPrL2uAhZg)
-- [A Rainy Night in a Stone Age Shelter: Keeping the Fire Alive | History for Sleep](https://www.youtube.com/watch?v=8XPKB7u_fOE) — 22,000 views, 4x median, [Old History Nights](https://www.youtube.com/channel/UCet_fjbmYvPu8PPrL2uAhZg)
-- [Boring History For Sleep | How Did Cavemen Survive the Coldest Winters?](https://www.youtube.com/watch?v=CSAak7XhA_A) — 6,000 views, 6x median, [Cozy Sleep Tales](https://www.youtube.com/channel/UCQ56lStPjYYg5VLCYW2IvAA)
-- [Boring History For Sleep | What Life Was REALLY Like in Saxon England](https://www.youtube.com/watch?v=D4WQI0wn35I) — 4,700 views, 4x median, [Cozy Sleep Tales](https://www.youtube.com/channel/UCQ56lStPjYYg5VLCYW2IvAA)
-
-**space**
-
-- [Every Type Of Solar System Explained in 11 Minutes](https://www.youtube.com/watch?v=2XjgfSnw0Pc) — 305,625 views, 15x median, [Karakulya Explains](https://www.youtube.com/channel/UC92fk8AR4X94pp8MU0FWwpg)
-- [Every Type Of Alien That Could Actually Exist](https://www.youtube.com/watch?v=BAU4_GAPTMk) — 115,699 views, 6x median, [Karakulya Explains](https://www.youtube.com/channel/UC92fk8AR4X94pp8MU0FWwpg)
-- [Every Star Type Explained](https://www.youtube.com/watch?v=Mo2OM8bYeDM) — 59,000 views, 8x median, [Supernova](https://www.youtube.com/channel/UCw6LgheDViJ929DzIHE5Zhg)
-- [What Happened to Every Man Who Walked on the Moon | Real NASA Footage](https://www.youtube.com/watch?v=Dm18gE8whYM) — 52,734 views, 23x median, [Orbit Archive](https://www.youtube.com/channel/UC4Cgru1kYd8dShi8wJHxP7g)
-- [What Went Wrong on Every Apollo Mission | Real NASA Footage](https://www.youtube.com/watch?v=4t7uCV9V8_M) — 52,569 views, 23x median, [Orbit Archive](https://www.youtube.com/channel/UC4Cgru1kYd8dShi8wJHxP7g)
-- [Every Dwarf Planet Explained](https://www.youtube.com/watch?v=edRnJkwvNoo) — 40,030 views, 6x median, [Supernova](https://www.youtube.com/channel/UCw6LgheDViJ929DzIHE5Zhg)
-- [Every Planet Type Explained](https://www.youtube.com/watch?v=MDqK79xFl4M) — 35,000 views, 5x median, [Supernova](https://www.youtube.com/channel/UCw6LgheDViJ929DzIHE5Zhg)
-- [Every Upcoming Space Mission Explained](https://www.youtube.com/watch?v=ep87TxxdwZc) — 32,000 views, 4x median, [Supernova](https://www.youtube.com/channel/UCw6LgheDViJ929DzIHE5Zhg)
-- [Every Moon Type Explained](https://www.youtube.com/watch?v=vGZX-j0icyU) — 30,000 views, 4x median, [Supernova](https://www.youtube.com/channel/UCw6LgheDViJ929DzIHE5Zhg)
-- [Universe 101: We Live in a Hologram](https://www.youtube.com/watch?v=6WEEj0yMA7E) — 27,687 views, 85x median, [holofractal](https://www.youtube.com/channel/UC1FacRSjmTY4dg1WqVUmBZQ)
-- [What Went Wrong on Every Gemini Space Mission | Real NASA Footage](https://www.youtube.com/watch?v=zDl6tjDIAWk) — 21,703 views, 9x median, [Orbit Archive](https://www.youtube.com/channel/UC4Cgru1kYd8dShi8wJHxP7g)
-- [What Happens When a Starship Returns to Earth After 10,000 Years? | Space Documentary](https://www.youtube.com/watch?v=Vr95ToZtd1E) — 21,000 views, 9x median, [Celestial Stuff](https://www.youtube.com/channel/UCHd2d2pxmxrEtJz3NZfAwPg)
-- [The First Alien Spaceship We Find Will Already Be Dead | Space Documentary](https://www.youtube.com/watch?v=XEBZwjQDrmQ) — 16,000 views, 7x median, [Celestial Stuff](https://www.youtube.com/channel/UCHd2d2pxmxrEtJz3NZfAwPg)
-- [What Would an Alien Spaceship 1 Million Years Ahead of Us Look Like? | Space Documentary](https://www.youtube.com/watch?v=fu8CdQ5F8o4) — 14,872 views, 6x median, [Celestial Stuff](https://www.youtube.com/channel/UCHd2d2pxmxrEtJz3NZfAwPg)
-- [Why You'd Die Long Before Reaching Light Speed | Space Documentary](https://www.youtube.com/watch?v=vY9Jt35Y7_Y) — 13,000 views, 5x median, [Celestial Stuff](https://www.youtube.com/channel/UCHd2d2pxmxrEtJz3NZfAwPg)
-
-**true_crime**
-
-- [6 Serial Killers Netflix Won't Show You | True Crime Documentary](https://www.youtube.com/watch?v=jquy9oM8-nk) — 339,000 views, 12x median, [Morbid Report](https://www.youtube.com/channel/UCNRZLDF4OeJSNgfJ1TdmSFQ)
-- [She Thought No One Would Ever Know Her Dark Secrets...But What Her Lover Did Changed Everything](https://www.youtube.com/watch?v=6xoS7RPBQ0M) — 265,000 views, 71x median, [Deeply Criminal](https://www.youtube.com/channel/UCHuT42wxxfhgtGY9y3DRuaw)
-- [He Wanted To Reveal His Wife’s Disgusting Secret….4 Days Later He Was Dead | True Crime Documentary](https://www.youtube.com/watch?v=oeq1GWTQjyU) — 251,000 views, 67x median, [Deeply Criminal](https://www.youtube.com/channel/UCHuT42wxxfhgtGY9y3DRuaw)
-- [These Cases Are Darker Than Anyone Could Imagine | True Crime Documentary](https://www.youtube.com/watch?v=riIGCriuyL0) — 165,000 views, 6x median, [Morbid Report](https://www.youtube.com/channel/UCNRZLDF4OeJSNgfJ1TdmSFQ)
-- [Cases That Spiralled Into Pure Horror | True Crime Documentary](https://www.youtube.com/watch?v=3Q60ejHmKfU) — 157,836 views, 6x median, [Morbid Report](https://www.youtube.com/channel/UCNRZLDF4OeJSNgfJ1TdmSFQ)
-- [CAUTION!!! This Story Is Extremely Disturbing | The Coleman Family Murder](https://www.youtube.com/watch?v=V8sdKZoEU4c) — 150,728 views, 40x median, [Deeply Criminal](https://www.youtube.com/channel/UCHuT42wxxfhgtGY9y3DRuaw)
-- [She Never Knew This Would Be Her Last Night Alive | True Crime Documentary | True Crime Story](https://www.youtube.com/watch?v=9jddPxwGF5g) — 133,000 views, 9x median, [Hushfall True Crime](https://www.youtube.com/channel/UC6Bv_ao56LZSaNFvERZE9Ig)
-- [6 Cases So Brutal They Left Detectives Traumatised](https://www.youtube.com/watch?v=cQoslLu1x5c) — 132,000 views, 5x median, [Morbid Report](https://www.youtube.com/channel/UCNRZLDF4OeJSNgfJ1TdmSFQ)
-- [She Thought No One Knew About Her Dirty Affair… Her Lover Told the Police | True Crime Documentary](https://www.youtube.com/watch?v=E7WLStRtE6M) — 128,000 views, 9x median, [Hushfall True Crime](https://www.youtube.com/channel/UC6Bv_ao56LZSaNFvERZE9Ig)
-- [4 Serial Killer Cases Netflix Won’t Show You | True Crime Documentary](https://www.youtube.com/watch?v=godLTA0_X_Q) — 124,000 views, 5x median, [Morbid Report](https://www.youtube.com/channel/UCNRZLDF4OeJSNgfJ1TdmSFQ)
-- [She Married Her Pastor With Disgusting Secrets….3 years Later She Found Dead](https://www.youtube.com/watch?v=YIx3TLSAW-g) — 101,944 views, 27x median, [Deeply Criminal](https://www.youtube.com/channel/UCHuT42wxxfhgtGY9y3DRuaw)
-- [Australia 2009 Cold Case Solved — His Ex-Wife's Parents Found Guilty](https://www.youtube.com/watch?v=ehVH3di2OSk) — 100,577 views, 12x median, [Aussie Crimes](https://www.youtube.com/channel/UC-FDHlZFrlXDGAGoKmrsEfQ)
-- [Australia 1999 Cold Case Solved - The Clue Sat in Evidence for 14 Years](https://www.youtube.com/watch?v=SBH_DFKgfpo) — 87,000 views, 10x median, [Aussie Crimes](https://www.youtube.com/channel/UC-FDHlZFrlXDGAGoKmrsEfQ)
-- [The Bride Vanished Before The Reception... The Groom Never Looked Worried | True Crime Documentary](https://www.youtube.com/watch?v=Muupi4vKfUg) — 74,000 views, 5x median, [Hushfall True Crime](https://www.youtube.com/channel/UC6Bv_ao56LZSaNFvERZE9Ig)
-- [Australia 1974 Cold Case Solved - Arrest Shocks Community](https://www.youtube.com/watch?v=rVBfEM6M7zw) — 67,000 views, 8x median, [Aussie Crimes](https://www.youtube.com/channel/UC-FDHlZFrlXDGAGoKmrsEfQ)
-
-**us_places_towns**
-
-- [The Forgotten U.S Territories — Where You Can Live Free](https://www.youtube.com/watch?v=p2K4T9Xd3EA) — 1,000,000 views, 1656x median, [MrGhostTown](https://www.youtube.com/channel/UC62V83j789gUk3pIe9aXLSA)
-- [10 U.S Towns Frozen in the ’60s — And Never Moved On](https://www.youtube.com/watch?v=A6BR7ZLIPJI) — 432,000 views, 715x median, [MrGhostTown](https://www.youtube.com/channel/UC62V83j789gUk3pIe9aXLSA)
-- [10 American Towns That Feel More Jewish Than Tel Aviv](https://www.youtube.com/watch?v=szFNe-POjcA) — 83,846 views, 57x median, [Quiet Living](https://www.youtube.com/channel/UCX59ykuwQjDS1Z9XyZjj1EA)
-- [9 Places in America That Were Sealed Off Forever — And Why](https://www.youtube.com/watch?v=js69F3raQ1M) — 49,896 views, 119x median, [Donald Kling](https://www.youtube.com/channel/UCeLRCrBeQT6rscSPG6SjpZw)
-- [Exploring the MOST Secure Place in GTA 6!](https://www.youtube.com/watch?v=oApEPT_ABH4) — 44,797 views, 4x median, [stimr](https://www.youtube.com/channel/UChqAa8sNgK30TWT_VlJcL1w)
-- [7 U.S Mountain Towns You Won’t Believe Are Real](https://www.youtube.com/watch?v=pzMCxXrjbag) — 37,000 views, 61x median, [MrGhostTown](https://www.youtube.com/channel/UC62V83j789gUk3pIe9aXLSA)
-- [8 Ghost Towns in New Jersey They All Walked Away From](https://www.youtube.com/watch?v=yitXSQRUJr8) — 33,000 views, 55x median, [MrGhostTown](https://www.youtube.com/channel/UC62V83j789gUk3pIe9aXLSA)
-- [Why Israeli Jews Keep Quietly Taking Over These Florida Neighborhoods — And Win](https://www.youtube.com/watch?v=eHkMaqqphJ4) — 31,576 views, 21x median, [Quiet Living](https://www.youtube.com/channel/UCX59ykuwQjDS1Z9XyZjj1EA)
-- [9 Arizona Towns About to Boom - Buy Before Everyone Finds Out](https://www.youtube.com/watch?v=3ziizLWX8og) — 30,337 views, 73x median, [Splot](https://www.youtube.com/channel/UCBQwX8MLPckvO3frip_x2lg)
-- [What Happened to Syracuse, New York?? ](https://www.youtube.com/watch?v=UdAhIn-eeH4) — 13,000 views, 22x median, [MrGhostTown](https://www.youtube.com/channel/UC62V83j789gUk3pIe9aXLSA)
-- [Why Syrian Jews Keep Quietly Buying Up the Jersey Shore — And Win](https://www.youtube.com/watch?v=ilVEMHEs68s) — 9,000 views, 6x median, [Quiet Living](https://www.youtube.com/channel/UCX59ykuwQjDS1Z9XyZjj1EA)
-- [10 California Towns Where Brand-New Homes Are Rotting With No Buyers (2026)](https://www.youtube.com/watch?v=TRyjstozpoQ) — 8,100 views, 30x median, [Discover The Cities](https://www.youtube.com/channel/UCaseKYzRWAWJREB9-OLpO9A)
-- [12 Dying Jewish Towns Where Real Estate Costs Less Than a Used Car](https://www.youtube.com/watch?v=D2bmxs5cvgU) — 8,100 views, 5x median, [Quiet Living](https://www.youtube.com/channel/UCX59ykuwQjDS1Z9XyZjj1EA)
-- [10 Affordable New Mexico Towns Retirees Wish They'd Found Sooner](https://www.youtube.com/watch?v=rK_52sdL6KA) — 7,600 views, 18x median, [Splot](https://www.youtube.com/channel/UCBQwX8MLPckvO3frip_x2lg)
-- [12 Most Guarded Places in America You Cannot Enter](https://www.youtube.com/watch?v=aI58OHnV4N4) — 7,570 views, 18x median, [Donald Kling](https://www.youtube.com/channel/UCeLRCrBeQT6rscSPG6SjpZw)
+- [Living on Anticosti Island | The World’s Richest Island, Yet Only 200 People Call It Home | 4K](https://www.youtube.com/watch?v=yGinqeli4gQ) — 668,000 views, 35x median, [Impossible Places Global](https://www.youtube.com/channel/UCMqezKrzG1ky_YHiZwpAPhw)
+- [Living in CHINA: How People Live in a Future Country Amid Destructive Floods | 4K Travel Documentary](https://www.youtube.com/watch?v=KqJNoQBuFy0) — 629,000 views, 39x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
+- [Living on Atiu Island | How Just 400 People Survive on a Remote Pacific Island | 4K Travel](https://www.youtube.com/watch?v=Cba-qxQyvCc) — 169,000 views, 9x median, [Impossible Places Global](https://www.youtube.com/channel/UCMqezKrzG1ky_YHiZwpAPhw)
+- [Living in HONG KONG: You Won’t Believe These Homes Exist in One of the World’s Richest Cities | 4K](https://www.youtube.com/watch?v=qop3HyrIVgk) — 147,924 views, 9x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
+- [10 Geography Mysteries That Will Blow Your Mind! 🌍](https://www.youtube.com/watch?v=IykdN7sXC18) — 141,000 views, 372x median, [Saur Facto](https://www.youtube.com/channel/UCFLM3_zcV58WuKLQWGRkz5g)
+- [Living in Newfoundland | Why People Refuse to Leave This Giant Rock on the Atlantic Edge | 4K Travel](https://www.youtube.com/watch?v=wyxbyqkWnR8) — 137,000 views, 7x median, [Impossible Places Global](https://www.youtube.com/channel/UCMqezKrzG1ky_YHiZwpAPhw)
+- [Living in Nome, Alaska | How Life Works on the Gold Beach at the Edge of America | 4K Documentary](https://www.youtube.com/watch?v=dPYsxN4RjiM) — 111,000 views, 19x median, [Remote Earth Journeys](https://www.youtube.com/channel/UC1APoCkcNBcRD6Mx9wTRkFg)
+- [Living in Bangkok: How People Live in Thailand’s Modern City Amid Devastating Floods｜4K Documentary](https://www.youtube.com/watch?v=_Fa9ohxKRHo) — 104,000 views, 6x median, [Earth Unknown](https://www.youtube.com/channel/UCXM2jD0346lD91TEzPhH54Q)
+- [15 Dream Destinations to Visit in 2027 Without Breaking the Bank](https://www.youtube.com/watch?v=j7XDxErWfwk) — 101,000 views, 91x median, [Retirement Unlocked](https://www.youtube.com/channel/UCj8SBH9DESbEjlGa72HT6uA)
+- [Living in Gambell, Alaska | How Life Works Where Food Is Hunted and Flown In | 4K Travel Documentary](https://www.youtube.com/watch?v=r9gByxSdyyw) — 55,000 views, 10x median, [Remote Earth Journeys](https://www.youtube.com/channel/UC1APoCkcNBcRD6Mx9wTRkFg)
+- [Living in Northwest Territories | How People Live in Canada’s Isolated Northern Villages | 4K](https://www.youtube.com/watch?v=0KHMd0NEFBQ) — 47,759 views, 7x median, [Life on Earth](https://www.youtube.com/channel/UCw7EHYAwMdD93MTyjx-JdOA)
+- [Living in Lanai | How Life Works Where One Billionaire Owns 98% of the Land | 4K Travel Documentary](https://www.youtube.com/watch?v=7NJulb7aRTk) — 47,000 views, 8x median, [Remote Earth Journeys](https://www.youtube.com/channel/UC1APoCkcNBcRD6Mx9wTRkFg)
+- [Living in Nunavut | How People Live in Canada's Hidden Arctic Wilderness | 4K](https://www.youtube.com/watch?v=dHrLLhB7Jlg) — 43,718 views, 7x median, [Life on Earth](https://www.youtube.com/channel/UCw7EHYAwMdD93MTyjx-JdOA)
+- [Life in Vietnam: Why the Country Is Getting Rich So Fast | 4k Documentary](https://www.youtube.com/watch?v=JcW0syiR6yc) — 35,439 views, 68x median, [Hidden Chapters Discovery](https://www.youtube.com/channel/UCg0eHcNh_UwDedV_faO4UbQ)
+- [Living in Manitoba | How People Live in the World’s Harshest Winters | 4K](https://www.youtube.com/watch?v=eDB0EkQb9nY) — 31,418 views, 5x median, [Life on Earth](https://www.youtube.com/channel/UCw7EHYAwMdD93MTyjx-JdOA)
 
 **us_regions**
 
@@ -882,21 +638,87 @@ New channel = first listed upload at most 92 days ago, 30 or fewer videos, all v
 - [10 Places in Michigan the Mob Used to Control](https://www.youtube.com/watch?v=I-4Mv6Cfc0Y) — 120,000 views, 21x median, [Michigan Uncovered](https://www.youtube.com/channel/UCEKELdiICI7ffzDgUo4zV3w)
 - [The Story of the Mullins Clan — Appalachia's Most Untouchable Bloodline](https://www.youtube.com/watch?v=49i1Wk7y6zM) — 85,062 views, 226x median, [Jack Dalton](https://www.youtube.com/channel/UC05pfoyHYJMkUMdsBd1sfig)
 - [The Story of the Walker Clan — Appalachia's Most Lawless Bloodline](https://www.youtube.com/watch?v=xVF0cvqeCLk) — 81,829 views, 217x median, [Jack Dalton](https://www.youtube.com/channel/UC05pfoyHYJMkUMdsBd1sfig)
-- [15 Terrifying Feral People Encounters Caught in the Appalachian Mountains](https://www.youtube.com/watch?v=m6Pj9hNtqzQ) — 70,000 views, 9x median, [Rust & Hollow](https://www.youtube.com/channel/UCzEudBPVyZGwQA5WqfpLfhA)
 - [10 Foods That Are Normal in New England But Nowhere Else (#1 Scares Tourists)](https://www.youtube.com/watch?v=1v_8r048_-M) — 51,909 views, 17x median, [Stone Wall Table](https://www.youtube.com/channel/UCAN7d63gXzGTyn4kg3HHK6A)
-- [15 Disturbing Abandoned Log Cabins in the Hills of Appalachia](https://www.youtube.com/watch?v=KA4jolGofYc) — 44,660 views, 5x median, [Rust & Hollow](https://www.youtube.com/channel/UCzEudBPVyZGwQA5WqfpLfhA)
 - [15 More East Texas Towns That Are Slowly Dying (And Why)](https://www.youtube.com/watch?v=kL4tBCD6ii0) — 41,000 views, 15x median, [EDAN TEXAS](https://www.youtube.com/channel/UC0LqE4_1zzXYv4ybB773GrA)
 - [Michigan's Most Redneck Towns (Yes, They Exist)](https://www.youtube.com/watch?v=p7FH-yLxcgY) — 40,000 views, 7x median, [Michigan Uncovered](https://www.youtube.com/channel/UCEKELdiICI7ffzDgUo4zV3w)
 - [(1833) A Teen Bride Was Hanged in Appalachia — What Her Father Shouted Was Chilling](https://www.youtube.com/watch?v=ggq9nfOveK4) — 34,401 views, 91x median, [Jack Dalton](https://www.youtube.com/channel/UC05pfoyHYJMkUMdsBd1sfig)
 - [9 Best Old-School Clam Shacks in New England (#1 Isn't Where You'd Expect)](https://www.youtube.com/watch?v=Mvdnpd67I8c) — 34,000 views, 11x median, [Stone Wall Table](https://www.youtube.com/channel/UCAN7d63gXzGTyn4kg3HHK6A)
-- [20 Terrifying Places in Appalachia That Shocked the World](https://www.youtube.com/watch?v=L_pmsD_vXJw) — 33,881 views, 4x median, [Rust & Hollow](https://www.youtube.com/channel/UCzEudBPVyZGwQA5WqfpLfhA)
+- [20 Piney Woods Towns in East Texas That Are Slowly Dying (And Why)](https://www.youtube.com/watch?v=rolUg17gakg) — 19,688 views, 7x median, [EDAN TEXAS](https://www.youtube.com/channel/UC0LqE4_1zzXYv4ybB773GrA)
+- [10 New England Towns That Are Actually Paying People to Move There — And Nobody's Talking About It](https://www.youtube.com/watch?v=onuidVMvxRE) — 15,812 views, 17x median, [My Curious Fellows](https://www.youtube.com/channel/UCKuJtVo5XHMwfL_MBA5yUzA)
+- [20 Southeast Texas Towns That Are Slowly Dying (And Why)](https://www.youtube.com/watch?v=ylb55dxtWDg) — 15,000 views, 5x median, [EDAN TEXAS](https://www.youtube.com/channel/UC0LqE4_1zzXYv4ybB773GrA)
+
+**aviation**
+
+- [The Arctic Airport That Rescues Stranded Jumbo Jets](https://www.youtube.com/watch?v=Uxv5uei6_6E) — 91,000 views, 17x median, [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w)
+- [Porter Spent 17 Years Flying Propellers. Then It Bought 75 Jets?](https://www.youtube.com/watch?v=0szIaccD1vs) — 51,701 views, 10x median, [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w)
+- [Air Canada's Longest Flight Is Ending. Here's Why?](https://www.youtube.com/watch?v=GvX6aZM6QV0) — 41,343 views, 8x median, [Flight Across Canada](https://www.youtube.com/channel/UCLtOBQ8V8apcUiU11qG0I8w)
+
+## Content lanes (channels grouped by what their own titles are about)
+
+A channel is in a lane when 30%+ of its listed titles match the lane's words, wherever it was found. Small active, breakout, new, hit and struggling are defined as in Steps 3 and 6.
+
+| Lane | Channels | Small active | With 50k+ video | Share | New channels | With a hit | Struggling | Hit share | Median subs per 100 views (n) | Median length of 50k+ videos (min) | Channels behind those 50k+ videos |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Great Lakes and inland waters | 20 | 16 | 4 | 25% | 9 | 2 | 7 | 22% | 0.75 (3) | 24 | 4 |
+| Railroads | 48 | 37 | 14 | 38% | 20 | 7 | 9 | 35% | 0.49 (17) | 14 | 14 |
+| Military history | 72 | 35 | 11 | 31% | 30 | 10 | 19 | 33% | 0.49 (17) | 20 | 11 |
+| Nostalgia / vanished America | 64 | 40 | 14 | 35% | 29 | 8 | 21 | 28% | 0.43 (11) | 36 | 14 |
+| Physics / science explainers | 25 | 14 | 8 | 57% | 11 | 4 | 7 | 36% | 0.92 (7) | 21 | 8 |
+| Everyday life in the past | 12 | 10 | 1 | 10% | 10 | 1 | 9 | 10% | 0.22 (2) | 18 | 1 |
+| Company / brand history | 41 | 31 | 6 | 19% | 26 | 4 | 21 | 15% | 0.49 (8) | 46 | 6 |
+
+## Early views: what a long video on a small channel has after 3 to 14 days
+
+Videos over 8 minutes, uploaded 3 to 14 days before the snapshot, on channels under 20,000 subscribers. This is the closest direct measure of what a new upload gets inside a 14-day window.
+
+| Group | Videos | Channels | Median views | Share 10k+ | Share 50k+ | Share 100k+ |
+|---|---|---|---|---|---|---|
+| **All small channels** | 3155 | 628 | 288 | 13% | 3% | 2% |
+| **New channels only** | 1498 | 339 | 146 | 10% | 3% | 1% |
+| Lane: Great Lakes and inland waters | 55 | 12 | 215 | 11% | 2% | 2% |
+| Lane: Railroads | 143 | 32 | 1,374 | 20% | 2% | 1% |
+| Lane: Military history | 116 | 30 | 138 | 10% | 3% | 1% |
+| Lane: Nostalgia / vanished America | 215 | 39 | 443 | 11% | 3% | 1% |
+| Lane: Physics / science explainers | 78 | 13 | 1,778 | 9% | 1% | 0% |
+| Lane: Everyday life in the past | 37 | 8 | 45 | 8% | 3% | 3% |
+| Lane: Company / brand history | 98 | 24 | 225 | 13% | 5% | 2% |
+| Found under: true_crime | 40 | 6 | 7,292 | 48% | 2% | 2% |
+| Found under: sleep_history | 21 | 4 | 4,304 | 19% | 0% | 0% |
+| Found under: cars_trucks | 38 | 9 | 2,198 | 29% | 11% | 8% |
+| Found under: history_general | 34 | 11 | 1,475 | 24% | 3% | 3% |
+| Found under: archaeology | 38 | 4 | 1,408 | 21% | 8% | 5% |
+| Found under: nature_weather | 34 | 12 | 1,298 | 21% | 3% | 0% |
+| Found under: space | 54 | 11 | 1,230 | 11% | 0% | 0% |
+| Found under: nostalgia | 254 | 55 | 1,179 | 23% | 7% | 4% |
+| Found under: science | 212 | 35 | 874 | 12% | 3% | 1% |
+| Found under: railroads | 251 | 50 | 719 | 12% | 2% | 1% |
+| Found under: aviation | 58 | 9 | 548 | 26% | 9% | 2% |
+| Found under: cities_architecture | 84 | 16 | 310 | 12% | 6% | 5% |
+| Found under: old_west_frontier | 86 | 13 | 234 | 6% | 1% | 1% |
+| Found under: great_lakes | 268 | 48 | 233 | 10% | 4% | 1% |
+| Found under: business_history | 97 | 25 | 210 | 15% | 6% | 1% |
+| Found under: engineering | 52 | 15 | 202 | 10% | 2% | 0% |
+| Found under: everyday_life | 135 | 28 | 197 | 6% | 0% | 0% |
+| Found under: military_history | 132 | 31 | 194 | 10% | 2% | 1% |
+| Found under: us_places_towns | 110 | 23 | 176 | 13% | 3% | 2% |
+| Found under: canals_rivers | 89 | 12 | 165 | 16% | 4% | 2% |
+| Found under: industry_mining | 125 | 26 | 159 | 14% | 5% | 2% |
+| Found under: us_regions | 149 | 25 | 147 | 11% | 3% | 1% |
+| Found under: maritime | 75 | 17 | 127 | 5% | 1% | 0% |
+| Found under: old_trades_machines | 155 | 25 | 125 | 9% | 5% | 2% |
+| Found under: energy_power | 33 | 8 | 101 | 3% | 0% | 0% |
+| Found under: roads_infrastructure | 143 | 23 | 97 | 16% | 3% | 1% |
+| Found under: farming_rural | 102 | 23 | 88 | 5% | 3% | 3% |
+| Found under: disasters | 64 | 15 | 66 | 3% | 2% | 0% |
+| Found under: canada_uk_aus | 71 | 12 | 64 | 1% | 0% | 0% |
+| Found under: geography | 122 | 24 | 38 | 8% | 1% | 1% |
 
 ## Extra. Upload pace, title templates and video length among new channels
 
 | Group | Channels | Median uploads per week | Share uploading daily or more | Median template share | Median video length (min) |
 |---|---|---|---|---|---|
-| New channels with a hit (30k+) | 75 | 2.5 | 3% | 25% | 23 |
-| New channels without a hit | 252 | 2.1 | 6% | 25% | 16 |
+| New channels with a hit (30k+) | 97 | 2.4 | 2% | 25% | 23 |
+| New channels without a hit | 357 | 2.0 | 5% | 28% | 16 |
 
 Video length of 50k+ videos from small channels (last 6 months), by niche:
 

@@ -4,7 +4,7 @@
 
 **Channel:** Flight Line Years
 
-**Length:** about 2,650 words of narration: about 18 to 19 minutes at a calm narration pace (140 to 150 words a minute), plus pauses for footage. That sits inside the 17 to 24 minutes the research recommends.
+**Length:** about 2,940 words of narration: about 20 to 21 minutes at a calm narration pace (140 to 150 words a minute), plus pauses for footage. That sits inside the 17 to 24 minutes the research recommends.
 
 **Written:** 8 December 2026. Every fact was checked against the sources in the table at the end. Where a source is weak, the table says so. No veteran, quote or story is invented. The only quoted words are from the sources named.
 
@@ -23,7 +23,7 @@
 
 On the first of September, 1965, Thailand's interior minister told reporters in Bangkok that the United States was not bombing other countries from bases in Thailand.
 
-That same year, American squadrons were flying from those bases to strike North Vietnam. A declassified State Department paper later described eight squadrons on Thai bases flying "all, or virtually all" of America's land-based strikes against the North.
+That same year, American squadrons were flying from those bases to strike North Vietnam. By May 1966, a secret State Department memo said eight U.S. squadrons on Thai bases accounted for "all, or virtually all" of America's land-based strikes against the North.
 
 > 🎞 Wide shots of a flight line full of fighters (*There Is a Way*, 1967). Text: "1968: about 35,800 airmen in Thailand".
 
@@ -31,39 +31,45 @@ By 1968, close to thirty-six thousand American airmen were stationed in Thailand
 
 And officially, not one of those bases was American.
 
+Before this is over, you will see the base that was secretly trying to make it rain, the night guerrillas got onto the base at Udorn, and the day the war these bases were built for came to a stop.
+
 > 🎞 Title card: STATIONED IN THAILAND, 1968.
 
 This is the story of those bases. Where they were, what flew from them, what the men on the ground actually did, how they lived, and why 1968 was the year their whole war changed.
 
-## 2. The bases that weren't American (1:00)
+## 2. The bases that weren't American (1:15)
 
 > 🎞 *Thailand's Role in the Vietnam War* (1967): Thai countryside, Thai officials. Then a simple animated map: Thailand, Laos, Cambodia, North and South Vietnam.
 
-Every one of those bases was, on paper, a Thai base, run by a Thai base commander. The arrangement has been called a "gentleman's agreement." The United States brought the aircraft, the money, and most of the people. Thailand kept the name on the gate, the command of the base, and the final say over how much was made public.
+Every one of those bases was, on paper, a Thai base, run by a Thai base commander. Time magazine called it a "gentlemen's agreement." The United States brought the aircraft, the money, and most of the people. Thailand kept the name on the gate, the command of the base, and the final say over how much was made public.
 
 Thai air police controlled who came through the gates, alongside American security police. The American wings still answered to American generals. Their missions were directed by Seventh Air Force in Saigon. On paper, they belonged to Thirteenth Air Force in the Philippines. And at Udorn, one American general served as deputy commander of both.
 
-Both governments had reasons to keep it quiet. Thailand's leaders feared the communist forces fighting next door in Laos, and wanted American protection without advertising it. The United States had signed an agreement in Geneva in 1962 promising that Laos would stay neutral, with no foreign military forces on its soil. So much of what American aircraft did over Laos was, officially, not happening.
+Both governments had reasons to keep it quiet. Thailand's leaders feared the communist forces fighting next door in Laos, and wanted American protection without advertising it. The United States had signed an agreement in Geneva in 1962 promising that Laos would stay neutral, with no foreign military forces on its soil. Much of what American aircraft did over Laos was, officially, not happening.
 
-> 🎞 Text on screen: "Time magazine, 1966: 'stopovers'".
+> 🎞 Text on screen: "Time magazine, December 1965: 'stopovers'".
 
-The official story stayed thin. In 1966, Time magazine noted that American planes in Thailand did not technically fly from American bases at all. Officially, they were "stopovers."
+So the official story stayed thin. In December 1965, Time magazine reported that, out of respect for Thai feelings, American planes in Thailand did not technically fly from American bases at all. Officially, they were "stopovers." In the same article, Time described fighter-bombers roaring out of Korat every day for raids on North Vietnam.
+
+That was the strange part. Reporters could write about it. Officially, it was barely there.
 
 > 🎞 Calendar card: "9 March 1967".
 
-It was the ninth of March, 1967, before it was announced that American fighter-bombers were flying from Thai bases against North Vietnam. They had been doing it for two years.
+It was the ninth of March, 1967, before it was officially announced that American fighter-bombers were flying from Thai bases against North Vietnam. They had been doing it for two years.
 
 And in January 1968, Thailand's prime minister, Field Marshal Thanom Kittikachorn, confirmed for the first time that American planes were bombing Laos from bases in his country.
 
 For the men who served there, that silence is part of the story. Their war was real. For years, their own governments barely admitted it.
 
-## 3. The map (3:00)
+## 3. The map (3:35)
 
 > 🎞 Animated map. Each base appears as it is named, with its 1968 aircraft count as a small label. Hold the full map at the end of the section.
 
 So where were these bases, and what flew from them?
 
-At the end of June 1968, the Air Force counted twenty-nine squadrons and five hundred and sixty-eight aircraft in Thailand. That year there were about thirty-five thousand eight hundred airmen in the country, and close to forty-eight thousand Americans in uniform from all the services.
+First, how fast it grew. In 1962 there were about four thousand Americans in uniform in Thailand. By 1965, about fourteen thousand. By 1968, close to forty-eight thousand.
+
+At the end of June 1968, the Air Force counted twenty-nine squadrons and five hundred and sixty-eight aircraft in Thailand. About thirty-five thousand eight hundred of the Americans there that year were Air Force.
 
 > 🎞 Korat: F-105s on the flight line and in the hangar (*There Is a Way*; NARA photos, see footage list).
 
@@ -79,7 +85,7 @@ Far to the east, close to the borders of Laos and Cambodia, was Ubon, home of th
 
 > 🎞 Udorn: RF-4C reconnaissance aircraft and F-4s. A still of an Air America aircraft (check the licence).
 
-In the north, near the Mekong River and the border with Laos, was Udorn, home of the 432nd Tactical Reconnaissance Wing. Its RF-4C photo planes flew over targets just before and after raids, so the damage could be judged. Its F-4 Phantoms, thirty-nine of them in July 1968, flew escort and air patrol to protect the strike forces. Over the course of the war, the wing's fighters were credited with thirty-six aerial victories. Udorn was also the Asian headquarters of Air America, the airline secretly owned by the CIA, which supplied the war in Laos.
+In the north, near the Mekong River and the border with Laos, was Udorn, home of the 432nd Tactical Reconnaissance Wing. Time magazine put it forty minutes by air from Hanoi. Its RF-4C photo planes flew over targets just before and after raids, so the damage could be judged. Its F-4 Phantoms, thirty-nine of them in July 1968, flew escort and air patrol to protect the strike forces. Over the course of the war, the wing's fighters were credited with thirty-six aerial victories. Udorn was also the Asian headquarters of Air America, the airline secretly owned by the CIA, which supplied the war in Laos.
 
 > 🎞 NKP: A-1 Skyraiders, rescue helicopters. Keep it non-graphic: no wounded or crash footage.
 
@@ -89,7 +95,7 @@ Near NKP, in 1967, the Air Force built a surveillance center in about three mont
 
 > 🎞 U-Tapao: *Sattahip: Tomorrow's Thailand* (1970) for the construction; *Strategic Air Command Semiannual Film Report* (1968) for B-52s and KC-135s.
 
-On the coast, southeast of Bangkok near Sattahip, was U-Tapao. American engineers began building it in October 1965, and its runway, more than two miles long, opened in July 1966. KC-135 tankers arrived that August. On the tenth of April 1967, the first three B-52s landed there, straight back from a bombing mission over Vietnam. Under the agreement with Thailand, B-52s from U-Tapao were not to fly over Laos or Cambodia on their way to targets in Vietnam. The tankers alone flew more than fifty thousand sorties from U-Tapao between 1966 and 1970, refueling fighters on the way to their targets and on the way home.
+On the coast, southeast of Bangkok near Sattahip, was U-Tapao, which Time called the largest jet field in Southeast Asia. American engineers began building it in October 1965, and its runway, more than two miles long, opened in July 1966. KC-135 tankers arrived that August. On the tenth of April 1967, the first three B-52s landed there, straight back from a bombing mission over Vietnam. Under the agreement with Thailand, B-52s from U-Tapao were not to fly over Laos or Cambodia on their way to targets in Vietnam. The tankers alone flew more than fifty thousand sorties from U-Tapao between 1966 and 1970, refueling fighters on the way to their targets and on the way home.
 
 > 🎞 Bangkok street scenes and the JUSMAG compound, April 1968 (National Archives reel 111-LC-54642).
 
@@ -97,7 +103,11 @@ And in Bangkok, Don Muang airport was where the American air presence in Thailan
 
 The Air Force was not alone. By 1969 there were also about eleven thousand Army troops in Thailand. And Thailand had soldiers of its own in South Vietnam: the Queen's Cobras from October 1967, then the Black Panther Division from 1968, serving alongside Americans and Australians.
 
-## 4. The work (8:35)
+> 🎞 On screen: "Which base were you at? Tell us in the comments."
+
+If you served at one of these bases, tell us in the comments which one, and what year.
+
+## 4. The work (9:35)
 
 > 🎞 *There Is a Way* (1967): crews servicing, fueling and arming F-105s; pilots walking out to the aircraft.
 
@@ -107,7 +117,7 @@ Their days followed the flying. Aircraft based in South Vietnam mostly flew in t
 
 > 🎞 Text: "1968: 41,057 Air Force attack sorties over North Vietnam".
 
-In 1968, Air Force fighters flew more than forty-one thousand attack sorties over North Vietnam. Time magazine reported during the war that about four out of every five Air Force strikes on the North came from Thailand.
+In 1968, Air Force fighters flew more than forty-one thousand attack sorties over North Vietnam. In October 1967, Time magazine reported that four out of every five Air Force strikes on the North came from Thailand.
 
 > 🎞 *SAC Semiannual Film Report* (1968): KC-135 refueling. Then night maintenance in a hangar.
 
@@ -117,11 +127,15 @@ Every one of those sorties began on the ground. The aircraft were inspected and 
 
 Guarding all of it was a job of its own. Thai guards and air police shared base defense with American security police, and sentry dogs worked the perimeter.
 
-> 🎞 Udorn: a still or map pin. No reconstruction of the attack.
+> 🎞 Udorn: a still or map pin. No reconstruction of the attack, no casualty images.
 
-The danger was real, even if it was rarely in the news. A little before eleven on the night of the twenty-sixth of July 1968, about two dozen attackers armed with automatic weapons hit Udorn. Thai guards raised the alarm. The attackers damaged an F-4D Phantom and a C-141 transport. Time magazine ran its report under the headline "Hitting a Haven." After the attack, the other Thai bases went on full alert, and American guards who had carried only pistols were issued M-16 rifles.
+Compared with Vietnam, the Thai bases were thought of as safe. In the summer of 1968, Time magazine printed how one American serviceman had put it: "It's a big thing when you don't have to go to bed wondering if somebody's going to lob a mortar shell at you."
 
-## 5. The missions nobody talked about (10:35)
+On the night of the twenty-sixth of July 1968, that changed at Udorn. About two dozen Thai communist guerrillas, carrying automatic rifles and satchel charges, got onto the northern edge of the base at a spot where there was no fence. Thai guards raised the alarm, but the attackers had already damaged two aircraft: an F-4D Phantom and a C-141 transport fitted out for medical evacuation. In the half-hour firefight that followed, a Thai guard was killed and four Americans were wounded.
+
+Time ran the story under the headline "Hitting a Haven." After the attack, every other base in Thailand went on full alert, and American guards who had carried only pistols were issued M-16 rifles.
+
+## 5. The missions nobody talked about (12:10)
 
 > 🎞 C-130s and F-4Cs (public-domain footage). Clouds and monsoon rain. Map: the Ho Chi Minh Trail in Laos.
 
@@ -137,7 +151,7 @@ Over Laos, the EC-121R Batcats from Korat picked up the signals from the sensors
 
 All of this ran a few miles from where thousands of young Americans were fixing aircraft, guarding fences and counting the days until they went home.
 
-## 6. How they lived (12:10)
+## 6. How they lived (13:40)
 
 > 🎞 *Thailand's Role in the Vietnam War* (1967) and *Big Picture: Thailand*: town streets, markets, rice fields, temples. Check the date of *Big Picture: Thailand* before using it as 1960s footage.
 
@@ -145,7 +159,7 @@ Thailand was an old kingdom that had never been ruled by a European power. For y
 
 The heat came in two seasons. First the hot months before the rains, roughly March to May. Then the southwest monsoon, with heavy rain from about May into October.
 
-Most airmen came for a tour of about a year, without their families. Others came for weeks or months on temporary duty from bases elsewhere in the Pacific or back in the States.
+Many came for a year, without their families. Others came for weeks or months on temporary duty.
 
 > 🎞 NARA photos of base housing and barracks in Thailand (see footage list).
 
@@ -153,11 +167,13 @@ The early bases had been rough. At Korat, the first Air Force living area was ca
 
 The money was the Thai baht, fixed at a little under twenty-one baht to the dollar.
 
+Living side by side was not always easy. A State Department briefing in 1969 said good behavior by American servicemen had kept the incident rate low, but that sheer numbers, and differences in language, culture and income, had led to what it called "inevitable incidents" with Thai communities.
+
 > 🎞 Map: Highway 2 from Saraburi through Korat and Udorn to Nong Khai.
 
-Outside the gates were Thai towns and cities: Korat, Udorn, Ubon. The main road into the northeast was a highway built with American money in the 1950s and named, in 1957, Thanon Mittraphap: the Friendship Road. It ran from Saraburi, through Korat, all the way to Nong Khai on the Mekong.
+Outside the gates were Thai towns and cities: Korat, Udorn, Ubon. The main road into the northeast, Highway 2, was built with American money in the 1950s and named, in 1957, Thanon Mittraphap: the Friendship Road. It runs through Korat and Udorn to Nong Khai on the Mekong.
 
-## 7. 1968: the year it all changed (13:35)
+## 7. 1968: the year it all changed (15:20)
 
 > 🎞 A calendar-page card for each event below.
 
@@ -189,7 +205,7 @@ And the American presence kept growing, to nearly forty-eight thousand people in
 
 > 🎞 Text card: "1 November 1968: all bombing of North Vietnam stops".
 
-Then came the biggest change of all. On the first of November 1968, all bombing of North Vietnam stopped. Operation Rolling Thunder, the campaign the Thai bases had grown up around, was over after three and a half years.
+Then came the biggest change of all. On the first of November 1968, all bombing of North Vietnam stopped. Operation Rolling Thunder, the campaign the Thai bases had grown up around, was over after more than three and a half years.
 
 > 🎞 Simple bar graphic: 41,057 (1968) against 213 (1969).
 
@@ -201,11 +217,11 @@ But the bases did not empty. The aircraft turned to Laos. In November 1968 the A
 
 At Korat, the F-105s began giving way to F-4Es that same month. The war the bases had been built for was over. A different war, mostly out of sight, went on.
 
-## 8. After 1968 (16:55)
+## 8. After 1968 (18:40)
 
 > 🎞 Stills of the Thai bases in the early 1970s (NARA).
 
-In 1969, the American presence in Thailand stood at about forty-eight thousand people, thirty-five thousand of them Air Force. That November, a Senate subcommittee held hearings on America's commitments to Thailand. Among the figures put before the senators: about seven hundred and two million dollars spent building military bases there.
+In 1969, the American presence in Thailand stood at about forty-eight thousand people, thirty-five thousand of them Air Force. That November, a Senate subcommittee held hearings on America's commitments to Thailand. When the record was published in 1970, it showed that the United States had spent about seven hundred and two million dollars building military bases in Thailand. It also showed that, under a secret agreement made in 1967, the United States had been paying Thailand fifty million dollars a year in connection with the Thai division sent to South Vietnam.
 
 The drawdown began in 1970. Then in 1972, when North Vietnam invaded the South, the squadrons came back, and aircraft from the Thai bases flew in the Linebacker campaigns, the last great air campaigns of the war.
 
@@ -215,7 +231,7 @@ In May 1975, after the fall of Saigon, Thailand asked the United States to remov
 
 One more thing, for anyone who served there. Under the PACT Act of 2022, the Department of Veterans Affairs presumes exposure to Agent Orange for veterans who served at any U.S. or Royal Thai military base in Thailand between the ninth of January 1962 and the thirtieth of June 1976. If that is you, or someone in your family, the details are on VA dot gov. The link is in the description.
 
-## 9. Close (18:15)
+## 9. Close (20:20)
 
 > 🎞 Slow pan across a flight line at dusk (*There Is a Way*). End card with the next video.
 
@@ -265,6 +281,7 @@ Next time: the American airmen stationed in England in the 1960s, and what they 
 | EB-66 | E B sixty-six |
 | A-1 / A-26 | A one / A twenty-six |
 | M-16 | M sixteen |
+| AK-47 | A K forty-seven |
 | IBM 360 | I B M three sixty |
 | 388th / 355th / 432nd | three eighty-eighth / three fifty-fifth / four thirty-second |
 
@@ -276,14 +293,14 @@ The times are estimates from the word count at 140 words a minute. Replace them 
 
 ```
 0:00 The bases that officially weren't American
-1:00 A "gentleman's agreement"
-3:00 The map: Korat, Takhli, Ubon, Udorn, NKP, U-Tapao
-8:35 The work
-10:35 The missions nobody talked about
-12:10 How they lived
-13:35 1968: the year it all changed
-16:55 After 1968
-18:15 Were you there?
+1:15 A "gentlemen's agreement"
+3:35 The map: Korat, Takhli, Ubon, Udorn, NKP, U-Tapao
+9:35 The work, and the night Udorn was hit
+12:10 The missions nobody talked about
+13:40 How they lived
+15:20 1968: the year it all changed
+18:40 After 1968
+20:20 Were you there?
 ```
 
 ## Thumbnail
@@ -309,7 +326,8 @@ Sources:
 - US Department of State, Foreign Relations of the United States 1969–1976, Vol. XX, doc. 16 (US forces in Thailand, 1969) and doc. 36 (Senate hearings, November 1969). https://history.state.gov/historicaldocuments/frus1969-76v20/d16 and https://history.state.gov/historicaldocuments/frus1969-76v20/d36
 - The Press (Christchurch), Reuters reports of 3 September 1965, 15 March 1967 and 25 January 1968 (Papers Past). https://paperspast.natlib.govt.nz/newspapers/CHP19650903.2.130 , https://paperspast.natlib.govt.nz/newspapers/CHP19670315.2.133 , https://paperspast.natlib.govt.nz/newspapers/CHP19680125.2.122
 - CIA, assessment of air operations from Thai bases (CIA Reading Room). https://www.cia.gov/readingroom/print/1599745
-- Time magazine, "Thailand: Reciprocating a Kindness" (1966) and "Thailand: Hitting a Haven" (1968).
+- Time magazine: "Thailand: Reciprocating a Kindness" (24 Dec 1965) https://time.com/archive/6628688/thailand-reciprocating-a-kindness/ ; "World: Into the Barrel" (13 Oct 1967) https://time.com/archive/6631223/world-into-the-barrel/ ; "Thailand: Hitting a Haven" (2 Aug 1968) https://time.com/archive/6632586/thailand-hitting-a-haven/
+- US Department of State, memo of 16 May 1966 on Thailand (FRUS 1964–1968, Vol. XXVII, doc. 313). https://history.state.gov/historicaldocuments/frus1964-68v27/d313
 - Department of Veterans Affairs, Agent Orange eligibility. https://www.va.gov/disability/eligibility/hazardous-materials-exposure/agent-orange/
 - Base and operation histories: Korat, Takhli, Ubon, Udorn, Nakhon Phanom and U-Tapao; Operation Igloo White; Operation Arc Light; No. 79 Squadron RAAF; Mittraphap Road (Wikipedia, with their cited sources).
 
@@ -352,17 +370,17 @@ Each claim in the script, its source and how sure it is.
 
 | Claim in the script | Source | How sure |
 |---|---|---|
-| 1 Sep 1965: the Thai Interior Minister (Gen. Praphas Charusathien) said the US was not bombing other Southeast Asian countries from Thai bases | Reuters, *The Press*, 3 Sep 1965 (read through a search summary; the archive is not reachable from here) | Good. A newspaper of the day |
-| Eight squadrons on Thai bases flew "all, or virtually all" US land-based strikes on North Vietnam | Declassified State Department history (FRUS 1964–68 Vol. XXVII), read through a search summary | Good. The exact wording should be checked on history.state.gov before it is shown on screen |
+| 1 Sep 1965: the Thai Interior Minister (Gen. Praphas Charusathien) said the US was not bombing other Southeast Asian countries from Thai bases | Reuters, *The Press*, 3 Sep 1965. Papers Past blocks automated readers, so the text was read as quoted in search results | Good. A newspaper of the day |
+| May 1966: eight US squadrons on Thai bases "account for all, or virtually all, US land-based strikes against North Vietnam" | State Department memo, Bundy to Rusk, 16 May 1966 (FRUS 1964–68 Vol. XXVII, doc. 313), read directly | **Good. Exact wording confirmed** |
 | USAF strikes on North Vietnam from Thai bases since March 1965 | CIA Reading Room document | Good |
 | 35,791 USAF and 47,631 US military in Thailand in 1968 | Air Force Magazine, Sept 2004, table "US Military Personnel in Southeast Asia" | Good. Read directly |
 | 29 USAF squadrons, 568 aircraft in Thailand at the end of FY68 (30 June 1968) | Same, table "USAF Squadrons in Southeast Asia" (source: USAF Management Summary SEA) | Good. Read directly |
 | On 31 July 1968: Korat 55 F-105; Takhli 55 F-105; Ubon 74 F-4 and 1 AC-130; Udorn 39 F-4; NKP 33 A-1 and 12 A-26 | Same, table "USAF Attack Aircraft" (source: Col. Perry Lamy, Air War College) | Good. Read directly |
-| "Gentleman's agreement"; bases officially Thai under Thai commanders; Thai air police controlled access with US security police | Wikipedia (USAF in Thailand; Korat RTAFB) | Medium. Consistent across several articles and the Time "stopovers" report |
+| Time's phrase "gentlemen's agreement"; bases considered Thai bases under Thai officers; Thai air police controlled access with US air police helping | Time, "World: Into the Barrel", 13 Oct 1967, read directly | **Good** |
 | Missions directed by 7th AF in Saigon; wings part of 13th AF; a general at Udorn was deputy commander of both | Air Force Magazine, Sept 2004 | Good |
 | Geneva 1962: Laos neutral, no foreign military forces; official denials of the war in Laos | Wikipedia (USAF in Thailand) | Good. Well-documented history |
-| Time, 1966: US planes in Thailand were technically "stopovers" | Time, "Thailand: Reciprocating a Kindness" (1966), read through a search summary | Medium. time.com could not be opened from here |
-| 9 Mar 1967 announcement that US fighter-bombers were flying from Thai bases against North Vietnam | *The Press*, 15 Mar 1967 | Good. A newspaper of the day |
+| Dec 1965: US planes in Thailand "technically" "stopovers"; fighter-bombers "roar daily out of Korat for raids on North Viet Nam"; Thailand "has never known colonial rule" | Time, "Thailand: Reciprocating a Kindness", 24 Dec 1965, read directly | **Good** |
+| 9 Mar 1967 announcement that US fighter-bombers were flying from Thai bases against North Vietnam | *The Press*, 15 Mar 1967, as quoted in search results | Good. A newspaper of the day |
 | Jan 1968: Thai PM Thanom confirmed for the first time that US planes were bombing Laos from Thai bases | *The Press*, 25 Jan 1968 ("U.S. Bombing Of Laos Admitted") | Good |
 | Korat: 388th TFW; about 6,500 airmen by 1967; "Camp Nasty" (1964); first F-4E squadron from Eglin on 17 Nov 1968; night maintenance in the big hangar in 1968 | Wikipedia (Korat RTAFB) | Medium |
 | F-105 crews called it the "Thud" | Wikipedia (F-105 Thunderchief) | Good. Widely known |
@@ -376,16 +394,16 @@ Each claim in the script, its source and how sure it is.
 | Queen's Cobras to South Vietnam in Oct 1967; replaced by the Black Panther Division in 1968 | Wikipedia (Thailand in the Vietnam War) | Medium |
 | Aircraft in Thailand flew over North Vietnam and Laos; those in South Vietnam mostly in the South | Air Force Magazine, Sept 2004 | Good |
 | 41,057 USAF fighter attack sorties over North Vietnam in 1968; 213 in 1969 | Air Force Magazine, Sept 2004 (source: Wayne Thompson, *To Hanoi and Back*) | Good |
-| About 80% of USAF strikes on the North came from Thailand | Time (wartime, exact date not found) | Medium. A CIA paper gives 36% of *all* US sorties, Navy included, for Jan–Sep 1966. The script says "Air Force strikes" and credits Time |
+| Oct 1967: "80% of all U.S. Air Force strikes over the North originate" in Thailand; Udorn "just 40 minutes by air from Hanoi"; U-Tapao "the largest jet field in Southeast Asia" | Time, "World: Into the Barrel", 13 Oct 1967, read directly | **Good.** (A CIA paper gives 36% of *all* US sorties, Navy included, for Jan–Sep 1966; the script says "Air Force strikes", as Time did) |
 | Ubon: 8th TFW "The Wolfpack" (arrived Dec 1965); Operation Bolo, 2 Jan 1967, planned by Col. Robin Olds: 7 MiG-21s shot down, no US losses; "MiG Killers" nickname giving way to "Bridge Busters" after the first combat use of laser-guided bombs in May 1968 | Wikipedia (Ubon RTAFB); Air Force Magazine, Sept 2004 (Bolo: seven aircraft in 12 minutes) | Medium-good |
 | Korat: EC-121D College Eye radar aircraft and 20 EC-121R Batcats from October 1967; the Batcats' mission was the flow of supplies down the trail | Wikipedia (Korat RTAFB) | Medium |
 | Udorn: 432nd TRW fighters credited with 36 aerial victories over the war | Wikipedia (Udorn RTAFB) | Medium |
 | Operation Popeye: from 20 Mar 1967, three C-130s and two F-4Cs at Udorn, two sorties a day, every rainy season until 1972; aim of 30–45 extra days of rain; 54th Weather Reconnaissance Squadron slogan "make mud, not war"; Jack Anderson column March 1971; the name in the New York Times on 3 July 1972 | Wikipedia (Operation Popeye) | Medium-good. Well documented, including 1974 Senate hearings |
 | EC-121s relayed the trail sensor signals to the Infiltration Surveillance Center at NKP | Wikipedia (Operation Igloo White) | Medium. Igloo White names EC-121s as the relay aircraft; the Korat article names the Batcats' trail mission |
 | 1968 the busiest year: 416,140 attack sorties (all services) in Southeast Asia; B-52 sorties 9,686 (1967) and 20,568 (1968) | Air Force Magazine, Sept 2004, table "Attack Sorties in Southeast Asia" | Good |
-| Udorn, 26 Jul 1968, about 22:45: about 25 attackers with automatic weapons; F-4D and C-141 damaged; Thai guards raised the alarm; other bases on alert; US guards issued M-16s instead of pistols; Time headline "Hitting a Haven" | Wikipedia (Udorn); VSPA attack calendar; Time (1968) through a search summary | Medium-good. Deaths left out: they are unconfirmed, and leaving them out keeps the video non-graphic |
+| Udorn, 26 Jul 1968: about two dozen Thai communist guerrillas with AK-47s and satchel charges entered the northern edge of the base where there was no fence; Thai guards raised the alarm after an F-4D and a medevac C-141 had been damaged; half-hour firefight; a Thai guard killed, four Americans wounded; all other bases on full alert; US guards issued M-16s instead of pistols; headline "Hitting a Haven"; the serviceman's quote about mortars | Time, "Thailand: Hitting a Haven", 2 Aug 1968, read directly. Date from Wikipedia (Udorn), the VSPA attack calendar and a RAND-sourced list | **Good.** Wikipedia says the C-141 crew chief was killed; Time does not. The script follows Time |
 | Hot season about March–May; southwest monsoon about May–October | General climate of Thailand | Good. General knowledge, not looked up here |
-| Most airmen served about a year, unaccompanied; others came on temporary duty | USAF rotation chronology (12 months unaccompanied outside Saigon, 1962) and Air Force records showing 60-day TDYs to Ubon in 1968 | **Medium-weak.** No source states the Thailand tour length for 1968 directly. Cut the line if you want only firm facts |
+| Many airmen served a year unaccompanied; others came on temporary duty (softened from "most" on recheck) | USAF rotation chronology (12 months unaccompanied outside Saigon, 1962) and Air Force records showing 60-day TDYs to Ubon in 1968 | Medium. No source states the Thailand tour length for 1968 directly, so the line says "many", not "most" |
 | Baht fixed at 20.80 to the dollar | Thai Royal Decree of 20 Oct 1963; FRED exchange-rate series (20.80 for 1968) | Good |
 | Friendship Highway (Mittraphap Road): built by the US 1955–57 for about $20 million, named 20 Feb 1957, runs from Saraburi through Korat to Nong Khai | Wikipedia (Mittraphap Road) | Medium |
 | Tet Offensive launched 31 Jan 1968 | Air Force Magazine, Sept 2004 | Good |
@@ -399,13 +417,14 @@ Each claim in the script, its source and how sure it is.
 | Drawdown from 48,000 in 1970–71; forces back up in 1972 | FRUS 1969–76 Vol. XX, doc. 164; Air Force Magazine table | Good |
 | May 1975: Thailand asked for US forces to leave by 1976; last USAF personnel left June 1976; U-Tapao is now an international airport | Wikipedia (USAF in Thailand; U-Tapao) | Medium |
 | VA presumes Agent Orange exposure for service at any US or Royal Thai base in Thailand, 9 Jan 1962 – 30 Jun 1976 (PACT Act) | VA.gov, read directly on 8 Dec 2026 | Good |
+| Americans in uniform in Thailand: 4,353 (1962), 14,107 (1965), 47,631 (1968) | Air Force Magazine, Sept 2004, personnel table | Good |
+| 1969: incident rate kept low by good behavior, but "sheer numbers, language, and cultural and income differences have led to inevitable incidents" | FRUS 1969–76 Vol. XX, doc. 16, read directly | **Good** |
+| Senate hearings record released 8 Jun 1970 and printed by GPO; $702 million invested in base construction; secret 1967 accord paying Thailand $50 million a year for sending a combat division to South Vietnam | FRUS 1969–76 Vol. XX, doc. 36 (editorial note), read directly | **Good** |
+| B-52 strikes at Khe Sanh flew from Guam, Thailand and Okinawa | National Museum of the USAF fact sheet "Operation Niagara" and HistoryNet, through search results | Medium-good |
 
 **Left out on purpose:**
 - "At the 1969 peak, more airmen served in Thailand than in South Vietnam." It is on Wikipedia but it is wrong. Air Force Magazine's table shows 58,422 USAF in South Vietnam against 32,901 in Thailand in 1969.
-- Deaths in the Udorn attack. They are unconfirmed, and the video stays non-graphic.
 - Unit nicknames, slang and stories about off-base life. None could be sourced here.
 
 **Before you voice it:**
-1. Open the FRUS State Department pages and confirm the exact words "all, or virtually all".
-2. Decide whether to keep the tour-length line in section 5, the weakest fact in the script.
-3. Ask an Air Force veteran who served in Thailand to read it, if you know one.
+1. Ask an Air Force veteran who served in Thailand to read it, if you know one.

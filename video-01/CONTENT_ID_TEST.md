@@ -5,8 +5,8 @@ It takes about 10 minutes of your time, plus YouTube's processing time.
 
 ## What to upload
 
-Upload the draft video, `video-01/draft/VIDEO1_DRAFT_FULL.mp4`.
-If that file is too large to download in one go, upload the section files in `video-01/draft/` one at a time instead.
+Upload the full draft video, `VIDEO1_DRAFT_FULL.mp4`. It was sent to you in the chat; it isn't in the repository because GitHub refuses files over 100 MB.
+If you can't get the full file, upload the 18 section files in `video-01/draft/` one at a time instead.
 The test should use the same pictures and voice as the final video.
 
 ## Steps

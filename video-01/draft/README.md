@@ -2,7 +2,7 @@
 
 A complete first cut: your narration with archive film, photos, maps and text cards, 23:06 long, 1920x1080.
 
-- **The full video, `VIDEO1_DRAFT_FULL.mp4` (467 MB), is not in the repository.** GitHub refuses files over 100 MB. It was sent to you in the chat instead.
+- **The full video, `VIDEO1_DRAFT_FULL.mp4` (358 MB), is not in the repository.** GitHub refuses files over 100 MB. It was sent to you in the chat instead.
 - **The 18 section files are here**, `VIDEO1_DRAFT_01.mp4` to `VIDEO1_DRAFT_18.mp4`. Each matches the voice file with the same number. Played in order, they make the full video.
 - Every shot is listed in `../SHOT_LIST.md`. Credits and rights are in `../pictures/CREDITS.md`.
 

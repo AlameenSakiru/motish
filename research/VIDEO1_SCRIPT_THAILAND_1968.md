@@ -6,14 +6,14 @@
 
 **Channel:** Flight Line Years
 
-**Length:** about 3,220 words of narration: about 21 to 23 minutes at a calm narration pace (140 to 150 words a minute), plus pauses for footage. That sits inside the 17 to 24 minutes the research recommends, near the top of it. If it runs long after the edit, the easiest cut is the Senate hearings paragraph in section 8.
+**Length:** about 3,440 words as spoken (numbers written out): about 21 to 23 minutes at 150 to 165 words a minute, plus pauses for footage. That sits inside the 17 to 24 minutes the research recommends, near the top of it. If it runs long after the edit, the easiest cut is the Senate hearings paragraph in section 8.
 
 **Written:** 8 December 2026. Every fact was checked against the sources in the table at the end. Where a source is weak, the table says so. No veteran, quote or story is invented. The only quoted words are from the sources named.
 
 **Updated the same day:** the daily-life section was rebuilt from Time magazine's reports of 1965 to 1967. Facts that came only from Wikipedia were checked against official Air Force histories, Air Force Magazine, the State Department's records and the CIA's own history. Four were wrong and have been fixed (see "Corrections" under the fact table).
 
 **How to use this file**
-- The narration is the plain text. Paste only that into the AI voice. A copy with the visual notes removed is in `VIDEO1_NARRATION_THAILAND_1968.txt`.
+- **To record the voice, use `VIDEO1_VOICEOVER_SCRIPT.docx`**: 18 sections, one audio file each, with reading directions and every number written out. This file stays the master copy, with the picture notes and sources.
 - Lines starting with 🎞 are picture notes for the edit. They are not read out.
 - The pronunciation guide is near the end. Add those words to your voice tool's pronunciation list before you generate the audio.
 
@@ -41,7 +41,7 @@ Before this is over, you will see the base that was secretly trying to make it r
 
 This is the story of those bases. Where they were, what flew from them, what the men on the ground actually did, how they lived, and why 1968 was the year their whole war changed.
 
-## 2. The bases that weren't American (1:15)
+## 2. The bases that weren't American (1:10)
 
 > 🎞 *Thailand's Role in the Vietnam War* (1967): Thai countryside, Thai officials. Then a simple animated map: Thailand, Laos, Cambodia, North and South Vietnam.
 
@@ -65,7 +65,7 @@ And in January 1968, Thailand's prime minister, Field Marshal Thanom Kittikachor
 
 For the men who served there, that silence is part of the story. Their war was real. For years, their own governments barely admitted it.
 
-## 3. The map (3:35)
+## 3. The map (3:25)
 
 > 🎞 Animated map. Each base appears as it is named, with its 1968 aircraft count as a small label. Hold the full map at the end of the section.
 
@@ -109,7 +109,7 @@ The Air Force was not alone. By 1969 there were also about eleven thousand Army 
 
 If you served at one of these bases, tell us in the comments which one, and what year.
 
-## 4. The work (8:45)
+## 4. The work (8:40)
 
 > 🎞 *There Is a Way* (1967): crews servicing, fueling and arming F-105s; pilots walking out to the aircraft.
 
@@ -137,7 +137,11 @@ On the night of the twenty-sixth of July 1968, that changed at Udorn. About two 
 
 Time ran the story under the headline "Hitting a Haven." After the attack, every other base in Thailand went on full alert, and American guards who had carried only pistols were issued M-16 rifles.
 
-## 5. The missions nobody talked about (11:15)
+If you want more stories like this, told from the records of the time, subscribing is free, and for a channel this small it makes a real difference.
+
+But Udorn was also home to a mission that almost nobody knew about.
+
+## 5. The missions nobody talked about (11:20)
 
 > 🎞 C-130s and F-4Cs (public-domain footage). Clouds and monsoon rain. Map: the Ho Chi Minh Trail in Laos. Text card with the memo line: "highly unlikely that such operations could remain secret indefinitely" (State Department, 13 January 1967).
 
@@ -155,7 +159,7 @@ Over Laos, around the clock, the EC-121R Batcats from Korat flew in circles abov
 
 All of this ran a few miles from where thousands of young Americans were fixing aircraft, guarding fences and counting the days until they went home.
 
-## 6. How they lived (13:15)
+## 6. How they lived (13:20)
 
 > 🎞 *Thailand's Role in the Vietnam War* (1967) and *Big Picture: Thailand*: temples, markets, rice fields. Check the date of *Big Picture: Thailand* before using it as 1960s footage.
 
@@ -193,7 +197,9 @@ Living side by side was not always easy. Servicemen on leave in Bangkok were han
 
 Tying it together was one road. Highway 2, the main road into the northeast, was built by the United States for about twenty million dollars, and is known in Thai as Thanon Mittraphap: the Friendship Road. It runs through Korat and Udorn to Nong Khai on the Mekong. At night, Time reported in 1965, brightly painted Thai trucks rumbled up it, carrying bombs and jet fuel to the bases.
 
-## 7. 1968: the year it all changed (17:25)
+If this brought back a memory, or showed you a side of the war you never knew about, a like helps this video reach the people who were there.
+
+## 7. 1968: the year it all changed (17:30)
 
 > 🎞 A calendar-page card for each event below.
 
@@ -306,16 +312,16 @@ The narration-only file already spells the aircraft names out this way.
 
 ## Chapters for the description
 
-The times are estimates from the word count at 140 words a minute. Replace them with the real times after the edit.
+The times are estimates at 150 spoken words a minute, from the voiceover script (`VIDEO1_VOICEOVER_SCRIPT.docx`). Replace them with the real times after the edit.
 
 ```
 0:00 The bases that officially weren't American
-1:15 A "gentlemen's agreement"
-3:35 The map: Korat, Takhli, Ubon, Udorn, NKP, U-Tapao
-8:45 The work, and the night Udorn was hit
-11:15 The missions nobody talked about: making rain
-13:15 How they lived: "Today is Sunday"
-17:25 1968: the year it all changed
+1:10 A "gentlemen's agreement"
+3:25 The map: Korat, Takhli, Ubon, Udorn, NKP, U-Tapao
+8:40 The work, and the night Udorn was hit
+11:20 The missions nobody talked about: making rain
+13:20 How they lived: "Today is Sunday"
+17:30 1968: the year it all changed
 20:35 After 1968
 22:20 Were you there?
 ```

@@ -1,12 +1,16 @@
 # Video 1 script: Stationed in Thailand in 1968
 
-**Title:** Stationed in Thailand in 1968: The Air Force Bases Nobody Back Home Knew About
+**Title:** Stationed in Thailand in 1968: The Air Force Bases That Officially Weren't American
+
+(Changed on 8 December 2026 from "...The Air Force Bases Nobody Back Home Knew About". Time magazine reported on the bases from 1965 onward, so that title was not true. The new one is exactly what the sources say: by agreement, they were Thai bases.)
 
 **Channel:** Flight Line Years
 
-**Length:** about 2,940 words of narration: about 20 to 21 minutes at a calm narration pace (140 to 150 words a minute), plus pauses for footage. That sits inside the 17 to 24 minutes the research recommends.
+**Length:** about 3,220 words of narration: about 21 to 23 minutes at a calm narration pace (140 to 150 words a minute), plus pauses for footage. That sits inside the 17 to 24 minutes the research recommends, near the top of it. If it runs long after the edit, the easiest cut is the Senate hearings paragraph in section 8.
 
 **Written:** 8 December 2026. Every fact was checked against the sources in the table at the end. Where a source is weak, the table says so. No veteran, quote or story is invented. The only quoted words are from the sources named.
+
+**Updated the same day:** the daily-life section was rebuilt from Time magazine's reports of 1965 to 1967. Facts that came only from Wikipedia were checked against official Air Force histories, Air Force Magazine, the State Department's records and the CIA's own history. Four were wrong and have been fixed (see "Corrections" under the fact table).
 
 **How to use this file**
 - The narration is the plain text. Paste only that into the AI voice. A copy with the visual notes removed is in `VIDEO1_NARRATION_THAILAND_1968.txt`.
@@ -67,13 +71,11 @@ For the men who served there, that silence is part of the story. Their war was r
 
 So where were these bases, and what flew from them?
 
-First, how fast it grew. In 1962 there were about four thousand Americans in uniform in Thailand. By 1965, about fourteen thousand. By 1968, close to forty-eight thousand.
-
-At the end of June 1968, the Air Force counted twenty-nine squadrons and five hundred and sixty-eight aircraft in Thailand. About thirty-five thousand eight hundred of the Americans there that year were Air Force.
+First, how fast it grew. In 1961, the Air Force had just fifty-seven people in Thailand. In 1962 there were about four thousand Americans in uniform there. By 1965, about fourteen thousand. By 1968, close to forty-eight thousand.
 
 > 🎞 Korat: F-105s on the flight line and in the hangar (*There Is a Way*; NARA photos, see footage list).
 
-Start at Korat, on the plateau of northeast Thailand. Korat was home to the 388th Tactical Fighter Wing. At the end of July 1968 it had fifty-five F-105 Thunderchiefs, the heavy single-seat fighter-bombers their crews called the Thud. By 1967 the base held about six and a half thousand airmen. It had not started that way. When airmen built their first living area there in 1964, it was rough enough to earn the nickname Camp Nasty, a jab at the Army's Camp Friendship next door. Late in 1968, Korat began trading its F-105s for the new F-4E Phantom. The first F-4E squadron arrived from Florida on the seventeenth of November. Korat also flew big four-engine EC-121s. From October 1967, the College Eye radar planes watched the sky for the strike forces, and twenty EC-121R Batcats worked against the flow of supplies down the Ho Chi Minh Trail.
+Start at Korat, on the plateau of northeast Thailand. The first eighteen F-105s arrived there from Japan in August 1964. By 1968, Korat was home to the 388th Tactical Fighter Wing, with fifty-five F-105 Thunderchiefs at the end of July: the heavy single-seat fighter-bombers their crews called the Thud. Korat also flew big four-engine EC-121s: College Eye radar planes that warned the strike forces when MiGs were coming, and EC-121R Batcats, which we will come back to.
 
 > 🎞 Takhli: F-105s; an EB-66 if a public-domain shot can be found.
 
@@ -81,33 +83,33 @@ To the west, in central Thailand, was Takhli, home of the 355th Tactical Fighter
 
 > 🎞 Ubon: F-4 Phantoms. Then a still of RAAF Sabres at Ubon (Australian War Memorial; check the licence).
 
-Far to the east, close to the borders of Laos and Cambodia, was Ubon, home of the 8th Tactical Fighter Wing, the Wolfpack, with seventy-four F-4 Phantoms in July 1968. In January 1967, under Colonel Robin Olds, the wing had flown Operation Bolo, a trap that shot down seven North Vietnamese MiG-21s without losing a single American aircraft. The wing was known as the MiG Killers. After it began dropping laser-guided bombs in May 1968, that name slowly gave way to a new one: the Bridge Busters. Ubon also had a story most Americans never heard. From 1962 until 1968, Australia kept a fighter squadron there: Number 79 Squadron of the Royal Australian Air Force, flying Sabre jets to help guard Thai airspace. Its first pilots and ground crew lived in tents.
+Far to the east, close to the borders of Laos and Cambodia, was Ubon, home of the 8th Tactical Fighter Wing, the Wolfpack, with seventy-four F-4 Phantoms in July 1968. In January 1967, led by Colonel Robin Olds, the wing flew Operation Bolo, a trap that shot down seven North Vietnamese MiG-21s without losing a single American aircraft. Ubon also had a story most Americans never heard. From 1962 until 1968, Australia kept a fighter squadron there: Number 79 Squadron of the Royal Australian Air Force, flying Sabre jets to help guard Thai airspace.
 
 > 🎞 Udorn: RF-4C reconnaissance aircraft and F-4s. A still of an Air America aircraft (check the licence).
 
-In the north, near the Mekong River and the border with Laos, was Udorn, home of the 432nd Tactical Reconnaissance Wing. Time magazine put it forty minutes by air from Hanoi. Its RF-4C photo planes flew over targets just before and after raids, so the damage could be judged. Its F-4 Phantoms, thirty-nine of them in July 1968, flew escort and air patrol to protect the strike forces. Over the course of the war, the wing's fighters were credited with thirty-six aerial victories. Udorn was also the Asian headquarters of Air America, the airline secretly owned by the CIA, which supplied the war in Laos.
+In the north, near the Mekong River and the border with Laos, was Udorn, home of the 432nd Tactical Reconnaissance Wing. Time magazine put it forty minutes by air from Hanoi. Its unarmed reconnaissance jets streaked over targets just before and just after raids to take pictures, so the damage could be judged. It also had thirty-nine F-4 Phantom fighters in July 1968. And Udorn was the main hub of Air America, the airline secretly owned by the CIA, which supplied the war in Laos.
 
 > 🎞 NKP: A-1 Skyraiders, rescue helicopters. Keep it non-graphic: no wounded or crash footage.
 
-East along the Mekong was Nakhon Phanom, usually just called NKP. NKP flew propeller aircraft: thirty-three A-1 Skyraiders and twelve A-26 Invaders in July 1968, part of a wing renamed the 56th Special Operations Wing on the first of August that year. Rescue helicopter crews, the Jolly Green Giants, flew from NKP to pick up airmen shot down over enemy territory, protected by A-1s flying under the call sign Sandy.
+East along the Mekong was Nakhon Phanom, usually just called NKP. NKP flew propeller aircraft: thirty-three A-1 Skyraiders and twelve A-26 Invaders in July 1968, part of a wing renamed the 56th Special Operations Wing on the first of August that year. Rescue helicopter crews, the Jolly Green Giants, flew from NKP to pick up airmen shot down over enemy territory, protected by A-1s flying under the call sign Sandy. Pilots carried a Jolly Green calling card. It said that the bearer, "upon being suitably rescued," agreed to provide "free cheer at the nearest bar" for his rescuers. By October 1967, Time reported, more than two hundred American pilots had been glad to pay off that debt.
 
-Near NKP, in 1967, the Air Force built a surveillance center in about three months. Inside were two IBM 360 computers. Sensors dropped along the Ho Chi Minh Trail in Laos picked up movement on the trail. Aircraft overhead relayed their signals, and the center worked out where the enemy was moving. It was called Task Force Alpha.
+At NKP, in July 1967, the Air Force broke ground on a surveillance center. It was working before the end of the year, and Air Force Magazine later called it the biggest building in Southeast Asia. Inside were two IBM 360 computers, the most powerful then available. Its job was to track what was moving down the Ho Chi Minh Trail in Laos. It was called Task Force Alpha.
 
 > 🎞 U-Tapao: *Sattahip: Tomorrow's Thailand* (1970) for the construction; *Strategic Air Command Semiannual Film Report* (1968) for B-52s and KC-135s.
 
-On the coast, southeast of Bangkok near Sattahip, was U-Tapao, which Time called the largest jet field in Southeast Asia. American engineers began building it in October 1965, and its runway, more than two miles long, opened in July 1966. KC-135 tankers arrived that August. On the tenth of April 1967, the first three B-52s landed there, straight back from a bombing mission over Vietnam. Under the agreement with Thailand, B-52s from U-Tapao were not to fly over Laos or Cambodia on their way to targets in Vietnam. The tankers alone flew more than fifty thousand sorties from U-Tapao between 1966 and 1970, refueling fighters on the way to their targets and on the way home.
+On the coast, southeast of Bangkok near Sattahip, was U-Tapao, which Time called the largest jet field in Southeast Asia. U-Tapao's runway, more than two miles long, was ready in the summer of 1966, and by January 1967 KC-135 tankers were flying from it. The B-52 heavy bombers, Time noted, still had to make a five-thousand-mile run from Guam to bomb in Vietnam. That changed on the tenth of April 1967, when the first B-52s arrived at U-Tapao and flew their first bombing mission from Thailand that same day.
 
 > 🎞 Bangkok street scenes and the JUSMAG compound, April 1968 (National Archives reel 111-LC-54642).
 
-And in Bangkok, Don Muang airport was where the American air presence in Thailand had begun, back in 1961.
+And near Bangkok, at Don Muang airport, American RF-101 reconnaissance jets were already flying by the end of 1962, long before the big bases filled up.
 
-The Air Force was not alone. By 1969 there were also about eleven thousand Army troops in Thailand. And Thailand had soldiers of its own in South Vietnam: the Queen's Cobras from October 1967, then the Black Panther Division from 1968, serving alongside Americans and Australians.
+The Air Force was not alone. By 1969 there were also about eleven thousand Army troops in Thailand. And Thailand sent soldiers of its own to South Vietnam: the Queen's Cobras from 1967, then the Black Panther Division from 1968. By 1972, nearly forty thousand Thai troops had served there.
 
 > 🎞 On screen: "Which base were you at? Tell us in the comments."
 
 If you served at one of these bases, tell us in the comments which one, and what year.
 
-## 4. The work (9:35)
+## 4. The work (8:45)
 
 > 🎞 *There Is a Way* (1967): crews servicing, fueling and arming F-105s; pilots walking out to the aircraft.
 
@@ -119,9 +121,9 @@ Their days followed the flying. Aircraft based in South Vietnam mostly flew in t
 
 In 1968, Air Force fighters flew more than forty-one thousand attack sorties over North Vietnam. In October 1967, Time magazine reported that four out of every five Air Force strikes on the North came from Thailand.
 
-> 🎞 *SAC Semiannual Film Report* (1968): KC-135 refueling. Then night maintenance in a hangar.
+> 🎞 *SAC Semiannual Film Report* (1968): KC-135 refueling. Then crews working on aircraft (*There Is a Way*).
 
-Every one of those sorties began on the ground. The aircraft were inspected and repaired, fueled, and loaded with bombs or missiles. They launched, met tankers in the air, flew the mission, met the tankers again on the way back, and landed, sometimes with damage that had to be fixed before the next launch. At Korat in 1968, F-105s were worked on through the night inside the base's big hangar.
+Every one of those sorties began on the ground. The aircraft were inspected and repaired, fueled, and loaded with bombs or missiles. They launched, met tankers in the air, flew the mission, met the tankers again on the way back, and landed, sometimes with damage that had to be fixed before the next launch.
 
 > 🎞 *Air Force Veterinary Support for Military Dog Program in SEA* (1968): handlers and sentry dogs.
 
@@ -135,45 +137,63 @@ On the night of the twenty-sixth of July 1968, that changed at Udorn. About two 
 
 Time ran the story under the headline "Hitting a Haven." After the attack, every other base in Thailand went on full alert, and American guards who had carried only pistols were issued M-16 rifles.
 
-## 5. The missions nobody talked about (12:10)
+## 5. The missions nobody talked about (11:15)
 
-> 🎞 C-130s and F-4Cs (public-domain footage). Clouds and monsoon rain. Map: the Ho Chi Minh Trail in Laos.
+> 🎞 C-130s and F-4Cs (public-domain footage). Clouds and monsoon rain. Map: the Ho Chi Minh Trail in Laos. Text card with the memo line: "highly unlikely that such operations could remain secret indefinitely" (State Department, 13 January 1967).
 
 Some of what flew from Thailand was secret even by the standards of a secret war.
 
-From Udorn, starting in March 1967, three C-130s and two F-4C Phantoms flew a program called Operation Popeye. Their job was to seed clouds over the Ho Chi Minh Trail, to stretch out the monsoon, soften the roads and set off landslides. The goal was thirty to forty-five extra days of rain each season. The weather squadron that flew it had a slogan: make mud, not war. They flew two sorties a day, every rainy season, until 1972.
+In January 1967, the Defense Department asked the State Department to approve something new: Project Popeye. Aircraft would seed clouds over the Ho Chi Minh Trail to make extra rain, turn the roads to mud and slow the trucks. A test over Laos the autumn before had worked almost too well. In one case, the rain drifted over the border and dropped nine inches in four hours on an American Special Forces camp. A State Department memo called the tests "too successful," and warned that it was "highly unlikely that such operations could remain secret indefinitely."
+
+The program went ahead. From Udorn, starting in March 1967, C-130s and F-4C Phantoms flew the cloud-seeding missions every rainy season until 1972. The weather squadron that flew them had a slogan: make mud, not war.
 
 The public first heard of it in March 1971, in a newspaper column by Jack Anderson. The name Popeye did not appear in print until July 1972, in the New York Times. By then the program had been running from Thailand for five rainy seasons.
 
 > 🎞 EC-121 aircraft (public-domain stills). Map: sensor strings along the trail, signal lines to NKP.
 
-Over Laos, the EC-121R Batcats from Korat picked up the signals from the sensors along the trail and passed them to Task Force Alpha at NKP. The computers there turned the signals into a picture of what was moving down the trail, and that picture went to the planners and the strike aircraft.
+Over Laos, around the clock, the EC-121R Batcats from Korat flew in circles above the trail. The sensors' signals were too weak to reach NKP on their own, so the Batcats picked them up and passed them on to Task Force Alpha. The computers there turned the signals into a picture of what was moving down the trail, and that picture went to the planners and the strike aircraft.
 
 All of this ran a few miles from where thousands of young Americans were fixing aircraft, guarding fences and counting the days until they went home.
 
-## 6. How they lived (13:40)
+## 6. How they lived (13:15)
 
-> 🎞 *Thailand's Role in the Vietnam War* (1967) and *Big Picture: Thailand*: town streets, markets, rice fields, temples. Check the date of *Big Picture: Thailand* before using it as 1960s footage.
+> 🎞 *Thailand's Role in the Vietnam War* (1967) and *Big Picture: Thailand*: temples, markets, rice fields. Check the date of *Big Picture: Thailand* before using it as 1960s footage.
 
-Thailand was an old kingdom that had never been ruled by a European power. For young Americans, almost everything about it was new: the language, the food, the temples, and the heat.
+Thailand was an old kingdom that had never been ruled by a European power. For young Americans, almost everything about it was new: the language, the food, the temples, and the heat. To the Thais, they were farang: foreigners.
 
 The heat came in two seasons. First the hot months before the rains, roughly March to May. Then the southwest monsoon, with heavy rain from about May into October.
 
-Many came for a year, without their families. Others came for weeks or months on temporary duty.
+Most came alone. At the end of 1965, Time magazine reported that no American military families were allowed in Thailand at all. Many came for a year. Others came for weeks or months on temporary duty.
 
 > 🎞 NARA photos of base housing and barracks in Thailand (see footage list).
 
-The early bases had been rough. At Korat, the first Air Force living area was called Camp Nasty. At Ubon, the first Australians lived in tents. By 1968, the big bases had grown into towns of their own, with thousands of people each.
+Housing could be basic. In November 1967, when more B-52s were requested for U-Tapao, the State Department noted that the thousand extra airmen they needed would have to live in substandard housing on the base at first. The Air Force, it said, was prepared to accept that hardship, partly out of consideration for Thai concerns.
 
-The money was the Thai baht, fixed at a little under twenty-one baht to the dollar.
+By 1968, the big bases had grown into towns of their own, with thousands of people each. Some had their own bowling alleys, miniature golf courses and radio stations playing American pop music.
 
-Living side by side was not always easy. A State Department briefing in 1969 said good behavior by American servicemen had kept the incident rate low, but that sheer numbers, and differences in language, culture and income, had led to what it called "inevitable incidents" with Thai communities.
+Many had little time for any of it. In October 1967, Time reported that the flying schedule at Ubon was so hectic that the officers' club put up a sign every week. It read: "Today is Sunday."
+
+> 🎞 Flight line footage, with a fire truck if one appears (*There Is a Way*). Text card: "100 missions".
+
+There were rituals too. When a pilot finished one hundred missions over the North, his fellow pilots and mechanics rolled out a red carpet and gave him a horn-honking parade of fire trucks and maintenance vehicles. In return, he bought the champagne, and spent a month's combat pay that night on drinks for everyone.
+
+> 🎞 Town streets and shopfronts (*Thailand's Role in the Vietnam War*; NARA stills). Do not play "Love Potion No. 9": the title can be said, but the recording is under copyright.
+
+Outside the gates, the towns changed fast. "Everywhere the Americans settle in provincial Thailand," Time wrote in 1966, "a miniature boom inevitably ensues." Tailor shops and bowling alleys went up. In Udorn, Americans ate cheeseburgers and chicken-in-the-basket. Korat had a town square full of fortune-tellers, and miniature golf. Transistor radios played American pop songs. At the end of 1965, the favorite was "Love Potion Number Nine."
+
+The money changed the towns too. In 1965, the U.S. Army's supply command at Korat employed three thousand of the town's eighty thousand people, and paid about a hundred and fifty thousand dollars a month into the town in wages alone. The local money was the Thai baht, fixed at a little under twenty-one baht to the dollar.
+
+> 🎞 Rice fields with an aircraft overhead, if the films have one.
+
+Yet just past the fences, the old rhythms went on. In 1966, Time noticed that farmers tending their rice fields rarely looked up any more when the jets screamed off the runway.
+
+Living side by side was not always easy. Servicemen on leave in Bangkok were handed sheets of advice that included the line: "Never point your foot or your finger at a Thai." And a State Department briefing in 1969 said good behavior had kept the incident rate low, but that sheer numbers, and differences in language, culture and income, had led to what it called "inevitable incidents" with Thai communities.
 
 > 🎞 Map: Highway 2 from Saraburi through Korat and Udorn to Nong Khai.
 
-Outside the gates were Thai towns and cities: Korat, Udorn, Ubon. The main road into the northeast, Highway 2, was built with American money in the 1950s and named, in 1957, Thanon Mittraphap: the Friendship Road. It runs through Korat and Udorn to Nong Khai on the Mekong.
+Tying it together was one road. Highway 2, the main road into the northeast, was built by the United States for about twenty million dollars, and is known in Thai as Thanon Mittraphap: the Friendship Road. It runs through Korat and Udorn to Nong Khai on the Mekong. At night, Time reported in 1965, brightly painted Thai trucks rumbled up it, carrying bombs and jet fuel to the bases.
 
-## 7. 1968: the year it all changed (15:20)
+## 7. 1968: the year it all changed (17:25)
 
 > 🎞 A calendar-page card for each event below.
 
@@ -183,25 +203,21 @@ For the bases in Thailand, 1968 was the year everything changed.
 
 It became the busiest year of the whole air war. Across Southeast Asia, the services flew more than four hundred and sixteen thousand attack sorties, more than in any other year. B-52 sorties more than doubled, from under ten thousand in 1967 to more than twenty thousand in 1968.
 
-In January, the Thai prime minister confirmed the Laos missions. Then, on the thirty-first of January, North Vietnam and the Viet Cong launched the Tet Offensive across South Vietnam.
+On the thirty-first of January, North Vietnam and the Viet Cong launched the Tet Offensive across South Vietnam.
 
 > 🎞 *SAC Semiannual Film Report* (1968): B-52s taking off. Map: Khe Sanh.
 
-At the same time, U.S. Marines were under siege at Khe Sanh. B-52s, including bombers from U-Tapao, pounded the forces around the base. And Task Force Alpha at NKP was ordered to help, using its sensors to track the enemy closing in.
+At the same time, U.S. Marines were under siege at Khe Sanh. B-52s, including bombers from U-Tapao, pounded the forces around the base. And sensors meant for a barrier near the border were rushed to Khe Sanh instead, to track the enemy closing in.
 
-In late February, the first AC-130 gunship began combat missions from Ubon, hunting trucks on the trail in Laos.
-
-In March, six of the Air Force's newest jets, the F-111A, arrived at Takhli for their first combat test. Within weeks, three had been lost. On the twenty-second of April, F-111 combat operations were halted.
+In March, six of the Air Force's newest jets, the F-111A, arrived at Takhli for their first combat test. By late April, three had been lost, and their combat flying was halted.
 
 > 🎞 Johnson's address of 31 March 1968 (public-domain White House or Army footage; check the source).
 
 On the thirty-first of March, President Johnson went on television and announced that he was limiting the bombing of North Vietnam. Bombing stopped north of the twentieth parallel, and soon the line was moved south to the nineteenth. In the same speech, he said he would not run for another term.
 
-In May, F-4s from Ubon became the first to drop a new weapon in combat: the laser-guided bomb.
+In May, F-4s from Ubon began the first combat tests of a new weapon: the laser-guided bomb.
 
-In July came the attack on Udorn. That same month, the Australians' Number 79 Squadron at Ubon was disbanded, after six years in Thailand.
-
-And the American presence kept growing, to nearly forty-eight thousand people in uniform, about the highest it would ever reach.
+In July came the attack on Udorn. By the end of that month, a new gunship, the AC-130, was flying from Ubon, hunting trucks on the trail in Laos. And in early August, the Australians of Number 79 Squadron flew out of Ubon for the last time, after six years in Thailand.
 
 > 🎞 Text card: "1 November 1968: all bombing of North Vietnam stops".
 
@@ -215,9 +231,9 @@ The numbers show how sharp the turn was. In 1968, Air Force fighters flew forty-
 
 But the bases did not empty. The aircraft turned to Laos. In November 1968 the Air Force began Commando Hunt, a long campaign against the trucks and supply routes of the Ho Chi Minh Trail. Across all the services, attack sorties over Laos and Cambodia roughly doubled, from about seventy-five thousand in 1968 to more than a hundred and forty-four thousand in 1969.
 
-At Korat, the F-105s began giving way to F-4Es that same month. The war the bases had been built for was over. A different war, mostly out of sight, went on.
+At Korat, by the end of the year, F-4 Phantoms were replacing the F-105s. The war the bases had been built for was over. A different war, mostly out of sight, went on.
 
-## 8. After 1968 (18:40)
+## 8. After 1968 (20:35)
 
 > 🎞 Stills of the Thai bases in the early 1970s (NARA).
 
@@ -225,13 +241,13 @@ In 1969, the American presence in Thailand stood at about forty-eight thousand p
 
 The drawdown began in 1970. Then in 1972, when North Vietnam invaded the South, the squadrons came back, and aircraft from the Thai bases flew in the Linebacker campaigns, the last great air campaigns of the war.
 
-In May 1975, after the fall of Saigon, Thailand asked the United States to remove its combat forces. The last Air Force personnel left Thailand in June 1976. Today, U-Tapao is an international airport.
+After the fall of Saigon in 1975, the American forces in Thailand were drawn down. In March 1976, the Thai government gave the United States until the twentieth of July to remove its remaining forces, and the bases went back to Thailand. Today, U-Tapao is an international airport.
 
 > 🎞 Plain text card with the VA dates and "VA.gov". No stock images of illness.
 
 One more thing, for anyone who served there. Under the PACT Act of 2022, the Department of Veterans Affairs presumes exposure to Agent Orange for veterans who served at any U.S. or Royal Thai military base in Thailand between the ninth of January 1962 and the thirtieth of June 1976. If that is you, or someone in your family, the details are on VA dot gov. The link is in the description.
 
-## 9. Close (20:20)
+## 9. Close (22:20)
 
 > 🎞 Slow pan across a flight line at dusk (*There Is a Way*). End card with the next video.
 
@@ -266,10 +282,11 @@ Next time: the American airmen stationed in England in the 1960s, and what they 
 | baht | BAHT |
 | Khe Sanh | kay SAHN |
 | F-105 | F one-oh-five |
-| F-4 / F-4D / F-4E | F four / F four D / F four E |
+| F-4 / F-4C / F-4D | F four / F four C / F four D |
+| RF-101 | R F one-oh-one |
+| farang | fah-RAHNG |
 | RF-4C | R F four C |
 | F-111A | F one-eleven A |
-| F-4C | F four C |
 | C-130 | C one thirty |
 | EC-121 / EC-121R | E C one twenty-one / E C one twenty-one R |
 | MiG-21 | MiG twenty-one |
@@ -295,12 +312,12 @@ The times are estimates from the word count at 140 words a minute. Replace them 
 0:00 The bases that officially weren't American
 1:15 A "gentlemen's agreement"
 3:35 The map: Korat, Takhli, Ubon, Udorn, NKP, U-Tapao
-9:35 The work, and the night Udorn was hit
-12:10 The missions nobody talked about
-13:40 How they lived
-15:20 1968: the year it all changed
-18:40 After 1968
-20:20 Were you there?
+8:45 The work, and the night Udorn was hit
+11:15 The missions nobody talked about: making rain
+13:15 How they lived: "Today is Sunday"
+17:25 1968: the year it all changed
+20:35 After 1968
+22:20 Were you there?
 ```
 
 ## Thumbnail
@@ -329,7 +346,13 @@ Sources:
 - Time magazine: "Thailand: Reciprocating a Kindness" (24 Dec 1965) https://time.com/archive/6628688/thailand-reciprocating-a-kindness/ ; "World: Into the Barrel" (13 Oct 1967) https://time.com/archive/6631223/world-into-the-barrel/ ; "Thailand: Hitting a Haven" (2 Aug 1968) https://time.com/archive/6632586/thailand-hitting-a-haven/
 - US Department of State, memo of 16 May 1966 on Thailand (FRUS 1964–1968, Vol. XXVII, doc. 313). https://history.state.gov/historicaldocuments/frus1964-68v27/d313
 - Department of Veterans Affairs, Agent Orange eligibility. https://www.va.gov/disability/eligibility/hazardous-materials-exposure/agent-orange/
-- Base and operation histories: Korat, Takhli, Ubon, Udorn, Nakhon Phanom and U-Tapao; Operation Igloo White; Operation Arc Light; No. 79 Squadron RAAF; Mittraphap Road (Wikipedia, with their cited sources).
+- Time magazine: "Thailand: Holder of the Kingdom, Strength of the Land" (27 May 1966) https://time.com/archive/6629485/thailand-holder-of-the-kingdom-strength-of-the-land/ ; "Thailand: A Greater Involvement" (20 Jan 1967) https://time.com/archive/6889984/thailand-a-greater-involvement/
+- US Department of State: memo on Project Popeye, 13 Jan 1967 (FRUS 1964–68 Vol. XXVIII, doc. 274) https://history.state.gov/historicaldocuments/frus1964-68v28/d274 ; telegram on B-52s at U-Tapao, 22 Nov 1967 (Vol. XXVII, doc. 370) https://history.state.gov/historicaldocuments/frus1964-68v27/d370 ; the 1976 withdrawal (FRUS 1969–76 Vol. E-12, docs. 420 and 422) https://history.state.gov/historicaldocuments/frus1969-76ve12/d420
+- Air Force Magazine: "Igloo White" (Nov 2004) https://www.airandspaceforces.com/article/1104igloo/ ; "MiG Sweep" (Nov 1998) https://www.airandspaceforces.com/article/1198sweep/ ; "The Emergence of Smart Bombs" (Mar 2010) https://www.airandspaceforces.com/article/0310bombs/ ; "The Plain of Jars" (June 1999) https://www.airandspaceforces.com/article/0699jars/ ; Chronology 1960–1969 https://www.airandspaceforces.com/chronology-1960-1969/
+- National Museum of the US Air Force fact sheets: "F-111A in Southeast Asia", "Gunship II: Spectre", "Tracking the MiGs: EC-121 Airborne Early Warning", "Sandy: Locate, Identify, and Protect", "100 Missions North in the Thud". https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/
+- CIA, "CIA Air Operations in Laos, 1955–1974". https://www.cia.gov/resources/csi/static/CIA-Air-Ops-Laos.pdf
+- Australian Department of Defence, review of RAAF service at Ubon (2020). https://www.defence.gov.au/sites/default/files/2020-08/review-vietnam-campaign-recognition-raaf-service-ubon-thailand.pdf
+- US Army Center of Military History, *Allied Participation in Vietnam*. https://history.army.mil/portals/143/Images/Publications/catalog/90-5-1.pdf
 
 Not affiliated with the US Air Force or the Department of Defense.
 ```
@@ -382,49 +405,71 @@ Each claim in the script, its source and how sure it is.
 | Dec 1965: US planes in Thailand "technically" "stopovers"; fighter-bombers "roar daily out of Korat for raids on North Viet Nam"; Thailand "has never known colonial rule" | Time, "Thailand: Reciprocating a Kindness", 24 Dec 1965, read directly | **Good** |
 | 9 Mar 1967 announcement that US fighter-bombers were flying from Thai bases against North Vietnam | *The Press*, 15 Mar 1967, as quoted in search results | Good. A newspaper of the day |
 | Jan 1968: Thai PM Thanom confirmed for the first time that US planes were bombing Laos from Thai bases | *The Press*, 25 Jan 1968 ("U.S. Bombing Of Laos Admitted") | Good |
-| Korat: 388th TFW; about 6,500 airmen by 1967; "Camp Nasty" (1964); first F-4E squadron from Eglin on 17 Nov 1968; night maintenance in the big hangar in 1968 | Wikipedia (Korat RTAFB) | Medium |
-| F-105 crews called it the "Thud" | Wikipedia (F-105 Thunderchief) | Good. Widely known |
-| Takhli: 355th TFW; Shrike-armed F-105s against SAM sites; EB-66 jamming aircraft | Wikipedia (USAF in Thailand; Takhli) | Medium |
-| Ubon: 8th TFW; RAAF No. 79 Squadron with Sabres 1962–68, first crews in tents, disbanded end of July 1968; first AC-130 operations from Ubon 27 Feb 1968; laser-guided bombs in combat from 1968 | Wikipedia (Ubon RTAFB; No. 79 Squadron RAAF) | Medium |
-| Udorn: 432nd TRW; RF-4C photo flights before and after raids; F-4 escort; Air America headquarters (CIA-owned) | Wikipedia (USAF in Thailand; Udorn) | Medium |
-| NKP: wing renamed 56th SOW on 1 Aug 1968; rescue helicopters and A-1 "Sandy" escorts; Task Force Alpha built in about three months from July 1967, with two IBM 360 computers | Wikipedia (Nakhon Phanom; USAF in Thailand; Operation Igloo White) | Medium |
-| U-Tapao: construction from 15 Oct 1965; runway opened July 1966 (11,000 or 11,500 ft; the script says "more than two miles"); KC-135s Aug 1966; first three B-52s landed 10 Apr 1967 after a mission; no overflight of Laos or Cambodia; tankers flew over 50,000 sorties 1966–70 | Wikipedia (U-Tapao Royal Thai Navy Airfield) | Medium |
-| Don Muang: the US air presence began there in April 1961 | Wikipedia (USAF in Thailand) | Medium |
+| Korat: first 18 F-105s arrived from Japan from 6 Aug 1964; 388th TFW; Phantoms replacing F-105s by the end of 1968 (20 F-4s and 34 F-105s on 31 Dec 1968) | Air Force Magazine, Chronology 1960–1969, read directly; almanac wing chart (from Berger's official USAF history) and aircraft table, read directly | Good |
+| F-105 crews called it the "Thud" | National Museum of the USAF fact sheet "100 Missions North in the Thud" | Good |
+| 57 USAF and 542 US military in Thailand in 1961 | Almanac personnel table, read directly | Good |
+| Takhli: 355th TFW; EB-66 electronic-warfare jets; F-105s with radar-guided Shrike missiles against SAM sites | Time, "World: Into the Barrel", 13 Oct 1967, read directly; almanac wing chart | Good |
+| RAAF No. 79 Squadron at Ubon, May 1962 – Aug 1968, Sabres, air defence; released from alert 26 Jul 1968; flew out of Ubon 2 Aug 1968 | Australian Department of Defence, review of RAAF service at Ubon (2020), through search results; Australian War Memorial unit page | Good |
+| AC-130 at Ubon by 31 Jul 1968, hunting trucks on the trail | Almanac aircraft table (1 AC-130 at Ubon on 31 Jul 1968), read directly; National Museum of the USAF, "Gunship II: Spectre" | Good. The old "late February 1968" date could not be confirmed and was removed |
+| May 1968: first combat tests of laser-guided bombs by the 8th TFW at Ubon (May to August 1968) | Air Force Magazine, "The Emergence of Smart Bombs", Mar 2010, read directly; Air Force Life Cycle Management Center history note (433rd TFS from 23 May), through search results | Good. The script now says "began the first combat tests" |
+| Udorn: 432nd TRW; unarmed RF-101 and RF-4C jets photographed targets just before and after raids; 39 F-4s on 31 Jul 1968 | Time, 13 Oct 1967, read directly; almanac wing chart and aircraft table | Good |
+| Udorn the main hub of Air America, the CIA-owned airline that supplied the war in Laos | CIA, "CIA Air Operations in Laos, 1955–1974" and "Air America: Upholding the Airmen's Bond" (cia.gov), through search results | Good. Corrected: the company's headquarters was in Taiwan, so "Asian headquarters" was wrong |
+| NKP: 56th Air Commando Wing redesignated 56th SOW on 1 Aug 1968; A-1 "Sandy" escorts for the rescue helicopters | Luke AFB heritage pamphlet (official lineage); National Museum of the USAF, "Sandy: Locate, Identify, and Protect"; Air Force Magazine, "Determination of a Sandy"; through search results | Good |
+| Jolly Green Giants flew from NKP; the calling card ("upon being suitably rescued... free cheer at the nearest bar"); more than 200 pilots rescued by Oct 1967 | Time, 13 Oct 1967, read directly | Good |
+| Task Force Alpha at NKP: ground broken July 1967, working before the end of the year; "the biggest building in Southeast Asia"; two IBM 360-65 computers, "the most powerful then available" | Air Force Magazine, "Igloo White", Nov 2004, read directly | Good |
+| U-Tapao: runway "ready this summer" (Time, May 1966), 11,500 ft, so "more than two miles"; KC-135s already flying from it in Jan 1967; B-52s faced "a 5,000-mile run from Guam"; first B-52s arrived 10 Apr 1967 and the first B-52 bombing mission from U-Tapao flew that day | Time, 27 May 1966 and 20 Jan 1967, read directly; Air Force Magazine, Chronology 1960–1969, read directly; Andersen AFB heritage pamphlet (three B-52Ds, 10 Apr 1967), through search results | Good |
+| Don Muang: RF-101 "Able Mable" reconnaissance flights from December 1962 | Air Force Magazine, "The Plain of Jars", June 1999, read directly | Good. Corrected: the old line said the presence began there in 1961, which could not be confirmed |
 | About 48,000 US personnel in Thailand in 1969, including 35,000 USAF and 11,000 Army | FRUS 1969–76 Vol. XX, doc. 16 (briefing paper for Nixon's July–Aug 1969 trip) | Good |
-| Queen's Cobras to South Vietnam in Oct 1967; replaced by the Black Panther Division in 1968 | Wikipedia (Thailand in the Vietnam War) | Medium |
+| Queen's Cobras in South Vietnam from 1967 (main body Sept 1967); Black Panther Division from 1968; nearly 40,000 Thai troops served there Sept 1967 – Feb 1972 | US Army Center of Military History, *Allied Participation in Vietnam*; Vietnam War 50th Commemoration allies poster; FRUS; through search results | Good |
 | Aircraft in Thailand flew over North Vietnam and Laos; those in South Vietnam mostly in the South | Air Force Magazine, Sept 2004 | Good |
 | 41,057 USAF fighter attack sorties over North Vietnam in 1968; 213 in 1969 | Air Force Magazine, Sept 2004 (source: Wayne Thompson, *To Hanoi and Back*) | Good |
 | Oct 1967: "80% of all U.S. Air Force strikes over the North originate" in Thailand; Udorn "just 40 minutes by air from Hanoi"; U-Tapao "the largest jet field in Southeast Asia" | Time, "World: Into the Barrel", 13 Oct 1967, read directly | **Good.** (A CIA paper gives 36% of *all* US sorties, Navy included, for Jan–Sep 1966; the script says "Air Force strikes", as Time did) |
-| Ubon: 8th TFW "The Wolfpack" (arrived Dec 1965); Operation Bolo, 2 Jan 1967, planned by Col. Robin Olds: 7 MiG-21s shot down, no US losses; "MiG Killers" nickname giving way to "Bridge Busters" after the first combat use of laser-guided bombs in May 1968 | Wikipedia (Ubon RTAFB); Air Force Magazine, Sept 2004 (Bolo: seven aircraft in 12 minutes) | Medium-good |
-| Korat: EC-121D College Eye radar aircraft and 20 EC-121R Batcats from October 1967; the Batcats' mission was the flow of supplies down the trail | Wikipedia (Korat RTAFB) | Medium |
-| Udorn: 432nd TRW fighters credited with 36 aerial victories over the war | Wikipedia (Udorn RTAFB) | Medium |
-| Operation Popeye: from 20 Mar 1967, three C-130s and two F-4Cs at Udorn, two sorties a day, every rainy season until 1972; aim of 30–45 extra days of rain; 54th Weather Reconnaissance Squadron slogan "make mud, not war"; Jack Anderson column March 1971; the name in the New York Times on 3 July 1972 | Wikipedia (Operation Popeye) | Medium-good. Well documented, including 1974 Senate hearings |
-| EC-121s relayed the trail sensor signals to the Infiltration Surveillance Center at NKP | Wikipedia (Operation Igloo White) | Medium. Igloo White names EC-121s as the relay aircraft; the Korat article names the Batcats' trail mission |
+| Ubon: 8th TFW "Wolfpack"; Operation Bolo, 2 Jan 1967, led by Col. Robin Olds: 12 F-4Cs engaged 14 MiGs and shot down 7, with no losses | Air Force Magazine, "MiG Sweep", Nov 1998, and Chronology 1960–1969, both read directly | Good |
+| Korat: College Eye EC-121D radar planes warned of MiGs; EC-121R Batcats of the 553rd Reconnaissance Wing at Korat, 1967–70 | National Museum of the USAF, "Tracking the MiGs"; 552nd Air Control Wing history (College Eye at Korat); through search results. Air Force Magazine, "Igloo White", read directly | Good |
+| Popeye: Defense asked State in Jan 1967 to approve the operational phase; test over the Lao panhandle in Oct 1966; rain "inundated a U.S. Special Forces camp with nine inches of rain in four hours"; tests "too successful"; "highly unlikely that such operations could remain secret indefinitely"; aircraft to be based in northeast Thailand, including two C-130s | State Department memo, Kohler to Rusk, 13 Jan 1967 (FRUS 1964–68 Vol. XXVIII, doc. 274), read directly | **Good. Exact wording confirmed** |
+| Popeye flown from Udorn from March 1967 by C-130s and F-4Cs, every rainy season to 1972; slogan "make mud, not war"; Jack Anderson column March 1971; the name in the New York Times July 1972 | Wikipedia (Operation Popeye), which cites the 1974 Senate hearings and the New York Times | Medium-good. The memo confirms northeast Thailand and C-130s. Udorn and the dates come from the Wikipedia summary of the Senate record. Aircraft counts and the rain target were removed |
+| Batcats orbited the trail 24 hours a day because the sensor signals were too weak to reach NKP, and relayed them to Task Force Alpha | Air Force Magazine, "Igloo White", read directly | Good |
 | 1968 the busiest year: 416,140 attack sorties (all services) in Southeast Asia; B-52 sorties 9,686 (1967) and 20,568 (1968) | Air Force Magazine, Sept 2004, table "Attack Sorties in Southeast Asia" | Good |
 | Udorn, 26 Jul 1968: about two dozen Thai communist guerrillas with AK-47s and satchel charges entered the northern edge of the base where there was no fence; Thai guards raised the alarm after an F-4D and a medevac C-141 had been damaged; half-hour firefight; a Thai guard killed, four Americans wounded; all other bases on full alert; US guards issued M-16s instead of pistols; headline "Hitting a Haven"; the serviceman's quote about mortars | Time, "Thailand: Hitting a Haven", 2 Aug 1968, read directly. Date from Wikipedia (Udorn), the VSPA attack calendar and a RAND-sourced list | **Good.** Wikipedia says the C-141 crew chief was killed; Time does not. The script follows Time |
 | Hot season about March–May; southwest monsoon about May–October | General climate of Thailand | Good. General knowledge, not looked up here |
-| Many airmen served a year unaccompanied; others came on temporary duty (softened from "most" on recheck) | USAF rotation chronology (12 months unaccompanied outside Saigon, 1962) and Air Force records showing 60-day TDYs to Ubon in 1968 | Medium. No source states the Thailand tour length for 1968 directly, so the line says "many", not "most" |
+| No American military dependents allowed in Thailand (Dec 1965); many served a year unaccompanied; others came on temporary duty | Time, 24 Dec 1965, read directly; USAF rotation chronology; Air Force records of 60-day TDYs to Ubon in 1968 | Good for "most came alone". Medium for tour length, so the line says "many" came for a year |
+| "Farang" (foreigners); Thais "proud and sensitive to any hint of interference by farangs" | Time, 27 May 1966, read directly | Good |
+| Nov 1967: the 1,000 extra personnel for more B-52s at U-Tapao "will have to live in sub-standard housing initially"; USAF "prepared to accept this hardship", partly "out of consideration for Thai problems" | State Department telegram to Bangkok, 22 Nov 1967 (FRUS 1964–68 Vol. XXVII, doc. 370), read directly | **Good** |
+| Some base areas had bowling alleys, miniature-golf courses and radio stations playing American pop; the Ubon officers' club posted "Today is Sunday" each week; the 100-mission parade of fire trucks and maintenance vehicles, champagne, and a month's combat pay on drinks | Time, 13 Oct 1967, read directly | Good |
+| "Everywhere the Americans settle in provincial Thailand, a miniature boom inevitably ensues"; tailor shops and bowling alleys; cheeseburgers and chicken-in-the-basket in Udorn; Korat's square of fortunetellers and miniature golf; farmers "rarely look up any more" at the jets; "Never point your foot or your finger at a Thai" (advice given to servicemen on leave in Bangkok) | Time, 27 May 1966, read directly | Good |
+| "Love Potion No. 9" the favorite pop tune (Dec 1965); the Army's 9th Logistical Command employed 3,000 of Korat's 80,000 people and put $150,000 a month into the town in salaries | Time, 24 Dec 1965, read directly | Good |
 | Baht fixed at 20.80 to the dollar | Thai Royal Decree of 20 Oct 1963; FRED exchange-rate series (20.80 for 1968) | Good |
-| Friendship Highway (Mittraphap Road): built by the US 1955–57 for about $20 million, named 20 Feb 1957, runs from Saraburi through Korat to Nong Khai | Wikipedia (Mittraphap Road) | Medium |
+| Highway 2, the Friendship Highway (Thanon Mittraphap): US-built, about $20 million; runs through Korat and Udorn to Nong Khai; Thai trucks carried bombs and jet fuel up it to the bases at night (1965) | Time, 24 Dec 1965 and 27 May 1966, read directly; the route from maps | Good. Construction dates were removed because Time and Wikipedia differ |
 | Tet Offensive launched 31 Jan 1968 | Air Force Magazine, Sept 2004 | Good |
-| B-52s at Khe Sanh, including from U-Tapao; Task Force Alpha ordered to support Khe Sanh | Wikipedia (Operation Arc Light; Operation Igloo White) | Medium. "Including bombers from U-Tapao" is likely but not stated outright in what was read |
-| F-111A Combat Lancer: six left Nellis for Takhli 15 Mar 1968; third loss 22 Apr halted operations | Wikipedia (Takhli; USAF in Thailand) | Medium |
+| Sensors meant for the DMZ barrier were sent to Khe Sanh in January 1968 and tracked the enemy there | Air Force Magazine, "Igloo White", read directly | Good |
+| F-111A Combat Lancer: six sent to Takhli in March 1968; three lost in Southeast Asia; combat flying halted after the third loss (22 Apr) | National Museum of the USAF, "F-111A in Southeast Asia"; USAF art collection caption; through search results | Good |
 | 31 Mar 1968: bombing halted north of the 20th parallel, later the 19th; Johnson said he would not run again | Air Force Magazine, Sept 2004; Wikipedia (Rolling Thunder) | Good |
 | 1 Nov 1968: all bombing of North Vietnam halted; Rolling Thunder ran 2 Mar 1965 – 31 Oct 1968 | Air Force Magazine, Sept 2004 | Good |
 | Commando Hunt from November 1968 (sources give 1 Nov or 15 Nov; the script says "November") | Air Force Magazine, Sept 2004; Wikipedia | Good |
 | Laos and Cambodia attack sorties, all services: 75,274 (1968) and 144,343 (1969) | Air Force Magazine, Sept 2004 | Good |
 | Nov 1969 Senate hearings on Thailand; $702 million spent building bases | FRUS 1969–76 Vol. XX, doc. 36, read through a search summary | Medium-good |
 | Drawdown from 48,000 in 1970–71; forces back up in 1972 | FRUS 1969–76 Vol. XX, doc. 164; Air Force Magazine table | Good |
-| May 1975: Thailand asked for US forces to leave by 1976; last USAF personnel left June 1976; U-Tapao is now an international airport | Wikipedia (USAF in Thailand; U-Tapao) | Medium |
+| Drawdown after 1975; in March 1976 the Thai government gave the US until 20 Jul 1976 to remove its forces; U-Tapao is now an international airport | FRUS 1969–76 Vol. E-12, docs. 405, 420 and 422, read directly | Good. The old line "last USAF personnel left in June 1976" came only from Wikipedia and was removed |
 | VA presumes Agent Orange exposure for service at any US or Royal Thai base in Thailand, 9 Jan 1962 – 30 Jun 1976 (PACT Act) | VA.gov, read directly on 8 Dec 2026 | Good |
 | Americans in uniform in Thailand: 4,353 (1962), 14,107 (1965), 47,631 (1968) | Air Force Magazine, Sept 2004, personnel table | Good |
 | 1969: incident rate kept low by good behavior, but "sheer numbers, language, and cultural and income differences have led to inevitable incidents" | FRUS 1969–76 Vol. XX, doc. 16, read directly | **Good** |
 | Senate hearings record released 8 Jun 1970 and printed by GPO; $702 million invested in base construction; secret 1967 accord paying Thailand $50 million a year for sending a combat division to South Vietnam | FRUS 1969–76 Vol. XX, doc. 36 (editorial note), read directly | **Good** |
 | B-52 strikes at Khe Sanh flew from Guam, Thailand and Okinawa | National Museum of the USAF fact sheet "Operation Niagara" and HistoryNet, through search results | Medium-good |
 
+**Corrections made in this update** (each was in the previous draft and came only from Wikipedia):
+- Air America: Udorn was its main hub, not its "Asian headquarters". The company was headquartered in Taiwan.
+- Don Muang: American flights there are documented from December 1962. The 1961 date could not be confirmed.
+- AC-130: the "late February 1968" start at Ubon could not be confirmed. Official figures show one at Ubon by 31 July 1968.
+- Laser-guided bombs: "began the first combat tests" (May to August 1968), not "the first to drop" one in combat.
+- 79 Squadron: it flew out of Ubon on 2 August 1968, so "early August", not "disbanded" in July.
+- The withdrawal: the Thai deadline was 20 July 1976, from State Department records. "June 1976" was Wikipedia's.
+
+**Cut because only Wikipedia had them:** Korat's 6,500 airmen; Camp Nasty; the "MiG Killers" and "Bridge Busters" nicknames; Udorn's 36 aerial victories; U-Tapao's 50,000 tanker sorties and the no-overflight rule; the exact Popeye aircraft counts and rain target; the date of the first F-4E squadron; the RAAF tents; night work in Korat's hangar.
+
 **Left out on purpose:**
 - "At the 1969 peak, more airmen served in Thailand than in South Vietnam." It is on Wikipedia but it is wrong. Air Force Magazine's table shows 58,422 USAF in South Vietnam against 32,901 in Thailand in 1969.
-- Unit nicknames, slang and stories about off-base life. None could be sourced here.
+- The bars and massage parlors Time described in the base towns. They are real, but they would hurt ad eligibility, and the channel doesn't need them.
+- A 1966 accident in which a rocket that fell from an F-4C killed four Thai village boys (Time, 27 May 1966). Real, but too graphic for the channel's rules.
 
 **Before you voice it:**
 1. Ask an Air Force veteran who served in Thailand to read it, if you know one.

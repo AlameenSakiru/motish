@@ -109,7 +109,7 @@ Films marked public domain (CC0) in the Internet Archive's government film colle
 | [It's Up To You – Basic Combat Training](https://archive.org/details/gov.dod.dimoc.30201) | 1967 | 28 min | Army basic |
 | [The Men From the Boys](https://archive.org/details/gov.dod.dimoc.30246) | 1969 | 29 min | Army basic, drill sergeants |
 | [Sattahip: Tomorrow's Thailand](https://archive.org/details/gov.dod.dimoc.25547) | 1970 | 25 min | Building U-Tapao air base, Thailand |
-| [Thailand's Role in the Vietnam War](https://archive.org/details/gov.archives.arc.653174) | 1967 | 27 min | Thailand background |
+| ~~Thailand's Role in the Vietnam War~~ (gov.archives.arc.653174) | 1967 | 27 min | **Do not use:** it is an ABC News program; its opening frames say reproduction is prohibited (checked 8 Dec 2026) |
 | [Air Force Veterinary Support for Military Dog Program in SEA](https://archive.org/details/gov.dod.dimoc.27893) | 1968 | – | Sentry dogs on Southeast Asia bases |
 | [Strategic Air Command Semiannual Film Report](https://archive.org/details/gov.dod.dimoc.20791) | 1968 | 23 min | B-52s in Southeast Asia, KC-135s, SAC bases |
 | [Marines 65](https://archive.org/details/gov.dod.dimoc.23436) | 1966 | 29 min | Marines in 1965 (includes combat; keep it non-graphic) |

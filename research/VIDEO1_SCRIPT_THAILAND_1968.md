@@ -43,7 +43,7 @@ This is the story of those bases. Where they were, what flew from them, what the
 
 ## 2. The bases that weren't American (1:10)
 
-> 🎞 *Thailand's Role in the Vietnam War* (1967): Thai countryside, Thai officials. Then a simple animated map: Thailand, Laos, Cambodia, North and South Vietnam.
+> 🎞 *Big Picture: Thailand* (Bangkok temples, Thai royal guard, US aid emblem) and the JUSMAG compound, Bangkok, April 1968 (Thai and US flags). Then a simple map: Thailand, Laos, Cambodia, North and South Vietnam.
 
 Every one of those bases was, on paper, a Thai base, run by a Thai base commander. Time magazine called it a "gentlemen's agreement." The United States brought the aircraft, the money, and most of the people. Thailand kept the name on the gate, the command of the base, and the final say over how much was made public.
 
@@ -161,7 +161,7 @@ All of this ran a few miles from where thousands of young Americans were fixing 
 
 ## 6. How they lived (13:20)
 
-> 🎞 *Thailand's Role in the Vietnam War* (1967) and *Big Picture: Thailand*: temples, markets, rice fields. Check the date of *Big Picture: Thailand* before using it as 1960s footage.
+> 🎞 *Sattahip: Tomorrow's Thailand* (1970) and *Big Picture: Thailand* (1960s; exact date not given): temples, markets, rice fields.
 
 Thailand was an old kingdom that had never been ruled by a European power. For young Americans, almost everything about it was new: the language, the food, the temples, and the heat. To the Thais, they were farang: foreigners.
 
@@ -181,7 +181,7 @@ Many had little time for any of it. In October 1967, Time reported that the flyi
 
 There were rituals too. When a pilot finished one hundred missions over the North, his fellow pilots and mechanics rolled out a red carpet and gave him a horn-honking parade of fire trucks and maintenance vehicles. In return, he bought the champagne, and spent a month's combat pay that night on drinks for everyone.
 
-> 🎞 Town streets and shopfronts (*Thailand's Role in the Vietnam War*; NARA stills). Do not play "Love Potion No. 9": the title can be said, but the recording is under copyright.
+> 🎞 Town streets and markets (*Sattahip: Tomorrow's Thailand*; *Big Picture: Thailand*; NARA still of an airman with Thai children at Korat, 1968). Do not play "Love Potion No. 9": the title can be said, but the recording is under copyright.
 
 Outside the gates, the towns changed fast. "Everywhere the Americans settle in provincial Thailand," Time wrote in 1966, "a miniature boom inevitably ensues." Tailor shops and bowling alleys went up. In Udorn, Americans ate cheeseburgers and chicken-in-the-basket. Korat had a town square full of fortune-tellers, and miniature golf. Transistor radios played American pop songs. At the end of 1965, the favorite was "Love Potion Number Nine."
 
@@ -377,13 +377,16 @@ Were you stationed in Thailand? Tell us which base, what year, and what you did 
 |---|---|---|---|
 | *There Is a Way (Revised)*: F-105 pilots and crews in Southeast Asia | 1967 | Flight line, arming, launches, crews | https://archive.org/details/gov.dod.dimoc.26592 (CC0) |
 | *Sattahip: Tomorrow's Thailand* | 1970 | Building U-Tapao | https://archive.org/details/gov.dod.dimoc.25547 (CC0) |
-| *Thailand's Role in the Vietnam War* | 1967 | Thai countryside and background | https://archive.org/details/gov.archives.arc.653174 (CC0) |
 | *Air Force Veterinary Support for Military Dog Program in SEA* | 1968 | Sentry dogs and handlers | https://archive.org/details/gov.dod.dimoc.27893 (CC0) |
 | *Strategic Air Command Semiannual Film Report* | 1968 | B-52s, KC-135s, refueling | https://archive.org/details/gov.dod.dimoc.20791 (CC0) |
 | National Archives reel 111-LC-54642, includes JUSMAG compound, Bangkok, 10 April 1968 (silent) | 1968 | Bangkok in 1968 | https://archive.org/details/gov.archives.arc.32897 (CC0) |
 | *Big Picture: Thailand* (US Army) | Date not given | Thai towns and people. Check the date before using it as 1960s | https://archive.org/details/gov.archives.arc.2569828 (CC0) |
 | National Archives still photos, US Air Force series | 1960s | Bases, barracks, aircraft | https://catalog.archives.gov (search "Korat", "Udorn", "Ubon", "Takhli", "Nakhon Phanom", "U-Tapao") |
 | RAAF Sabres at Ubon | 1962–68 | The Australian squadron | Australian War Memorial collection. **Check the licence for each photo** |
+
+**Do not use** *Thailand's Role in the Vietnam War* (archive.org gov.archives.arc.653174). Archive.org labels it CC0, but it is really the ABC News program *Scope: Thailand: Counterattack*, and its opening frames say: "Reproduction prohibited… A U.S. television network has the sole proprietary rights." Checked 8 December 2026.
+
+The pictures actually used, shot by shot, are listed in `video-01/SHOT_LIST.md`.
 
 Rules for the edit:
 - Leave out any music or third-party clips that appear inside these films.

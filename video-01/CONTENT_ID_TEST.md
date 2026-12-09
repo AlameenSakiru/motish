@@ -29,6 +29,8 @@ The test should use the same pictures and voice as the final video.
   - But stock-footage companies sometimes upload the same public-domain films and register them with Content ID, which can produce a mistaken claim.
   - A claim on public-domain footage can be disputed: choose "The content is in the public domain" and give the archive.org link from `pictures/CREDITS.md`.
   - Replacing the shot is quicker and safer than disputing it.
+  - The film most likely to be claimed is *There Is a Way* (the F-105 film from Korat). Periscope Film, a stock-footage seller, sells it, so it may be registered with Content ID. It supplies about a fifth of the video's pictures. If a claim names Periscope Film or a similar archive, tell me the timestamps.
+  - Every film's titles were checked: all six were made by the Air Force, Army or Navy, and none shows a copyright notice (details in `pictures/CREDITS.md`).
 - **The photos and maps:** low risk. They come straight from the National Archives, and the maps and cards were drawn for this video.
 
 ## Already checked

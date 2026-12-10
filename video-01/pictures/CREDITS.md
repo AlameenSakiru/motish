@@ -1,6 +1,6 @@
 # Video 1: picture credits and rights
 
-Checked 8 December 2026. Rechecked 9 December 2026: every film's opening and closing titles were read, and the National Archives catalog records were looked up.
+Checked 8 December 2026. Rechecked 9 December 2026: every film's opening and closing titles were read, and the National Archives catalog records were looked up. Three National Archives reels were added on 10 December 2026 (draft 3).
 
 ## Films (all US government works)
 
@@ -14,8 +14,11 @@ What each film's own titles say:
 - *SAC Semiannual Film Report*: "United States Air Force Film Report FR 818, 1968… Produced by Aerospace Audio-Visual Service".
 - JUSMAG reel: Army Signal Corps / DASPO camera slates; catalog use status "Unrestricted".
 - *The Big Picture: Thailand*: "Produced by Army Pictorial Center… presented by the United States Army". The 16mm Filmography dates it 1963.
+- *F-105 Story, Takhli* (three reels): raw Air Force camera film. Its slates read "F-105 Story", project 2-6/740, Det 2, 601st Photo Squadron, dated April to June 1967. No titles, no music, no copyright notice.
+- *Alone, Unarmed and Unafraid*: raw Air Force camera film with Air Force slates (for example "21 Aug 67"). The catalog title says it was shot at Udorn, Thailand, and Tan Son Nhut, Vietnam, and the reel does not say which shot is which, so every caption names both bases.
+- *President Johnson Visits Hawaii*: Army Signal Corps film; catalog use status "Unrestricted".
 
-None of the six shows a copyright notice. The National Archives catalog marks five of them "Restricted - Possibly". That is its standard caution note ("Some or all of this material may be restricted by copyright"), not a finding that anyone owns them.
+None of the films shows a copyright notice. The National Archives catalog marks most of them "Restricted - Possibly". That is its standard caution note ("Some or all of this material may be restricted by copyright"), not a finding that anyone owns them.
 
 Known risk: Periscope Film, a stock-footage seller, sells *There Is a Way* in two parts. If it has registered the film with YouTube's Content ID, F-105 shots could get a mistaken claim. See `../CONTENT_ID_TEST.md`.
 
@@ -27,6 +30,9 @@ Known risk: Periscope Film, a stock-footage seller, sells *There Is a Way* in tw
 | *Strategic Air Command Semiannual Film Report* | 1968 | US Air Force | [archive.org/details/gov.dod.dimoc.20791](https://archive.org/details/gov.dod.dimoc.20791) | US government work, public domain (CC0). The colour has faded to red, so its shots are shown nearly black and white |
 | *Unit Citation Presentation (11th Public Info Det)*, reel 111-LC-54642, JUSMAG Bangkok section (slate dated 16 April 1968) | 1968 | US Army (DASPO) | [archive.org/details/gov.archives.arc.32897](https://archive.org/details/gov.archives.arc.32897) | US government work, public domain (CC0). Only the Bangkok part is used; the first 3 minutes are Nha Trang, Vietnam |
 | *The Big Picture: Thailand* (111-TV-616) | 1960s (1963 per the 16mm Filmography) | US Army Pictorial Center | [archive.org/details/gov.archives.arc.2569828](https://archive.org/details/gov.archives.arc.2569828) | US government work, public domain (CC0) |
+| *F-105 Story, Takhli AB, Thailand*, reels 1 to 3 (342-USAF-42816A) | 1967 | US Air Force (Det 2, 601st Photo Squadron) | [catalog.archives.gov/id/70472](https://catalog.archives.gov/id/70472) | US government work. Silent camera film. Interview shots and slates are not used |
+| *Alone, Unarmed and Unafraid, Udorn RTAFB, Thailand and Tan Son Nhut AB, Vietnam* (342-USAF-48947) | 1967 | US Air Force | [catalog.archives.gov/id/71951](https://catalog.archives.gov/id/71951) | US government work. Captioned "Udorn (Thailand) or Tan Son Nhut (Vietnam)" because the reel mixes both |
+| *President Lyndon B. Johnson Visits Hawaii* (111-LC-53080) | 16 April 1968 | US Army Signal Corps | [catalog.archives.gov/id/32043](https://catalog.archives.gov/id/32043) | US government work; catalog: "Unrestricted". Used after the line about his 31 March speech, captioned with its real place and date (Honolulu, 16 April 1968). It is not footage of the speech |
 
 **Not used:** *Thailand's Role in the Vietnam War* (gov.archives.arc.653174). It is labelled CC0 on archive.org, but it is the ABC News program *Scope: Thailand: Counterattack*. Its opening frames say "Reproduction prohibited… A U.S. television network has the sole proprietary rights."
 
@@ -70,6 +76,11 @@ Four of them (the 342-AF ones) exist online only as small 600-pixel copies, so t
 | `1972_325597323.jpg` | F-111As of the 474th Tactical Fighter Wing | 1972-09-01 | 342-C-K-52480 | [catalog.archives.gov/id/325597323](https://catalog.archives.gov/id/325597323) | Unrestricted |
 | `1972_325597332.jpg` | 56th Security Police Squadron Armored Personnel Carrier | 1972-10-01 | 342-C-K-52654 | [catalog.archives.gov/id/325597332](https://catalog.archives.gov/id/325597332) | Unrestricted |
 | `1972_325597386.jpg` | HH-53 Helicopters Assigned to the 40th Aerospace Rescue Squadron | 1972-10-01 | 342-C-K-67438 | [catalog.archives.gov/id/325597386](https://catalog.archives.gov/id/325597386) | Unrestricted |
+| `1969_325597521.jpg` | Alert Crews Scramble to an United States Air Force HH-3E Helicopter (Nakhon Phanom) | 1969-02-01 | 342-C-KE-36280 | [catalog.archives.gov/id/325597521](https://catalog.archives.gov/id/325597521) | Unrestricted |
+| `1969_325597524.jpg` | An United States Air Force HH-3E Helicopter (Nakhon Phanom) | 1969-02-01 | 342-C-KE-36285 | [catalog.archives.gov/id/325597524](https://catalog.archives.gov/id/325597524) | Unrestricted |
+| `1972_325597320.jpg` | A Celebration on the Flight Line Following a Successful Search and Rescue Mission, Nakhon Phanom Air Base, Thailand | 1972-08-01 | 342-C-K-52028 | [catalog.archives.gov/id/325597320](https://catalog.archives.gov/id/325597320) | Unrestricted |
+| `1972_325597317.jpg` | Rear View of an AC-130 Refueling a HH-53C "Jolly Green", in Flight During a Simulated Search and Rescue Mission (the tanker looks like an HC-130, so the caption just says "refueling") | 1972-08-01 | 342-C-K-52027 | [catalog.archives.gov/id/325597317](https://catalog.archives.gov/id/325597317) | Unrestricted |
+| `1972_325597581.jpg` | Simulated Search and Rescue Mission, Nakhon Phanom Air Base, Thailand | 1972-08-01 | 342-C-KE-52023 | [catalog.archives.gov/id/325597581](https://catalog.archives.gov/id/325597581) | Unrestricted |
 
 ## Maps and text cards
 
@@ -77,3 +88,5 @@ Drawn for this video.
 Country outlines are from Natural Earth (public domain), via the world-atlas package.
 The Ho Chi Minh Trail line is simplified and labelled "approximate".
 The font is Inter (SIL Open Font License).
+The end screen (last 19 seconds) uses a blurred, darkened frame from *F-105 Story* reel 2.
+The thumbnails use National Archives photos 342-C-KE-35593 (A) and 342-C-K-29318 (B), and the fonts Bebas Neue and Inter (both SIL Open Font License).

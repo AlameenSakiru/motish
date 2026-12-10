@@ -89,4 +89,4 @@ Country outlines are from Natural Earth (public domain), via the world-atlas pac
 The Ho Chi Minh Trail line is simplified and labelled "approximate".
 The font is Inter (SIL Open Font License).
 The end screen (last 19 seconds) uses a blurred, darkened frame from *F-105 Story* reel 2.
-The thumbnails use National Archives photos 342-C-KE-35593 (A) and 342-C-K-29318 (B), and the fonts Bebas Neue and Inter (both SIL Open Font License).
+The thumbnails use National Archives photos 342-C-KE-35593 (A and C) and 342-C-K-29318 (B), and the fonts Bebas Neue and Inter (both SIL Open Font License).

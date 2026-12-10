@@ -75,7 +75,7 @@ Were you stationed in Thailand? Tell us which base, what year, and what you did 
 
 ## Settings
 
-- **Thumbnail:** `thumbnail/THUMB_A_airmen_udorn_1968.jpg`
+- **Thumbnail:** `thumbnail/THUMB_C_hidden_war_real_photo.jpg` (your "The Hidden War" layout on the unaltered National Archives photo)
 - **Audience:** No, it's not made for kids.
 - **Category:** Education.
 - **Language:** English. Upload `research/VIDEO1_CAPTIONS_TRANSCRIPT.txt` as the English subtitles (choose "Auto-sync").

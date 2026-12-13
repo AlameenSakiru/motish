@@ -10,16 +10,17 @@ The US Air Bases in Thailand That Officially Weren't American (1968)
 
 68 characters, so phones show all or nearly all of it. Changed on 13 December 2026 from "Stationed in Thailand in 1968: The Air Force Bases That Officially Weren't American" (82 characters), which phones cut off before the hook.
 
-## Description (4,237 of 5,000 characters)
+## Description (2,502 of 5,000 characters)
 
 The chapter times are the real times in draft 3. If the edit changes, update them.
+No links, on request (13 December 2026). The full source links are in `research/VIDEO1_SCRIPT_THAILAND_1968.md`.
 
 ```
 In 1968, close to 36,000 US Air Force airmen were stationed in Thailand during the Vietnam War, at Korat, Takhli, Ubon, Udorn, Nakhon Phanom (NKP), U-Tapao and Don Muang. Officially, every one of those bases was Thai. This is what they were, what flew from them, what the men on the ground did, how they lived, and why 1968 changed their war.
 
 Were you there? Tell us in the comments: which base, what year, and what job.
 
-FOR VETERANS: if you served at a US or Royal Thai base in Thailand between 9 January 1962 and 30 June 1976, the VA presumes Agent Orange exposure under the PACT Act. Details: https://www.va.gov/disability/eligibility/hazardous-materials-exposure/agent-orange/
+FOR VETERANS: if you served at a US or Royal Thai base in Thailand between 9 January 1962 and 30 June 1976, the VA presumes Agent Orange exposure under the PACT Act. Details: search "Agent Orange Thailand" on VA.gov.
 
 CHAPTERS
 0:00 Officially, not one was American
@@ -45,17 +46,15 @@ PICTURES
 All film and photos are US government records, mostly from the National Archives: "F-105 Story" (Takhli, 1967), "Alone, Unarmed and Unafraid" (Udorn and Tan Son Nhut, 1967), "There Is a Way" (1967), "Sattahip: Tomorrow's Thailand" (1970), USAF sentry dog film (1968), SAC film report (1968), "The Big Picture: Thailand", Army film of JUSMAG Bangkok and of President Johnson in Honolulu (1968), and US Air Force photographs (RG 342). Each caption gives the place and date from the original record.
 
 SOURCES
-- Air Force Magazine, "Vietnam Almanac" (Sept 2004): https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2004/September%202004/0904vietnam.pdf
-- State Department, Foreign Relations of the United States: https://history.state.gov/historicaldocuments/frus1964-68v27/d313 , https://history.state.gov/historicaldocuments/frus1964-68v28/d274 , https://history.state.gov/historicaldocuments/frus1964-68v27/d370 , https://history.state.gov/historicaldocuments/frus1969-76v20/d16 , https://history.state.gov/historicaldocuments/frus1969-76v20/d36 , https://history.state.gov/historicaldocuments/frus1969-76ve12/d420
-- Time magazine, 24 Dec 1965, 13 Oct 1967, 2 Aug 1968: https://time.com/archive/6628688/thailand-reciprocating-a-kindness/ , https://time.com/archive/6631223/world-into-the-barrel/ , https://time.com/archive/6632586/thailand-hitting-a-haven/
-- Reuters reports in The Press, 1965–1968 (Papers Past): https://paperspast.natlib.govt.nz/newspapers/CHP19650903.2.130 , https://paperspast.natlib.govt.nz/newspapers/CHP19670315.2.133 , https://paperspast.natlib.govt.nz/newspapers/CHP19680125.2.122
-- Time magazine, 27 May 1966 and 20 Jan 1967: https://time.com/archive/6629485/thailand-holder-of-the-kingdom-strength-of-the-land/ , https://time.com/archive/6889984/thailand-a-greater-involvement/
-- CIA Reading Room: https://www.cia.gov/readingroom/print/1599745
-- Air Force Magazine: "Igloo White" https://www.airandspaceforces.com/article/1104igloo/ ; "The Emergence of Smart Bombs" https://www.airandspaceforces.com/article/0310bombs/ ; "MiG Sweep" https://www.airandspaceforces.com/article/1198sweep/ ; "The Plain of Jars" https://www.airandspaceforces.com/article/0699jars/ ; Chronology 1960–1969 https://www.airandspaceforces.com/chronology-1960-1969/
-- CIA, "CIA Air Operations in Laos, 1955–1974": https://www.cia.gov/resources/csi/static/CIA-Air-Ops-Laos.pdf
-- US Army Center of Military History, "Allied Participation in Vietnam": https://history.army.mil/portals/143/Images/Publications/catalog/90-5-1.pdf
-- National Museum of the US Air Force fact sheets: https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/
-- Australian Department of Defence, RAAF service at Ubon (2020): https://www.defence.gov.au/sites/default/files/2020-08/review-vietnam-campaign-recognition-raaf-service-ubon-thailand.pdf
+- Air Force Magazine, "Vietnam Almanac" (September 2004), "Igloo White", "The Emergence of Smart Bombs", "MiG Sweep", "The Plain of Jars" and its 1960–1969 chronology
+- US State Department, Foreign Relations of the United States, 1964–1968 and 1969–1976
+- Time magazine, 1965–1968
+- Reuters reports in The Press (Christchurch), 1965–1968
+- CIA Reading Room, and "CIA Air Operations in Laos, 1955–1974"
+- US Army Center of Military History, "Allied Participation in Vietnam"
+- National Museum of the US Air Force fact sheets
+- Australian Department of Defence, review of RAAF service at Ubon (2020)
+- Department of Veterans Affairs, Agent Orange eligibility
 
 Narration voice generated with ElevenLabs from our own researched script.
 Not affiliated with the US Air Force or the Department of Defense.

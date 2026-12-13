@@ -1,6 +1,8 @@
 # Video 1 script: Stationed in Thailand in 1968
 
-**Title:** Stationed in Thailand in 1968: The Air Force Bases That Officially Weren't American
+**Title:** The US Air Bases in Thailand That Officially Weren't American (1968)
+
+(Shortened on 13 December 2026 from "Stationed in Thailand in 1968: The Air Force Bases That Officially Weren't American", which was too long for phones. See `video-01/UPLOAD.md`.)
 
 (Changed on 8 December 2026 from "...The Air Force Bases Nobody Back Home Knew About". Time magazine reported on the bases from 1965 onward, so that title was not true. The new one is exactly what the sources say: by agreement, they were Thai bases.)
 

@@ -5,17 +5,19 @@ Everything to paste into YouTube Studio. Written 10 December 2026 for draft 3.
 ## Title
 
 ```
-Stationed in Thailand in 1968: The Air Force Bases That Officially Weren't American
+The US Air Bases in Thailand That Officially Weren't American (1968)
 ```
 
-## Description (4203 of 5,000 characters)
+68 characters, so phones show all or nearly all of it. Changed on 13 December 2026 from "Stationed in Thailand in 1968: The Air Force Bases That Officially Weren't American" (82 characters), which phones cut off before the hook.
+
+## Description (4,237 of 5,000 characters)
 
 The chapter times are the real times in draft 3. If the edit changes, update them.
 
 ```
-By 1968, close to 36,000 American airmen were stationed in Thailand, flying from bases that were officially Thai. This is the story of those bases: where they were, what flew from them, what the men on the ground did, how they lived, and why 1968 changed their war.
+In 1968, close to 36,000 US Air Force airmen were stationed in Thailand during the Vietnam War, at Korat, Takhli, Ubon, Udorn, Nakhon Phanom (NKP), U-Tapao and Don Muang. Officially, every one of those bases was Thai. This is what they were, what flew from them, what the men on the ground did, how they lived, and why 1968 changed their war.
 
-Were you there? Tell us in the comments: which base (Korat, Takhli, Ubon, Udorn, NKP, U-Tapao or Don Muang), what year, and what job.
+Were you there? Tell us in the comments: which base, what year, and what job.
 
 FOR VETERANS: if you served at a US or Royal Thai base in Thailand between 9 January 1962 and 30 June 1976, the VA presumes Agent Orange exposure under the PACT Act. Details: https://www.va.gov/disability/eligibility/hazardous-materials-exposure/agent-orange/
 
@@ -58,13 +60,13 @@ SOURCES
 Narration voice generated with ElevenLabs from our own researched script.
 Not affiliated with the US Air Force or the Department of Defense.
 
-#VietnamWar #USAF #Thailand
+#VietnamWar #USAirForce #VietnamVeterans
 ```
 
-## Tags (346 of 500 characters)
+## Tags (469 of 500 characters)
 
 ```
-Vietnam War, Air Force in Thailand, USAF Thailand, Korat RTAFB, Takhli RTAFB, Ubon RTAFB, Udorn RTAFB, Nakhon Phanom, U-Tapao, Thailand 1968, Vietnam veterans, Vietnam era veterans, F-105 Thunderchief, Operation Rolling Thunder, secret war in Laos, Air Force history, 1960s Air Force, Agent Orange Thailand, PACT Act Thailand, Vietnam War history
+Vietnam War, Vietnam War Thailand, US Air Force Thailand, Air Force in Thailand, Thailand 1968, Korat Air Base, Korat RTAFB, Takhli RTAFB, Ubon RTAFB, Udorn RTAFB, Nakhon Phanom, NKP, U-Tapao, Don Muang, Vietnam veterans, Thailand veterans, Vietnam era veterans, F-105 Thunderchief, F-105 Thud, F-4 Phantom, Jolly Green Giant, Operation Rolling Thunder, secret war in Laos, Agent Orange Thailand, PACT Act Thailand, Air Force history, Vietnam War history, 1960s history
 ```
 
 ## Pinned comment

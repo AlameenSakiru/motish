@@ -158,7 +158,7 @@ The official page **does not mention a generic text-to-speech or narration voice
 
 ### Inferences
 - An ElevenLabs stock or designed voice narrating an original script over real archive footage does not match any listed "must disclose" example. It is closest to the non-realistic and production-assist examples.
-- The official text does not explicitly exempt it, though. The tool cannot see a reason to hide it: ticking "Yes" (or adding a line in the description) costs nothing in monetization according to YouTube's own words, and it removes the PPP-suspension risk for non-disclosure.
+- The official text does not explicitly exempt it, though. There is little reason not to disclose: ticking "Yes" (or adding a line in the description) costs nothing in monetization according to YouTube's own words, and it removes the risk of YPP suspension for non-disclosure.
 - **Must disclose:** any AI-generated or AI-altered *imagery* of real 1960s events (upscaled colorization is borderline; "upscaling" is listed as minor). The same applies to any narration that imitates a real person, such as a recreated voice of a pilot or general.
 - If the channel uses AI-generated music (for example Eleven Music), it loses Premium subscription revenue on those tracks. Licensed or human-made library music avoids this.
 

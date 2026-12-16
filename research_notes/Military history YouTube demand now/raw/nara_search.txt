@@ -1,0 +1,124 @@
+== Jolly Green rescue Southeast Asia
+total 24
+   102043230 | Air Rescue Operations in Southeast Asia, Vietnam | 
+   102043227 | Air Rescue in Southeast Asia, Thailand | 
+   102045836 | New HH53C Jolly Green Giant Rescue Helicopter Displayed, Pentagon, Washington, D.C. | 
+   102047528 | United States Air Force Air Rescue Operations in Southeast Asia, Various Locations | 
+   102043229 | Air Rescue Operations in Southeast Asia, Tuy Hoa Air Base, South Vietnam | 
+== Thule Air Base
+total 70
+   102043236 | Air Secretary Talbott Starts  with Flight to Greenland's Thule Base, Thule Air Force Base, | 
+   102074914 | Exercise "Arctic Night" at Thule, Greenland, Thule Air Force Base, Greenland | 
+   102043091 | Air Force Contributes to IGY Studies, Washington | 
+   102043811 | BMEWS Operational, Flyingdales Moor, Yorkshire, England | 
+   102043854 | Builders Battle Seasons Building Far North Bases, Various Locations | 
+== Operation Bolo MiG
+total 0
+== Kadena Air Base
+total 90
+   102046033 | Operation Tight Top, Kadena Air Force Base, Okinawa | 
+   102047436 | U.S. Paratroopers Jump Into Exercise Freedom Vault, Kadena Air Base, Japan | 
+   102043119 | Air Force Gets New Houses in Okinawa | 
+   102047268 | U.S. Army and United States Air Force Teams Aid Malaysian Flood Victims, Malaysia | 
+   102043104 | Air Force F105S Set NonStop Flight Record, Various Locations | 
+== Clark Air Base
+total 218
+   102046156 | POW Choir, Clark Air Force Base, Philippines | 
+   102045966 | Operation Babylift, Clark Air Force Base, Philippines | 
+   102048189 | Vietnamese Orphan Evacuation From Clark Air Force Base to CONUS, Clark Air Force Base, Phi | 
+   102045984 | Operation Great Shelf, Clark Air Force Base, Philippines | 
+   102042901 | 5th Epidemiological Flight, Clark Air Force Base, Philippines | 
+== Andersen Air Force Base B-52
+total 20
+   102047057 | The B52 Bomber, Andersen Air Force Base, Guam | 
+   148015847 | B-52 Stratofortress at Andersen Air Force Base | [{'year': 1970, 'logicalDate': '1970-01-01'}]
+   69494 | SAC OPS PLAN, ANDERSEN AFB, GUAM | {'month': 7, 'year': 1965, 'day': 17, 'logicalDate': '1965-07-17'}
+   70678 | PREMIER KY PRESENTS MEDALS, ANDERSEN AFB, GUAM | [{'month': 3, 'year': 1967, 'day': 21, 'logicalDate': '1967-03-21'}]
+   69243 | SAC OPS PLAN 52-65, GENERAL RYAN AND LIEUTENANT GENERAL WADE VISIT ANDERSON AIR FORCE BASE | {'month': 4, 'year': 1965, 'logicalDate': '1965-04-01'}
+== Security Police air base defense Vietnam
+total 42
+   102043225 | Air Police Security Guards at Tan Son Nhut Air Base, Vietnam | 
+   102043323 | AllVolunteer Security Police Squadron Provides Security at Phu Cat Air Base, South Vietnam | 
+   102046610 | Sentry Dogs Perform Important Mission in Vietnam, Tan Son Nhut Air Base, Vietnam | 
+   102046772 | South Vietnamese Patrols Guard Busy Tan Son Nhut Air Base Around the Clock, Saigon, South  | 
+   542329498 | CH-46A Helicopter Takes off in Flight, Marines Double Time Across Fields / UH-34D Helicopt | [{'month': 12, 'year': 1966, 'day': 12, 'logicalDate': '1966-12-12'}, {'month': 10, 'year': 1966, 'day': 10, 'logicalDate': '1966-10-10'}, {'month': 12, 'year': 1966, 'day': 3, 'logicalDate': '1966-12-03'}]
+== Forrestal fire
+total 52
+   85922 | USS FORRESTAL FIRE | [{'month': 7, 'year': 1967, 'logicalDate': '1967-07-01'}]
+   85923 | USS FORRESTAL FIRE | [{'month': 7, 'year': 1967, 'day': 29, 'logicalDate': '1967-07-29'}]
+   85924 | USS FORRESTAL FIRE | [{'month': 10, 'year': 1967, 'day': 18, 'logicalDate': '1967-10-18'}]
+   85926 | FORRESTAL FIRE PRESS MATERIAL | [{'month': 7, 'year': 1967, 'logicalDate': '1967-07-01'}]
+   85827 | USS FORRESTAL FIRE - PLAT FOOTAGE Tonkin Gulf | [{'month': 7, 'year': 1967, 'day': 29, 'logicalDate': '1967-07-29'}]
+== Wheelus Air Base
+total 21
+   102043906 | Capsule Recovery Training, Wheelus Air Force Base, Tripoli, Libya | 
+   102074924 | Exercise "Sunburst," Wheelus Field, Tripoli | 
+   102047843 | United States Flies Quick Relief to Libya | 
+   102074933 | General Daniel "Chappie" James, Retires, Various Locations | 
+   102043636 | Arrival In Spain Of United States Citizens For Libya, Seville, Spain | 
+== Task Force Alpha Nakhon Phanom
+total 0
+== Lakenheath
+total 30
+   102044364 | F100 Fighter Retired From United States Air Force, Europe, Royal Air Force, Lakenheath, En
+   102047118 | Thunderjet's Historic Nonstop Hop to England, Various Locations
+   102047724 | United States Air Force Units Start Short Term Tactical Deployments to Europe, Lechfeld Ai
+   102044078 | Coronet Spa, Spangdahlem Air Force Base, Germany
+== Ramstein Air Base
+total 160
+   102046299 | Reforger '76, Ramstein Air Force Base, West Germany
+   102045585 | NATO Reconnaissnace Exchange, Ramstein Air Force Base, Germany
+   102043019 | Aid to Iran, Ramstein Air Force Base, Germany
+   102044078 | Coronet Spa, Spangdahlem Air Force Base, Germany
+== Strategic Air Command alert
+total 37
+   102046430 | SAC Has Command Post Airborne, Omaha, Nebraska
+   102046435 | SAC Stands Ready, Offutt Air Force Base, Nebraska
+   102044997 | InterAmerican Air Chiefs Visit SAC Headquarters, Offutt Air Force Base, Nebraska
+   102044238 | Dual Minuteman III Launch, Vandenberg Air Force Base, California
+== Arc Light B-52 Guam
+total 0
+== R&R Bangkok
+total 0
+== Udorn
+total 101
+   102047470 | U.S.Thailand Radar Control Assures Tight Air Defense Around Udorn Royal Thai Air Force Bas
+   102047641 | United States Air Force Mobile Hospitals in Southeast Asia, Udorn, Thailand
+   102047038 | Thailand Bases, United States Aircraft Strike North Vietnam Targets, Thailand
+   102047569 | United States Air Force Crew of Reconnaissance Aircraft Rescued By Jolly Green Giant Helic
+== Ubon
+total 79
+   102043098 | Air Force Deployment From Thailand, Ubon Royal Thai Air Force Base, Thailand
+   102045718 | Navy Seabee Team Techincal Assistance Program in Thailand
+   102074933 | General Daniel "Chappie" James, Retires, Various Locations
+   102074912 | Downed Air Force F4C Phantom Crew Rescued By "Jolly Green Giant" Helicopter, North Vietnam
+== Korat
+total 130
+   102043336 | American Troops Teaching Thai Armored Units, Korat, Thailand
+   102047038 | Thailand Bases, United States Aircraft Strike North Vietnam Targets, Thailand
+   102047746 | United States Airmen Brighten Reform School Life for Thai Boys and Girls, Korat, Thailand
+   102046394 | Rotation of United States Troops in Thailand
+== Takhli
+total 50
+   102047587 | United States Air Force F111As Arrive in Thailand, Takhli Royal Thai AFB, Thailand
+   102046119 | Pipeline To The Sky
+   102047708 | United States Air Force Thunderchiefs Return From Southeast Asia, Various Locations
+   70472 | F-105 Story, Takhli AB, Thailand
+== U-Tapao
+total 68
+   102047038 | Thailand Bases, United States Aircraft Strike North Vietnam Targets, Thailand
+   102043012 | aguez Rescue, Thailand
+   102043739 | B52s Carry Sunday Punch to Enemy, Various Locations
+   102046945 | Support Munitions Squadron Supplies Bombs For B52 Raids, UTapao Air Base, Thailand
+== MiG F-4 Phantom 1967
+total 0
+== Sputnik
+total 22
+   102046668 | Sixth Anniversary of Vanguar I, Cape Canaveral, Florida
+   102045923 | NORAD Tracks Skylab, Colorado Springs
+   67376 | Russian Science Fiction Film
+   27756 | Newspaper headlines on firing of satellites
+== herbicide perimeter Thailand
+total 0
+== Okinawa 1960s airmen
+total 0

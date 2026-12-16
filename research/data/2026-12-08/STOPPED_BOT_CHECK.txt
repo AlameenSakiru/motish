@@ -1,0 +1,1 @@
+2026-12-08 ~13:05 UTC: watch?v=ozUls1e3HbU returned a redirect to www.google.com (most likely the google.com/sorry bot check). Stopped all YouTube requests. Total requests today: about 62.

@@ -89,4 +89,4 @@ Country outlines are from Natural Earth (public domain), via the world-atlas pac
 The Ho Chi Minh Trail line is simplified and labelled "approximate".
 The font is Inter (SIL Open Font License).
 The end screen (last 19 seconds) uses a blurred, darkened frame from *F-105 Story* reel 2.
-The thumbnails use National Archives photos 342-C-KE-35593 (A and C) and 342-C-K-29318 (B), and the fonts Bebas Neue and Inter (both SIL Open Font License).
+The thumbnails use National Archives photos 342-C-KE-35593 (A and C), 342-C-K-29318 (B), 342-C-KE-42128 (E: F-4E taxiing at Korat, 1970) and 342-C-KE-35596 (F: HH-53 maintenance at Udorn, 18 November 1968), and the fonts Bebas Neue and Inter (both SIL Open Font License). E and F were colour-corrected and cropped only; nothing in the photos was altered.

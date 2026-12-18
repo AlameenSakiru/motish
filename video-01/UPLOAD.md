@@ -77,6 +77,7 @@ Were you stationed in Thailand? Tell us which base, what year, and what you did 
 ## Settings
 
 - **Thumbnail:** `thumbnail/THUMB_C_hidden_war_real_photo.jpg` (your "The Hidden War" layout on the unaltered National Archives photo)
+- **Thumbnail test (added 18 Dec 2026, after a 3% click-through rate in the first 5 days):** test `thumbnail/THUMB_E_officially_thai.jpg` (matches the title's hook) against `thumbnail/THUMB_F_were_you_there.jpg` (speaks to veterans, the 65+ male audience Studio shows). Use YouTube Studio's "Test & compare" if your channel has it; otherwise use E for 7 days, then F for 7 days, and compare click-through rate.
 - **Audience:** No, it's not made for kids.
 - **Category:** Education.
 - **Language:** English. Upload `research/VIDEO1_CAPTIONS_TRANSCRIPT.txt` as the English subtitles (choose "Auto-sync").

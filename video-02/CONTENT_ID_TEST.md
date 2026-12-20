@@ -7,7 +7,7 @@ It needs your YouTube account, so I can't run the test myself.
 | Source | Screen time | Risk | Why |
 |---|---|---|---|
 | Narration (the only sound) | whole video | **None** | Your ElevenLabs voice. No film sound, no music. Most Content ID claims are audio matches, so the biggest cause is gone. |
-| Navy *War Dog*, Da Nang 1967 (428-NPC-39254) | 2:18, 30 shots | **Highest** | Footage Farm sells this reel. CriticalPast sells Navy sentry-dog training clips. |
+| Navy *War Dog*, Da Nang 1967 (428-NPC-39254) | 2:18, 30 shots | **Highest** | Footage Farm sells this reel. CriticalPast sells Navy sentry-dog training clips. Both have sentry-dog clips on their own YouTube channels (CriticalPast: "A sentry dog attacks a soldier wearing a padded suit during a training in Vietnam"; Footage Farm: "Vietnam Dogs Trained For Sentry And Guard Duty 221196-01"), found 20 December 2026. Being on YouTube doesn't mean they are in Content ID, but it makes a match more likely. |
 | Navy Tet reels, Tan Son Nhut 1968 (428-NPC-39453, 39450) | 1:06, 14 shots | Medium | Footage Farm and CriticalPast sell Tan Son Nhut 1968 reels. |
 | 1968 dog film (DIMOC 27893) | 7:02, 94 shots | Low | Released by the Defense Department as CC0. I found no copy on YouTube or at a seller. |
 | Air Force reels (Bien Hoa 1964, Tan Son Nhut 1966, Takhli 1967) | 1:53, 27 shots | Low | The Takhli reel is in video 1, with no claim reported since 13 December. |

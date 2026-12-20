@@ -53,11 +53,24 @@ Not affiliated with the US Air Force or the Department of Defense.
 #VietnamWar #SentryDogs #VietnamVeterans
 ```
 
-## Tags (418 of 500 characters)
+## Tags (464 of 500 characters, as YouTube counts them)
+
+Researched 20 December 2026 from YouTube search autocomplete (35 seed searches) and the top results for "vietnam war dogs documentary", "vietnam sentry dogs" and "air force security police vietnam". Reading the tags of the competing videos stopped at YouTube's bot check.
 
 ```
-sentry dogs, Vietnam sentry dogs, sentry dog handler, Vietnam dog handler, war dogs Vietnam, military working dogs, Vietnam War dogs, Air Force Security Police, Air Police, security police Vietnam, Tan Son Nhut, Bien Hoa, Tet Offensive 1968, Nemo A534, German Shepherd, Lackland, Vietnam War, Vietnam War footage, 1968 footage, Vietnam veterans, Thailand veterans, Air Force history, Vietnam War history, 1960s history
+vietnam sentry dogs, sentry dogs, sentry dog handler, vietnam dog handler, vietnam war dogs, vietnam war dogs documentary, military working dogs vietnam, vietnam k9, air force security police vietnam, usaf security police vietnam, tan son nhut air base 1968, tan son nhat, bien hoa air base vietnam, tet offensive, nemo a534, german shepherd war dog, vietnam war air force footage, vietnam war real footage, vietnam veterans, Flight Line Years
 ```
+
+- **Why these:**
+  - Nearly every tag is a phrase YouTube's own autocomplete suggests, so people really type it. Examples: "vietnam sentry dogs", "vietnam war dogs documentary", "usaf security police vietnam", "tan son nhut air base 1968", "bien hoa air base vietnam", "vietnam war air force footage".
+  - "tan son nhat" is the modern spelling, which many people type.
+  - "Flight Line Years" is the channel name.
+- **Left out on purpose:**
+  - "war dogs": its autocomplete is all the 2016 movie and a video game.
+  - "scout dogs": those were Army dogs, and this video is about Air Force sentry dogs.
+  - "nemo the dog": its autocomplete is Finding Nemo.
+  - "1968 vietnam": its autocomplete is a Roblox game.
+- **How much tags matter:** YouTube says tags play a minimal role in discovery and help mainly with misspellings. The title, thumbnail and description matter much more.
 
 ## Pinned comment
 

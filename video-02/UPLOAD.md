@@ -2,6 +2,8 @@
 
 Everything to paste into YouTube Studio. Written 20 December 2026 for draft round 3.
 
+**Status: published (public) on 20 December 2026**, from draft round 3. It was made public without the private copyright test first, so watch the Restrictions column in Studio for claims.
+
 ## Title
 
 ```

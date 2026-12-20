@@ -2,7 +2,7 @@
 
 The first full cut: your clean narration (`../voice/VO2_clean.mp3`) with archive film, photos, maps and text cards. 16:05 long, 1920x1080, 30 fps.
 
-- **The full video, `VIDEO2_DRAFT_FULL.mp4`, is not in the repository.** GitHub refuses files over 100 MB. It was sent to you in the chat.
+- **The full video, `VIDEO2_DRAFT_FULL.mp4`, is not in the repository.** GitHub refuses files over 100 MB. A copy was sent to you in the chat. That copy is compressed a little more (about 470 MB instead of 707 MB) to fit the chat's 500 MB limit. It is fine for the Content ID test and for uploading, because YouTube re-compresses every upload.
 - **The 13 section files are here**, `VIDEO2_DRAFT_01.mp4` to `VIDEO2_DRAFT_13.mp4`, one per script section. Played in order, they make the full video.
 - Every shot, with its source and on-screen caption, is in `../SHOT_LIST.md`. Credits and rights are in `../CREDITS.md`.
 

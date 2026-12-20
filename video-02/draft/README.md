@@ -1,6 +1,6 @@
 # Video 2 draft
 
-The first full cut: your clean narration (`../voice/VO2_clean.mp3`) with archive film, photos, maps and text cards. 16:05 long, 1920x1080, 30 fps.
+The first full cut: your clean narration (`../voice/VO2_clean.mp3`) with archive film, photos, maps and text cards. 16:04.6 long, 1920x1080, 30 fps.
 
 - **The full video, `VIDEO2_DRAFT_FULL.mp4`, is not in the repository.** GitHub refuses files over 100 MB. A copy was sent to you in the chat. That copy is compressed a little more (about 380 MB instead of 707 MB) to fit the chat's 400 MB limit. It is fine for the Content ID test and for uploading, because YouTube re-compresses every upload.
 - **The 13 section files are here**, `VIDEO2_DRAFT_01.mp4` to `VIDEO2_DRAFT_13.mp4`, one per script section. Played in order, they make the full video.
@@ -29,6 +29,21 @@ The first full cut: your clean narration (`../voice/VO2_clean.mp3`) with archive
 - The silhouette of the handler and dog on the skyline opens the video and comes back at the end on purpose.
 - A few other locations from the 1968 film (the culvert, the kennel corridor, the handler kneeling with his dog) appear twice, minutes apart, from different parts of the shot.
 - 7 shots are slowed slightly to fit (the slowest, the title shot, plays at 76%).
+
+### Recheck, 20 December (round 3)
+
+I looked at a frame every 2 seconds through the whole video and changed 14 shots:
+
+- **Debris on the ground** whose crossed sticks and cloth looked like a grave: trimmed to the part before it.
+- **A dog lying still** while the voice says dogs died: replaced with a Navy training shot.
+- **A soldier's close-up during the Throneburg line** made it look as if he was Throneburg: replaced with a wide shot. The film does not show him.
+- **The Nemo photo still** is now captioned "(not Nemo)", because it is a different dog.
+- A crouched soldier in the 1966 film, a washed-out shot, and one kneeling shot that came twice 46 seconds apart: replaced.
+- Two walking shots now carry the veterinary film caption they come from.
+- The vehicle photo caption now names Nakhon Phanom, as the National Archives record does, and the U-Tapao photo caption names the base and date.
+- Every frame of the 1966 Tan Son Nhut footage that is used was checked at 0.75-second steps: no bodies.
+- All card text was read against the script: it matches, and every line is inside the safe area.
+- Loudness after the changes: −14.7 LUFS, true peak −2.0 dB. No silence longer than 2.5 seconds. Picture and sound are both 16:04.6.
 
 ## What the draft does not have yet
 

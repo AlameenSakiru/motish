@@ -2,7 +2,7 @@ import sys,os,json,subprocess,bisect,concurrent.futures as cf
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import edl2
 S='/tmp/claude-0/s/076769440730/scratchpad/'; V=S+'v2/'; E=V+'edit/'
 FPS=30; FONT='/usr/share/fonts/opentype/inter/Inter-Medium.otf'
-OUT=E+'r2/'
+OUT=E+'r3/'
 for d in ('shots','cap'): os.makedirs(OUT+d,exist_ok=True)
 VO='/home/user/motish/video-02/voice/VO2_clean.mp3'; VOEND=954.07
 def run(cmd):

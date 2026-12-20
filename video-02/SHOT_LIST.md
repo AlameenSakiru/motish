@@ -76,7 +76,7 @@ The caption column is the text shown at the bottom left of the picture. Credits 
 | 4:05.8 | 4.5 s | Film | [428-NPC-39254](https://catalog.archives.gov/id/86059) at 7:17.0 | U.S. Navy sentry dogs, Da Nang, 1967 · U.S. Navy film, National Archives 428-NPC-39254 |
 | 4:10.3 | 3.6 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 1:41.0 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 4:13.9 | 3.4 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 1:45.3 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
-| 4:17.3 | 3.7 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 2:03.5 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 4:17.3 | 3.7 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 13:45.2 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 4:21.0 | 5.0 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 16:56.0 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 4:26.0 | 3.5 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 17:23.3 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 4:29.5 | 4.5 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 18:12.2 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
@@ -126,10 +126,10 @@ The caption column is the text shown at the bottom left of the picture. Credits 
 
 | At | Length | Picture | Source | Caption on screen |
 |---|---|---|---|---|
-| 7:28.0 | 5.0 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 3:13.5 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
-| 7:33.0 | 2.6 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 3:25.0 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
-| 7:35.6 | 4.0 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 0:45.6 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
-| 7:39.6 | 3.5 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 3:19.0 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 7:28.0 | 5.3 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 3:13.5 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 7:33.3 | 1.9 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 3:24.8 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 7:35.2 | 4.2 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 0:45.6 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 7:39.4 | 3.7 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 3:19.0 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 7:43.1 | 4.5 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 3:42.0 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 7:47.6 | 4.5 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 2:08.5 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 7:52.1 | 4.5 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 2:15.5 | Sentry dog team, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
@@ -146,7 +146,7 @@ The caption column is the text shown at the bottom left of the picture. Credits 
 | 8:34.5 | 3.7 s | Film (slowed to 95%) | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 15:55.0 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 8:38.2 | 4.9 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 16:11.0 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 8:43.2 | 4.9 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 16:05.1 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
-| 8:48.1 | 3.7 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 18:27.0 | An air base in South Vietnam · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 8:48.1 | 3.7 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 18:27.0 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 
 ## 08. One night at Tan Son Nhut (8:51.8 in the full video, 76 s, file `draft/VIDEO2_DRAFT_08.mp4`)
 
@@ -161,13 +161,13 @@ The caption column is the text shown at the bottom left of the picture. Credits 
 | 9:21.4 | 4.0 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 5:01.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
 | 9:25.4 | 4.0 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 5:18.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
 | 9:29.4 | 4.0 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 5:43.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
-| 9:33.4 | 4.0 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 6:05.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
-| 9:37.4 | 4.0 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 6:20.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
-| 9:41.4 | 9.3 s | Still frame from the 1968 film, slow push-in | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 22:52 | Sentry dog handler, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 9:33.4 | 2.8 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 6:05.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
+| 9:36.2 | 5.2 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 6:20.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
+| 9:41.4 | 9.3 s | Still frame from the 1968 film, slow push-in | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 22:52 | A sentry dog team, Southeast Asia, 1968 (not Nemo) · U.S. Air Force film (DIMOC 27893) |
 | 9:50.7 | 4.0 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 21:12.8 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 9:54.7 | 4.0 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 21:18.0 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
-| 9:58.7 | 4.5 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 3:57.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
-| 10:03.2 | 4.7 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 5:24.0 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
+| 9:58.7 | 4.5 s | Film | [342-USAF-41804A](https://catalog.archives.gov/id/70137) at 4:05.5 | Tan Son Nhut Air Base, 4 December 1966 · U.S. Air Force film, National Archives 342-USAF-41804 |
+| 10:03.2 | 4.7 s | Film | [428-NPC-39254](https://catalog.archives.gov/id/86059) at 2:35.0 | U.S. Navy sentry dogs, Da Nang, 1967 · U.S. Navy film, National Archives 428-NPC-39254 |
 
 ## 09. Keeping the dogs alive (10:07.8 in the full video, 69 s, file `draft/VIDEO2_DRAFT_09.mp4`)
 
@@ -183,7 +183,7 @@ The caption column is the text shown at the bottom left of the picture. Credits 
 | 10:40.4 | 3.4 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 16:45.5 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 10:43.8 | 5.0 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 17:08.5 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 10:48.8 | 5.0 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 18:43.5 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
-| 10:53.8 | 3.8 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 18:31.5 | An air base in South Vietnam · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 10:53.8 | 3.8 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 18:31.5 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 10:57.6 | 4.2 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 22:20.5 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 11:01.9 | 4.0 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 22:30.0 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 11:05.9 | 5.5 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 17:16.5 | Veterinary care for sentry dogs, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
@@ -222,10 +222,10 @@ The caption column is the text shown at the bottom left of the picture. Credits 
 | 13:08.0 | 5.0 s | Photo, slow push-in | [342-C-K-42373](https://catalog.archives.gov/id/325597278) | 432nd Security Police Squadron on alert, Udorn, Thailand, January 1971 · National Archives 342-C-K-42373 |
 | 13:12.9 | 6.5 s | Map (from video 1): US Air Force bases in Thailand, 1968 | `video-01/pictures/graphics/` | - |
 | 13:19.4 | 6.5 s | Photo, slow push-in | [342-C-K-52654](https://catalog.archives.gov/id/325597332) | Security police armored carrier used for base defense, Nakhon Phanom, October 1972 · National Archives 342-C-K-52654 |
-| 13:26.0 | 6.1 s | Photo, slow push-in | [342-C-K-38016](https://catalog.archives.gov/id/325597257) | U.S. Air Force security police vehicles, Thailand, April 1970 · National Archives 342-C-K-38016 |
+| 13:26.0 | 6.1 s | Photo, slow push-in | [342-C-K-38016](https://catalog.archives.gov/id/325597257) | U.S. Air Force security police vehicles, Nakhon Phanom, Thailand, April 1970 · National Archives 342-C-K-38016 |
 | 13:32.1 | 14.0 s | Text card: c11_va | `graphics/c11_va.png` | - |
 | 13:46.1 | 4.0 s | Film | [342-USAF-42816A reel 1](https://catalog.archives.gov/id/70472) at 17:22.0 | Takhli, Thailand, 1967 · U.S. Air Force film, National Archives 342-USAF-42816 |
-| 13:50.1 | 4.1 s | Photo, slow push-in | [342-AF-105184](https://catalog.archives.gov/id/542309) | U.S. security police instructor with a Royal Thai Air Force officer, March 1969 · National Archives 342-AF-105184 |
+| 13:50.1 | 4.1 s | Photo, slow push-in | [342-AF-105184](https://catalog.archives.gov/id/542309) | U.S. security police instructor with a Royal Thai Air Force officer, U-Tapao, March 1969 · National Archives 342-AF-105184 |
 
 ## 12. When the war ended (13:54.2 in the full video, 67 s, file `draft/VIDEO2_DRAFT_12.mp4`)
 
@@ -237,7 +237,7 @@ The caption column is the text shown at the bottom left of the picture. Credits 
 | 14:11.3 | 4.9 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 20:52.3 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 14:16.2 | 4.9 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 13:20.0 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 14:21.2 | 13.1 s | Text card: c12_numbers | `graphics/c12_numbers.png` | - |
-| 14:34.3 | 2.9 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 15:58.7 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
+| 14:34.3 | 2.9 s | Film | [428-NPC-39254](https://catalog.archives.gov/id/86059) at 3:06.0 | U.S. Navy sentry dogs, Da Nang, 1967 · U.S. Navy film, National Archives 428-NPC-39254 |
 | 14:37.2 | 3.1 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 16:15.6 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |
 | 14:40.3 | 3.8 s | Film | [428-NPC-39254](https://catalog.archives.gov/id/86059) at 7:42.0 | U.S. Navy sentry dogs, Da Nang, 1967 · U.S. Navy film, National Archives 428-NPC-39254 |
 | 14:44.1 | 2.6 s | Film | [DIMOC 27893](https://archive.org/details/gov.dod.dimoc.27893) at 21:22.2 | Sentry dog kennels, Southeast Asia · U.S. Air Force film, 1968 (DIMOC 27893) |

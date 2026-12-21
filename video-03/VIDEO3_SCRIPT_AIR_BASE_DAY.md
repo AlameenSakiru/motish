@@ -1,6 +1,8 @@
 # Video 3 script: one day on a Vietnam air base, 1966
 
-**Working title:** What One Day on a Vietnam Air Base Was Really Like (Real 1966 Footage)
+**Title:** What an Airman's Day in Vietnam Was Really Like in 1966 (Real Footage)
+
+**Why this title (checked 21 December 2026):** the closest competitor, American Air Force Back Then (1,170 subscribers, 13 videos in about a month), shows a clear split. Titles about an airman's *life or a turning point* got 27K to 74K views: basic training at Lackland (74K), first week overseas (70K), first 24 hours in Vietnam (65K), barracks life (42K). Titles about a *duty* stalled at 12K to 20K: the night shift on the flight line, a SAC base, a crew chief, a year at Da Nang. The old title, "What One Day on a Vietnam Air Base Was Really Like", put the base first, not the person. The new one puts the airman first and keeps the "What … Was Really Like (Real Footage)" pattern that works for Reception Station. It is honest: the film shows many airmen, not one man's day, and "an airman's day" means the typical day the script describes.
 
 **Channel:** Flight Line Years
 

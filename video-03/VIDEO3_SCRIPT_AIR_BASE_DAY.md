@@ -11,7 +11,7 @@
 **Written:** 21 December 2026. Every fact comes from a source in the table at the end, and the table says how strong each one is. No veteran, quote or scene is invented. The only quoted words come from the official Air Force history and Defense Department newsfilm sheets of the time.
 
 **Rules for this script:**
-- Lines starting with 🎞 are picture notes for the edit. They are not read out. Film times are reel and minutes:seconds, read from contact sheets at 20-second steps, so they are within about 20 seconds. I will check each one frame by frame in the edit.
+- Lines starting with 🎞 are picture notes for the edit. They are not read out. Film times are reel and minutes:seconds, checked against a shot-by-shot catalogue of all six reels.
 - Main film: *A Day in Vietnam*, U.S. Air Force, silent colour, 5 reels (National Archives 342-USAF-40277). The slates read "A Day in Vietnam", cameraman "Greene", one dated 4 March 1966. The National Archives catalogue places it at Tan Son Nhut Air Base and Saigon. It is raw footage, not a finished film.
 - The film shows Tan Son Nhut. The facts about housing and showers come from other bases in the same months (Bien Hoa, Cam Ranh Bay, Phan Rang). The narration always names the base a fact comes from. Captions never call a shot Tan Son Nhut unless the catalogue does.
 - "You" in the narration speaks to the viewer. It never puts words in a veteran's mouth.
@@ -22,23 +22,23 @@
 
 ## 1. Cold open: the alarm (0:00)
 
-> 🎞 40277 r5 10:00 to 10:40: an airman under a mosquito net switches off his alarm and sits on the edge of the cot, head in his hands. Hold. No music for the first two lines.
+> 🎞 40277 r5 9:52 to 10:42: an airman under a mosquito net switches off his alarm and sits on the edge of the cot, head in his hands. Hold. No music for the first two lines.
 
 If you were stationed on an air base in Vietnam, you know this moment.
 
 The alarm. The heat already in the room. The mosquito net. And somewhere outside, engines that had been running all night.
 
-> 🎞 r1 3:00 to 3:20: F-100 tail against the sunrise, engine start, smoke rolling. Then r1 3:20 to 4:00: A-1 propeller turning in silhouette.
+> 🎞 r1 2:56 to 3:08: F-100 tail against the sunrise, engine start, smoke rolling. Then r1 3:10 to 3:33: A-1 propeller turning in silhouette.
 
 In March 1966, an Air Force cameraman, named on his slate only as Greene, set out to film one ordinary day in the war. Not a battle. A day. The roll was labelled "A Day in Vietnam."
 
-> 🎞 Title card over r1 2:40 to 3:00 (dawn glow over the base): ONE DAY ON THE BASE · 1966.
+> 🎞 Title card over r1 2:25 to 2:55 (dawn glow over the base): ONE DAY ON THE BASE · 1966.
 
 This is that footage: silent, in colour, and kept today at the National Archives. It shows the part of the Air Force's war that happened on the ground: showers, chow lines, flight lines, and a long walk to work in the dark.
 
 ## 2. The shift change (0:52)
 
-> 🎞 r5 0:20 to 1:00 and 5:00 to 6:00: F-100s in their revetments at dawn, the night crew being relieved by the day crew. Then r2 4:40 to 5:20: the day shift arriving by truck (caption without a base name: the catalogue does not place this reel).
+> 🎞 r5 0:11 to 1:05 and 4:51 to 6:12: F-100s at dawn, the night crew being relieved by the day crew. Then r2 4:47 to 6:01: F-105s at sunrise and the day shift arriving by truck (caption without a base name: the catalogue does not place these F-105s).
 
 One of the first things the camera found was a shift change.
 
@@ -46,13 +46,13 @@ On the flight line, the night maintenance crew had been working on the fighters 
 
 The war never stopped for a weekend. The Air Force's own history of these years records that at Bien Hoa, many sections of the 3rd Fighter Wing had the same number of people to run a seven-day, round-the-clock operation as they would have had in the States for a forty-hour week.
 
-> 🎞 r5 6:10 to 6:20: close-up of a young airman's face at dawn, sweat on his forehead, wiping his brow. Hold. (Thumbnail candidate.)
+> 🎞 r5 6:12 to 6:22: close-up of a young airman's face at dawn, sweat on his forehead, wiping his brow. Hold. (Thumbnail candidate.)
 
 So the men who kept the jets flying worked in shifts, around the clock. When one crew went to bed, another walked out onto the ramp.
 
 ## 3. The busiest airfield in the world (1:46)
 
-> 🎞 r4 2:20 to 2:40: A-1Es with bombs taxiing on steel planking. r4 8:00 to 8:40: C-133 loading and C-123s taxiing on the Tan Son Nhut flight line. Map: South Vietnam with Tan Son Nhut, Bien Hoa, Cam Ranh Bay and Phan Rang marked.
+> 🎞 r4 2:20 to 2:59: A-1Es with bombs taxiing on steel planking. r1 5:12 to 6:50: F-100s and the flight line at first light. r4 7:53 to 8:58: C-133 loading and C-123s taxiing on the Tan Son Nhut flight line. Map: South Vietnam with Tan Son Nhut, Bien Hoa, Cam Ranh Bay and Phan Rang marked.
 
 The film was shot at Tan Son Nhut, the big air base on the edge of Saigon.
 
@@ -62,13 +62,13 @@ In September 1966, a Defense Department newsfilm release called Tan Son Nhut "on
 
 Thirty different types of aircraft used the field: Air Force, Army, Navy and Marine Corps, the South Vietnamese Air Force, allied air forces, and commercial airliners flying under military contract.
 
-> 🎞 r2 6:40 to 7:00: a CH-3C helicopter lifting off in silhouette. r1 7:20 to 7:40: South Vietnamese paratroopers being checked before boarding.
+> 🎞 r2 6:39 to 7:19: a CH-3C helicopter in silhouette. r1 7:11 to 8:08: South Vietnamese paratroopers being checked before boarding.
 
 For an airman, that meant one thing. The noise never stopped.
 
 ## 4. The latrine (2:34)
 
-> 🎞 r1 8:00 to 9:40: a long row of airmen, shirtless, shaving and brushing their teeth shoulder to shoulder at a trough. Then r1 0:20 to 0:50: men in the showers.
+> 🎞 r1 8:08 to 9:55: a long row of airmen, shirtless, shaving and brushing their teeth shoulder to shoulder at a trough. Then r1 0:11 to 0:59: men in the showers.
 
 Then came the latrine.
 
@@ -84,7 +84,7 @@ At Cam Ranh Bay, water was so short that the showers were cut off for four hours
 
 ## 5. Where they slept (3:24)
 
-> 🎞 r5 10:00 to 10:40 again, a different part of the shot: the cot, the net, the small table. Then the newsfilm text card for Phan Rang.
+> 🎞 r5 9:52 to 10:42 again, a different part of the shot: the cot, the net, the small table. Then the newsfilm text card for Phan Rang.
 
 Where an airman slept depended on where he landed.
 
@@ -100,7 +100,7 @@ And on bases that flew around the clock, someone was always coming or going. The
 
 ## 6. Chow (4:52)
 
-> 🎞 r2 7:20 to 8:20 and r4 9:00 to 10:20: bakers in white making biscuits and rolls before dawn, rolling out dough, sliding trays into the oven. Close-up of a tray of finished biscuits.
+> 🎞 r2 7:24 to 8:43 and r4 8:58 to 10:35: bakers in white making biscuits and rolls before dawn, rolling out dough, sliding trays into the oven. Close-up of a tray of finished biscuits.
 
 Before most of the base was awake, the bakers were already at work.
 
@@ -108,37 +108,37 @@ The cameraman found them in the kitchen in the early morning, rolling out dough 
 
 Mess halls were crowded too. At Bien Hoa, the history says, enlisted men were given an allowance to eat at the club or elsewhere, just to take the pressure off. On bases with no mess hall at all, airmen received two dollars and fifty-seven cents a day to feed themselves.
 
-> 🎞 r2 3:20 to 4:20 and r3 4:00 to 4:40: an Air Force forward air controller washing up and going through the chow line at an Army field camp, eating with the soldiers. Caption: "U.S. Air Force forward air controller at an Army field camp, 1966".
+> 🎞 r2 3:28 to 4:47 and r3 3:58 to 4:55: an Air Force forward air controller washing up and going through the chow line at an Army field camp, eating with the soldiers. Caption: "U.S. Air Force forward air controller at an Army field camp, 1966".
 
 Not every airman ate on an air base. The film follows one Air Force forward air controller, a pilot who marked targets for the fighters, at an Army field camp, washing up and standing in the same chow line as the soldiers.
 
 ## 7. Outside the gate (5:50)
 
-> 🎞 r5 1:20 to 2:40: people walking in and out of the Tan Son Nhut main gate at dawn. r4 3:40 to 4:00: traffic and a bus at the main gate. Then r4 0:20 to 1:40 and r5 3:00 to 4:40: the market in Saigon in the early morning.
+> 🎞 r5 1:17 to 3:05: people walking in and out of the Tan Son Nhut main gate at dawn. r4 3:40 to 4:08: traffic and a bus at the main gate. Then r4 0:20 to 1:54 and r5 3:05 to 4:50: the market in Saigon in the early morning.
 
 Just beyond the fence, another day was starting.
 
 The camera turned to the main gate at Tan Son Nhut, where Vietnamese workers and Americans came and went in the first light, and to the market in Saigon, already busy before the sun was up.
 
-> 🎞 r1 1:00 to 2:00: a farmer bent over in a rice paddy. r2 1:40 to 3:00: water buffalo at sunrise. r4 2:00: close-up of a rooster.
+> 🎞 r1 0:59 to 2:25: a farmer bent over in a rice paddy. r2 1:33 to 3:27: water buffalo at sunrise. r4 1:54 to 2:19: close-up of a rooster.
 
 The bases depended on that world outside. At Phan Rang, "as at most other bases," the Air Force history notes, Vietnamese worked as carpenters, labourers, painters, masons, electricians, mechanics, drivers, cooks and kitchen helpers. On many bases, local maids were hired to clean the huts. The history calls them hut maids.
 
 ## 8. The rescue crew (6:34)
 
-> 🎞 r3 0:20 to 2:00: an HH-43 Huskie helicopter landing in a field, two men jumping out. r4 4:20 to 5:40: a "downed pilot" lying in the grass talks on a survival radio and fires a signal flare, and the HH-43 comes in. r3 8:40 to 9:40: the pilot is hoisted aboard.
+> 🎞 r3 0:14 to 2:17: an HH-43 Huskie helicopter landing in a field. r4 4:25 to 6:00: a "downed pilot" lying in the grass talks on a survival radio and fires a signal flare, and the HH-43 comes in and lifts off. r3 8:49 to 9:33: the pilot is hoisted aboard.
 
 Not everyone on the base had a routine day. Some waited for things to go wrong.
 
 The cameraman filmed a rescue crew in an HH-43 Huskie, a small Air Force rescue helicopter with two intermeshing rotors. In the film, a "downed pilot" calls on his survival radio and fires a flare. The helicopter comes in, and a pararescueman goes down on a cable to bring him up. The film does not say whether this was a drill set up for the camera or a real pickup.
 
-> 🎞 r3 2:20 to 3:00: close-ups of the HH-43 crew: a young man in the doorway, a master sergeant looking up.
+> 🎞 r3 5:03 to 5:35: close-ups of the HH-43 crew in helmets during the flight.
 
 The rescue helicopter also worked with the base fire crews. A newsfilm release from Tan Son Nhut that year shows one hooking onto a fire suppression kit, to carry firefighting gear to a crash.
 
 ## 9. The briefing (7:30)
 
-> 🎞 r4 6:00 to 7:40: pilots in flight suits around a map table, planning a mission, laughing, writing. Then r3 3:20 to 3:40: mechanics working on a C-47 and a C-123 engine.
+> 🎞 r4 6:05 to 7:53: pilots in flight suits around a map table, planning a mission, laughing, writing. Then r3 2:50 to 3:58: mechanics, including a master sergeant, working on C-47 and C-123 engines. Optional: r3 2:18 to 2:50, a young airman working on a camera mount.
 
 Inside, the pilots were planning the day's missions.
 
@@ -148,7 +148,7 @@ Everyone did more than one job. Mechanics without equipment, the history says, w
 
 ## 10. Mail, money and the calendar (8:12)
 
-> 🎞 Text card: "Christmas mail to Vietnam, 1966: 2,470 tons" · DoD newsfilm release 309-66. Then 342-USAF-45184 (Thanksgiving dinner, Tan Son Nhut, 1968), the well-lit stretches only: 5:40 to 6:20 and 13:20 to 15:40, airmen in fatigues going down the serving line. Caption: "Thanksgiving dinner, 377th Food Service Squadron, Tan Son Nhut, 1968 · U.S. Air Force film".
+> 🎞 Text card: "Christmas mail to Vietnam, 1966: 2,470 tons" · DoD newsfilm release 309-66. Then 342-USAF-45184 (Thanksgiving dinner, Tan Son Nhut, 1968), the well-lit stretches only: 4:52 to 5:41, 11:36 to 13:47 and 14:39 to 16:05, airmen in fatigues going down the serving line and eating. Caption: "Thanksgiving dinner, 377th Food Service Squadron, Tan Son Nhut, 1968 · U.S. Air Force film".
 
 What kept men going was simple: mail, money, and the calendar.
 
@@ -164,13 +164,13 @@ And then there was the calendar. The tour was one year. The history says the one
 
 ## 11. The day ends (9:37)
 
-> 🎞 r2 1:40 to 3:00: water buffalo against the low sun. r1 4:00 to 5:00: A-1s in silhouette. Then the 1968 sentry dog film (DIMOC 27893, 0:32): handler and dog on the skyline. Caption on that shot: "Sentry dog team, Southeast Asia, 1968 · U.S. Air Force film".
+> 🎞 r2 1:33 to 3:27: water buffalo against the low sun. r1 3:33 to 5:12: A-1s in silhouette. Then the 1968 sentry dog film (DIMOC 27893, 0:32): handler and dog on the skyline. Caption on that shot: "Sentry dog team, Southeast Asia, 1968 · U.S. Air Force film".
 
 By early 1968, about fifty-eight thousand Air Force people were serving in South Vietnam, only about eleven percent of the Americans there. Behind every mission were the people on the ground who fixed, fuelled, loaded, cooked, guarded, typed and rescued, in shifts, around the clock.
 
 As one crew went to bed, another went out. At dusk, the sentry dog teams walked out to the perimeter, and the night shift took over the flight line again.
 
-> 🎞 r5 10:00 to 10:40, the end of the shot: the airman under the mosquito net. Fade.
+> 🎞 r5 10:17 to 10:42, the end of the shot: the airman under the mosquito net. Fade.
 
 And the next morning, the alarm went off again.
 
@@ -186,7 +186,7 @@ If you served on an air base in Vietnam or Thailand, tell us in the comments: wh
 
 ## Before recording: checks still to do
 
-1. **Film times** are within about 20 seconds (read from contact sheets). I will check every shot frame by frame in the edit, and drop anything that is not what the note says.
+1. **Film times** were checked on 21 December against a catalogue of all 261 shots (scene-cut detection plus a labelled frame of each shot). One note was wrong and is fixed: the close-ups of a master sergeant are a maintenance crew, not the rescue crew.
 2. **Base names in captions.** Reel 2 includes F-105Ds and an Army field camp, which may not be at Tan Son Nhut. Those shots get captions without a base name.
 3. **The rescue sequence** may be a demonstration. The narration already says the film doesn't tell us which. Keep that line.
 4. **The 1968 Thanksgiving film** is dark and colour-faded in many shots. Only the well-lit stretches go in, with colour correction.

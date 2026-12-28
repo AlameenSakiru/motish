@@ -265,3 +265,7 @@ So tell us in the comments. Did you join the Air Force or the Guard to beat the 
 - Udorn: *OO-dorn*
 - Qui Nhon: *kwee NYON*
 - Bien Hoa, Tan Son Nhut, Phan Rang, Cam Ranh, Da Nang: as in videos 2 and 3
+
+## Footage checked and not used
+
+- *DEW Line Story* (1958, archive.org gov.archives.arc.52896): only part of the file would download, and it is a Western Electric company film about building the radar line, colour-faded to pink. A company production may carry its own copyright even in the National Archives, so it is left out. The Thule entry uses the Air Force's own 1957 Thule film and text cards instead.

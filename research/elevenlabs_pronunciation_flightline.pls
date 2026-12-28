@@ -29,4 +29,11 @@
   <lexeme><grapheme>Binh Thuy</grapheme><alias>Bin Twee</alias></lexeme>
   <lexeme><grapheme>Pleiku</grapheme><alias>Play-koo</alias></lexeme>
   <lexeme><grapheme>Da Nang</grapheme><alias>Dah Nahng</alias></lexeme>
+  <!-- Added for video 4 -->
+  <lexeme><grapheme>Tuy Hoa</grapheme><alias>Twee Hwah</alias></lexeme>
+  <lexeme><grapheme>Phu Cat</grapheme><alias>Foo Kaht</alias></lexeme>
+  <lexeme><grapheme>Thule</grapheme><alias>Too-lee</alias></lexeme>
+  <lexeme><grapheme>Qui Nhon</grapheme><alias>Kwee Nyon</alias></lexeme>
+  <lexeme><grapheme>Nha Trang</grapheme><alias>Nyah Trahng</alias></lexeme>
+  <lexeme><grapheme>Zinglersen</grapheme><alias>Zing-ler-sen</alias></lexeme>
 </lexicon>

@@ -4,7 +4,7 @@
 
 **Channel:** Flight Line Years
 
-**Length:** about 2,470 spoken words. At the pace of the channel's narrator (about 157 words a minute including pauses, measured on video 3), that is about 15.7 minutes of voice, about 17 minutes with section pauses and the end screen.
+**Length:** about 2,498 spoken words. At the pace of the channel's narrator (about 157 words a minute including pauses, measured on video 3), that is about 16 minutes of voice, about 17 minutes with section pauses and the end screen.
 
 **Why this video:** Steel and Strategy's "7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft (Real Footage)" reached 51,000 views in two days (checked 28 December 2026), against 1,000 to 2,000 for their other videos. This is our own Air Force version, built on official records. The list and its order are our judgement, and the narration says so.
 
@@ -28,9 +28,9 @@ In the 1960s, millions of young American men lived with the same question. Would
 
 And for a lot of them, the answer was to get there first. Walk into a recruiting office, sign up for four years instead of two, and choose the Air Force, before the Army chose you.
 
-> 🎞 Card: "As many as half of Air Force enlistments were induced by the draft" · Gates Commission, 1970, as reported in Air Force Magazine.
+> 🎞 Card: "Draft motivated volunteers are willing to trade extra time in uniform for preferred service." · President's Commission on an All-Volunteer Armed Force, 1970.
 
-That was not a small group. A presidential commission found that as many as half of the Air Force's enlistments in those years were pushed by the pressure of the draft. Its report also noted something that was sometimes a cause for complaint in the other services. The Air Force never used the draft at all.
+That was not a small group. Looking back at those years, Air Force Magazine put it at as many as half of all Air Force enlistments. In 1970 a presidential commission described the bargain plainly. Enlisting in the Air Force meant two extra years in uniform, and "draft motivated volunteers," it said, "are willing to trade extra time in uniform for preferred service." The same report added, in brackets, a line that said a lot: "the Air Force has never used the draft."
 
 > 🎞 TUY 0:10 to 0:50: pilots in a briefing. Then DAY: flight line at dawn.
 
@@ -134,7 +134,7 @@ The clean-up was called Project Crested Ice. Seven hundred American and Danish p
 
 Number three is a base, but it is also a story about a different way men tried to beat the draft: the Air National Guard.
 
-Join a Guard squadron at home, go to basic training, then serve out your obligation on training weekends and short tours, and keep your job. According to Air Force Magazine, about three quarters of the Guard's and Reserve's membership in those years came from the pressure of the draft.
+Join a Guard squadron at home, go to basic training, then serve out your obligation on training weekends and short tours, and keep your job. A 1969 survey for the presidential commission found that three quarters of the reservists in their first six years had joined because of the draft.
 
 > 🎞 Card: "23 January 1968: USS Pueblo seized · 26 January: 8 Air National Guard fighter squadrons mobilized".
 
@@ -209,7 +209,7 @@ So tell us in the comments. Did you join the Air Force or the Guard to beat the 
 1. **"Rocket City"** comes from veterans' groups (the 366th Fighter Association and others), not from an official history. The narration says "a name that veterans still use", which is accurate. Keep that wording.
 2. **The 1967 Da Nang attack numbers** come from the Marine Corps' official history (Telfer, *Fighting the North Vietnamese, 1967*), as cited by Wikipedia; I could not open the history itself. The July attack is dated 14 July in that source and 15 July in others, so the script says "mid-July".
 3. **The Thule crash details** come from the Strategic Air Command's own history, *Project Crested Ice: The Thule Accident* (1969), and the joint Danish-American report (1970), as cited by Wikipedia. Same caution.
-4. **The Gates Commission figures** are as reported by John T. Correll in Air Force Magazine (2008). The commission's own report is on a site this session cannot reach.
+4. **The Gates Commission:** its report was read directly (28 December). Its exact words are used for "never used the draft", the two extra years, the "trade extra time" quote and the three-quarters of reservists. The "as many as half" figure is not in its searchable text, so the narration attributes it to Air Force Magazine.
 5. **The Thule film is from 1957**, before the period of this video. It is captioned 1957, and the narration does not claim it shows the 1960s or 1968.
 6. **Bien Hoa, May 1965:** Schlight dates the explosion "the following Sunday morning (May 15)"; other sources say 16 May. The narration and the card both say only "May 1965".
 
@@ -217,7 +217,8 @@ So tell us in the comments. Did you join the Air Force or the Guard to beat the 
 
 | Claim | Source | Strength |
 |---|---|---|
-| As many as half of Air Force enlistments induced by the draft; "the Air Force has never used the draft"; volunteers served four years in the Air Force against two for draftees; about 75% of Guard and Reserve membership from draft pressure | John T. Correll, "When the Draft Calls Ended", *Air Force Magazine*, April 2008, quoting the Gates Commission report (1970). Read directly | Good (secondary, quoting the commission) |
+| "The Air Force has never used the draft"; enlistment meant two extra years in the Navy and Air Force; "draft motivated volunteers are willing to trade extra time in uniform for preferred service"; 1969 survey: three-fourths of paid-drill reservists in their initial six-year obligation entered because of the draft | *The Report of the President's Commission on an All-Volunteer Armed Force* (Gates Commission), February 1970, pp. 36, 113, 131. Read directly | **Good. Primary** |
+| As many as half of Air Force enlistments induced by the draft; volunteers served four years in the Air Force against two for draftees | John T. Correll, "When the Draft Calls Ended", *Air Force Magazine*, April 2008, citing the Gates Commission. Read directly | Good (secondary) |
 | About 58,000 Air Force people in South Vietnam by early 1968 | Schlight, *The War in South Vietnam: The Years of the Offensive, 1965–1968* (Office of Air Force History, 1988), final chapter. Read directly | **Good** |
 | Close to 36,000 airmen in Thailand in 1968; Thai bases officially Thai; Time quote on not wondering about mortar shells; Udorn attack, 26 July 1968 | Video 1 research, checked at source (Time magazine 1965–68; US Air Force histories) | **Good** |
 | Cam Ranh Bay construction and aluminum matting (3 million sq ft at Cam Ranh by mid-August 1965, 3 million each at Phan Rang and Qui Nhon) | Schlight, ch. 3, pp. 82–83 | **Good** |

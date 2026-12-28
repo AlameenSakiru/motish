@@ -21,4 +21,12 @@
   <lexeme><grapheme>Thanom Kittikachorn</grapheme><alias>Tah-nom Kit-tee-kah-chorn</alias></lexeme>
   <lexeme><grapheme>farang</grapheme><alias>fah-rahng</alias></lexeme>
   <lexeme><grapheme>Khe Sanh</grapheme><alias>Kay Sahn</alias></lexeme>
+  <!-- Vietnam base names (added for videos 2 and 3) -->
+  <lexeme><grapheme>Tan Son Nhut</grapheme><alias>Tan Sun Nyoot</alias></lexeme>
+  <lexeme><grapheme>Bien Hoa</grapheme><alias>Bee-en Hwah</alias></lexeme>
+  <lexeme><grapheme>Phan Rang</grapheme><alias>Fan Rahng</alias></lexeme>
+  <lexeme><grapheme>Cam Ranh</grapheme><alias>Kam Rahn</alias></lexeme>
+  <lexeme><grapheme>Binh Thuy</grapheme><alias>Bin Twee</alias></lexeme>
+  <lexeme><grapheme>Pleiku</grapheme><alias>Play-koo</alias></lexeme>
+  <lexeme><grapheme>Da Nang</grapheme><alias>Dah Nahng</alias></lexeme>
 </lexicon>

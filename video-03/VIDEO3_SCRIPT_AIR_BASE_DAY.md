@@ -80,7 +80,7 @@ At Bien Hoa, early in 1966, the Air Force history describes the enlisted quarter
 
 The men there had a saying for it: "Many flowers but no hot showers."
 
-At Cam Ranh Bay, water was so short that the showers were cut off for four hours every day, and each hut was allowed eight hundred-watt light bulbs.
+At Cam Ranh Bay, water was so short that the showers were cut off for four hours every day, and each hut was allowed just eight light bulbs, a hundred watts each.
 
 ## 5. Where they slept (3:24)
 

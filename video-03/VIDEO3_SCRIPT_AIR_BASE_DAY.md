@@ -6,7 +6,7 @@
 
 **Channel:** Flight Line Years
 
-**Length:** about 1,360 spoken words. At a calm 140 words a minute that is about 10 minutes of voice, so about 10 to 11 minutes with pauses and picture holds. That is inside the 10 to 14 minutes chosen after comparing with Reception Station. Section times below include the pauses.
+**Length:** about 1,360 spoken words. The recorded narration runs 8:41 with pauses; the draft video is 8:53 with the end screen.
 
 **Written:** 21 December 2026. Every fact comes from a source in the table at the end, and the table says how strong each one is. No veteran, quote or scene is invented. The only quoted words come from the official Air Force history and Defense Department newsfilm sheets of the time.
 

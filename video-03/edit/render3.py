@@ -2,7 +2,7 @@ import sys,os,json,subprocess,bisect,concurrent.futures as cf
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import edl3 as edl2
 S='/tmp/claude-0/s/076769440730/scratchpad/'; V=S+'v3/'; E=V+'edit/'; V2=S+'v2/'
 FPS=30; FONT='/usr/share/fonts/opentype/inter/Inter-Medium.otf'
-OUT=E+'r1/'
+OUT=E+'r2/'
 for d in ('shots','cap'): os.makedirs(OUT+d,exist_ok=True)
 VO='/home/user/motish/video-03/voice/VO3_clean.mp3'; VOEND=521.46
 def run(cmd):
@@ -47,10 +47,11 @@ for s in plan:
 assert sum(s['frames'] for s in plan)==round(TOTAL*FPS)
 if '--plan' in sys.argv: sys.exit()
 def esc(p): return p.replace(':','\\:')
-FILM={'dimoc':'yadif=deint=interlaced,crop=iw-16:ih-8,scale=1440:1080,setsar=1,pad=1920:1080:240:0,fps=30',
-      'nara':'fps=30,crop=iw-12:ih-8,scale=1440:1080,setsar=1,pad=1920:1080:240:0',
-      'tg':'fps=30,crop=ih*4/3-8:ih-8,colorbalance=rs=0.04:bs=-0.02:rm=0.07:gm=-0.04:bm=-0.04,eq=brightness=0.04:gamma=1.25:saturation=1.05,scale=1440:1080,setsar=1,pad=1920:1080:240:0',
-      'nara66':'fps=30,crop=iw-12:ih-8,eq=contrast=1.3:brightness=-0.10:saturation=1.25:gamma=0.9,scale=1440:1080,setsar=1,pad=1920:1080:240:0'}
+SRC_FIT={'dimoc':'yadif=deint=interlaced,crop=iw-16:ih-8','tg':'crop=ih*4/3-8:ih-8,colorbalance=rs=0.04:bs=-0.02:rm=0.07:gm=-0.04:bm=-0.04,eq=brightness=0.04:gamma=1.25:saturation=1.05'}
+YPOS=getattr(edl2,'YPOS',{}); YDEF=getattr(edl2,'YDEF',120)
+def film(kind,sid):
+    y=YPOS.get(sid,YDEF)   # 0 = keep the top, 360 = keep the bottom, 180 = centre
+    return f"fps=30,{SRC_FIT[kind]},scale=1920:1440:flags=lanczos,setsar=1,crop=1920:1080:0:{y},unsharp=5:5:0.5"
 def zoom(img,N,z,fade=False,fit=True):
     d=N/FPS
     vf=(f"scale=3840:2160:force_original_aspect_ratio=decrease,pad=3840:2160:(ow-iw)/2:(oh-ih)/2,setsar=1," if fit else "scale=3840:2160,setsar=1,")
@@ -65,7 +66,7 @@ def render(s):
         path,kind,_=edl2.SRC[s['src']]
         need=d*s['speed']+0.5
         inp=['-ss',f'{s["a"]:.3f}','-t',f'{need:.2f}','-i',path]
-        vf=FILM[kind]+(f',setpts=PTS/{s["speed"]:.4f},fps=30' if s['speed']<0.999 else '')
+        vf=film(kind,s['id'])+(f',setpts=PTS/{s["speed"]:.4f},fps=30' if s['speed']<0.999 else '')
         if s['kind']=='title':
             inp+=['-loop','1','-i',V+'gfx/out/ov_title.png']
             vf=f'[0:v]{vf}[b];[1:v]format=rgba,fade=t=in:st=1.0:d=0.8:alpha=1,fade=t=out:st={d-1.0:.2f}:d=0.7:alpha=1[o];[b][o]overlay=0:0:shortest=1'

@@ -49,7 +49,7 @@ The caption column is the text shown at the bottom left. Credits and rights: `CR
 
 | At | Length | Picture | Source | Caption on screen |
 |---|---|---|---|---|
-| 2:04.0 | 1.9 s | Film | [342-USAF-40277 reel 1](https://catalog.archives.gov/id/69651) at 8:09.0 | U.S. Air Force film “A Day in Vietnam”, 1966 · National Archives 342-USAF-40277 |
+| 2:04.0 | 1.9 s | Film | [342-USAF-40277 reel 1](https://catalog.archives.gov/id/69651) at 8:10.5 | U.S. Air Force film “A Day in Vietnam”, 1966 · National Archives 342-USAF-40277 |
 | 2:05.9 | 5.1 s | Film | [342-USAF-40277 reel 1](https://catalog.archives.gov/id/69651) at 8:34.0 | U.S. Air Force film “A Day in Vietnam”, 1966 · National Archives 342-USAF-40277 |
 | 2:11.0 | 5.5 s | Film | [342-USAF-40277 reel 1](https://catalog.archives.gov/id/69651) at 8:54.0 | U.S. Air Force film “A Day in Vietnam”, 1966 · National Archives 342-USAF-40277 |
 | 2:16.5 | 5.5 s | Film | [342-USAF-40277 reel 1](https://catalog.archives.gov/id/69651) at 9:20.0 | U.S. Air Force film “A Day in Vietnam”, 1966 · National Archives 342-USAF-40277 |

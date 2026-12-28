@@ -1,8 +1,8 @@
 # Video 3 draft
 
-Your clean narration (`../voice/VO3_clean.mp3`) with the 1966 Air Force film *A Day in Vietnam*, the 1968 Tan Son Nhut Thanksgiving film, cards and a map. 8:53 long, 1920x1080, 30 fps.
+Your clean narration (`../voice/VO3_clean.mp3`) with the 1966 Air Force film *A Day in Vietnam*, the 1968 Tan Son Nhut Thanksgiving film, cards and a map. 8:53 long, 1920x1080, 30 fps, **full frame**: the 4:3 film is cropped to fill the 16:9 screen, with the framing set shot by shot so heads and key details stay in (`edit/edl3.py`, YPOS).
 
-- **The full video, `VIDEO3_DRAFT_FULL.mp4` (277 MB), is not in the repository** (GitHub refuses files over 100 MB). It was sent to you in the chat.
+- **The full video, `VIDEO3_DRAFT_FULL.mp4` (374 MB), is not in the repository** (GitHub refuses files over 100 MB). It was sent to you in the chat.
 - **The 12 section files are here**, `VIDEO3_DRAFT_01.mp4` to `VIDEO3_DRAFT_12.mp4`, one per script section.
 - Every shot, with its source and caption, is in `../SHOT_LIST.md`. Credits and rights: `../CREDITS.md`.
 
@@ -27,6 +27,7 @@ Your clean narration (`../voice/VO3_clean.mp3`) with the 1966 Air Force film *A 
   - a nearly black closing background
 - The Thanksgiving film was colour-corrected lightly; shots with white punch holes are not used.
 - Every fixed shot was checked again at its start, middle and end.
+- Full-frame version (28 Dec): every film shot was previewed with its kept area marked, 28 shots were reframed, and the whole video was reviewed again every 2 seconds. That review also caught and removed a 0.3 s flash of a lab scribble at the start of the latrine shot (2:04).
 - The only still moments are a locked-off shot of an F-100 at 0:58 (3.5 s) and the end screen.
 
 ## Before you publish

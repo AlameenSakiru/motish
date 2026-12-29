@@ -15,6 +15,8 @@ On a phone YouTube shows about the first 60 characters, so "You Joined the Air F
 No links, on request. The chapter times are the real section starts in draft 3.
 
 ```
+In the Vietnam War years, many young men joined the US Air Force to beat the draft. This is where the Air Force sent them, in real footage.
+
 In the 1960s, millions of young men faced the same question: would the draft board call your number? Many decided not to wait. They walked into a recruiting office, signed up for four years instead of two, and chose the Air Force before the Army chose them.
 
 In 1970 a presidential commission put it plainly: "draft motivated volunteers are willing to trade extra time in uniform for preferred service." The same report noted that "the Air Force has never used the draft."
@@ -26,7 +28,7 @@ But by early 1968, about 58,000 Air Force people were in South Vietnam and about
 #5 Tan Son Nhut, one of the busiest airfields in the world
 #4 Thule Air Base, Greenland, and the 1968 B-52 crash
 #3 Tuy Hoa, and the Air National Guard squadrons sent to Vietnam after the Pueblo was seized
-#2 Bien Hoa, hit in 1964, 1965, 1968 and 1970
+#2 Bien Hoa: attacked in 1964, 1968 and 1970, and torn apart by an accidental explosion in 1965
 #1 Da Nang, "Rocket City"
 
 Did you join the Air Force or the Guard to beat the draft? Where did they send you? Tell us in the comments.

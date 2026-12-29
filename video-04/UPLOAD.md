@@ -21,7 +21,7 @@ In the 1960s, millions of young men faced the same question: would the draft boa
 
 In 1970 a presidential commission put it plainly: "draft motivated volunteers are willing to trade extra time in uniform for preferred service." The same report noted that "the Air Force has never used the draft."
 
-But by early 1968, about 58,000 Air Force people were in South Vietnam and about 36,000 more in Thailand. This is where joining the Air Force could send you: seven real places, ranked by danger and hardship, counting down to the base airmen called Rocket City.
+But by early 1968, about 58,000 Air Force people were in South Vietnam and about 36,000 more in Thailand. Here are seven real places it could send you, ranked by danger and hardship, counting down to the base airmen called Rocket City.
 
 #7 Thailand, the bases that officially weren't there
 #6 The sand bases: Cam Ranh Bay, Phan Rang, Phu Cat and Pleiku

@@ -1,7 +1,7 @@
 # Video 4 draft
 
-`VIDEO4_DRAFT_FULL.mp4` (git-ignored, 374 MiB, sent in chat): 16:04, 1920x1080, 30 fps, full frame.
-- Video: HEVC (H.265), about 3.1 Mbit/s, so the file fits the chat limit. YouTube accepts HEVC. The full-quality H.264 master (663 MB) stays in the build folder.
+`VIDEO4_DRAFT_FULL.mp4` (git-ignored, 384 MiB, sent in chat): 16:04, 1920x1080, 30 fps, full frame.
+- Video: H.264 High profile, about 3.15 Mbit/s two-pass, so the file fits the chat limit and plays on any device. (An earlier HEVC copy froze on the first frame in players without HEVC support.) The full-quality master (663 MB) stays in the build folder.
 - Audio: AAC 192 kbit/s, -14.6 LUFS integrated, true peak -1.7 dB.
 - 161 shots: real Air Force, Navy and official-history pictures, captioned with place, date and maker. No music.
 

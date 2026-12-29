@@ -35,11 +35,11 @@ for n,i in enumerate(keys):
     for k,(kind,src,a,w,cap) in enumerate(items):
         cum+=w; end=f0+round(cum/W*(f1-f0)); nfr=end-prev; prev=end
         sh=dict(id=f'{i:02d}_{k}',p=i,kind=kind,src=src,a=a,frames=nfr,cap=None,ov=None,speed=1.0,t=round((end-nfr)/FPS,2))
-        if kind in('clip','title'):
+        if kind in('clip','title','cardov'):
             st,sp,note=span(src,a,nfr/FPS); sh.update(a=st,speed=sp,note=note)
             if sp<0.72: print('WARN too slow',sh['id'],src,st,round(sp,2),flush=True)
             sh['cap']=cap if kind=='clip' and cap else E4.SRC[src][2]
-            if kind=='title': sh['ov']=cap
+            if kind in('title','cardov'): sh['ov']=cap
         if kind in('photo','photop'): sh['cap']=E4.PHOTOS[src][1]
         plan.append(sh)
 json.dump(plan,open(OUT+'plan.json','w'),indent=0)
@@ -74,6 +74,12 @@ def render(s):
             inp+=['-loop','1','-i',V+f'gfx/out/{s["ov"]}.png']; hold=min(d-0.6,5.0)
             vf=f'[0:v]{vf}[b];[1:v]format=rgba,fade=t=in:st=0.3:d=0.6:alpha=1,fade=t=out:st={hold-0.6:.2f}:d=0.6:alpha=1[o];[b][o]overlay=0:0:shortest=1'
             fc=True; s=dict(s,cap=None)
+    if s['kind']=='cardov':
+        path,kind,_=E4.SRC[s['src']]
+        inp=['-ss',f'{s["a"]:.3f}','-t',f'{d*s["speed"]+0.5:.2f}','-i',path,'-loop','1','-i',V+f'gfx/out/{s["ov"]}.png']
+        base=film(kind,s['id'])+(f',setpts=PTS/{s["speed"]:.4f},fps=30' if s['speed']<0.999 else '')
+        vf=f'[0:v]{base}[b];[1:v]format=rgba,fade=t=in:st=0:d=0.4:alpha=1,fade=t=out:st={d-0.4:.2f}:d=0.4:alpha=1[o];[b][o]overlay=0:0:shortest=1'
+        fc=True
     elif s['kind']=='map': inp,vf=zoom(V+f'gfx/out/{s["src"]}.png',N,0.035,'stretch')
     elif s['kind']=='card': inp,vf=zoom(V+f'gfx/out/{s["src"]}.png',N,0.03,'stretch',fade=True)
     elif s['kind']=='photo': inp,vf=zoom(E4.PHOTOS[s['src']][0],N,0.06,'cover')

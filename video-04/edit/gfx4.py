@@ -10,6 +10,18 @@ def card(name,lines,bg=BG):
     for t,sz,w,col in lines:
         y+=sz*1.35/2; d.text((W/2,y),t,font=font(sz,w),fill=col,anchor='mm'); y+=sz*1.35/2
     im.save(O+name+'.png')
+    # overlay version: the same text over a dark translucent veil, for use on moving footage
+    ov=Image.new('RGBA',(W,H),(6,6,6,150))
+    veil=Image.new('L',(W,H),0); vd=ImageDraw.Draw(veil)
+    vd.rounded_rectangle([W*0.08,H/2-tot/2-60,W*0.92,H/2+tot/2+60],radius=30,fill=95)
+    ov.paste((0,0,0,0),(0,0),None) if False else None
+    dark=Image.new('RGBA',(W,H),(0,0,0,0)); dark.putalpha(veil.filter(ImageFilter.GaussianBlur(40)))
+    ov=Image.alpha_composite(ov,dark); d=ImageDraw.Draw(ov); y=H/2-tot/2
+    for t,sz,w,col in lines:
+        y+=sz*1.35/2
+        d.text((W/2+3,y+3),t,font=font(sz,w),fill=(0,0,0,200),anchor='mm')
+        d.text((W/2,y),t,font=font(sz,w),fill=col+(255,),anchor='mm'); y+=sz*1.35/2
+    ov.save(O+'o_'+name+'.png')
 L=lambda t,sz=64,w='SemiBold',col=TXT:(t,sz,w,col)
 SCH='Official Air Force history (Schlight, 1988)'; NAL='Official Air Force history (Nalty, 2000)'
 card('c01_draft',[L('THE DRAFT',150,'Bold',ACC),L('1960s',70,'SemiBold'),L('',14),L('Enlist for four years, or wait to be drafted for two',46,'Medium',GREY)])

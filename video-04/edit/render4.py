@@ -80,7 +80,7 @@ def render(s):
     elif s['kind']=='photop':
         img=E4.PHOTOS[s['src']][0]
         inp=['-loop','1','-framerate','30','-i',img]
-        vf=(f"split[a][b];[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=30:3,eq=brightness=-0.12[bg];"
+        vf=(f"split[a][b];[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,gblur=sigma=120:steps=3,eq=brightness=-0.32:saturation=0.5[bg];"
             f"[b]scale=-2:1080:flags=lanczos,unsharp=5:5:0.6[fg];[bg][fg]overlay=(W-w)/2:0,setsar=1,"
             f"scale=3840:2160,zoompan=z='1+0.04*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps=30")
         fc=True

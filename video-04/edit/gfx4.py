@@ -32,6 +32,8 @@ card('c17_bhlist',[L('Bien Hoa',64,'SemiBold',GREY),L('',10),L('1964  mortars',8
 card('c18_rockets',[L('27 February 1967',100,'Bold',ACC),L('more than 50 rockets',72,'Bold'),L('in one minute',72,'Bold'),L('',18),L('Da Nang Air Base · official Marine Corps history, via Wikipedia',34,'Medium',GREY)])
 card('c19_rocketcity',[L('ROCKET CITY',190,'Bold',ACC),L('Da Nang Air Base',64,'SemiBold'),L('',14),L('The nickname veterans still use',40,'Medium',GREY)])
 card('c21_1975',[L('29 April 1975',110,'Bold',ACC),L('Rockets hit Tan Son Nhut',60,'SemiBold'),L('A C-130 waiting for evacuees set on fire',50,'Medium'),L('The end of fixed-wing flights in the evacuation of Saigon',46,'Medium'),L('',18),L(NAL,32,'Medium',GREY)])
+card('c22_danang_later',[L('Da Nang Air Base',58,'SemiBold',GREY),L('',8),L('Tet 1968  ·  55 rockets in 20 minutes',62,'Bold'),L('1970  ·  five barrages',62,'Bold'),L('1971  ·  six barrages',62,'Bold'),L('August 1972  ·  43 rockets',62,'Bold',ACC),L('',16),L('Official Air Force history (Nalty, 2000); Wikipedia',32,'Medium',GREY)])
+card('c23_hardhead',[L('From 1961',100,'Bold',ACC),L('nuclear-armed B-52s secretly took turns',56,'SemiBold'),L('circling high above Thule',56,'SemiBold'),L('to keep its missile-warning radar in sight',48,'Medium'),L('',18),L('Wikipedia, citing declassified US documents',32,'Medium',GREY)])
 # title overlay and number overlays
 def ov(name,big,small,top=None,y=0.78,bs=132):
     im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im)

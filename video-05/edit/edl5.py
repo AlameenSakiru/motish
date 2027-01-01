@@ -36,7 +36,7 @@ PHOTOS={
  'lev':(G+'lev_stone.png','Memorial to John Levitow, photographed 1987 · Defense Department photo'+NA+'6436864'),
  'levp':(PH+'6436864_0.jpeg','Memorial to John Levitow and an AC-47, photographed 1987 · Defense Department photo'+NA+'6436864'),
  'jack':(G+'jackson.png','Joe Jackson beside his portrait, 1982 · Defense Department photo'+NA+'6366894'),
- 'kd':(PH+'595530_0.gif','Kham Duc, 12 May 1968 · from Joe Jackson’s Medal of Honor papers'+NA+'595530'),
+ 'kd':(PH+'595530_0.png','Kham Duc, 12 May 1968 · from Joe Jackson’s Medal of Honor papers'+NA+'595530'),
  'pfar':(G+'pits_far.png',PIT+'6606402'),'p2':(PH+'6606402_0.jpeg',PIT+'6606402'),'p4':(PH+'6606404_0.jpeg','Pitsenbarger lifts a wounded soldier out of a minefield, Bien Hoa, 7 March 1966 · U.S. Air Force photo'+NA+'6606404'),
  'pclose':(G+'pits_close.png','Pitsenbarger and the soldier he lifted out, Bien Hoa, 7 March 1966 · U.S. Air Force photo'+NA+'6606405'),
 }

@@ -93,7 +93,7 @@
 | 7:57 | 7.5 s | PSY | 2:51 | o_flare · AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 8:04 | 6.0 s | PSY | 1:01 | Air Force crew dropping leaflets from an AC-47, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 8:10 | 4.6 s | m_lb |  | graphic |
-| 8:15 | 5.0 s | PSY | 2:30 | AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
+| 8:15 | 5.0 s | PSY | 2:24 | AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 8:20 | 4.6 s | PSY | 2:39 | AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 8:24 | 5.0 s | PSY | 0:54 | o_rounds · AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 8:29 | 4.0 s | PSY | 2:13 | AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |

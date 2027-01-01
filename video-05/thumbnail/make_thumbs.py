@@ -12,7 +12,7 @@ def grab(f,t,br,x=240,w=1440):
 def base(src,x0,a,b,flip=False):
     im=Image.new('RGB',(W,H),BG); im.paste(src,(x0,0)); m=Image.new('L',(W,H)); d=ImageDraw.Draw(m)
     for x in range(W):
-        f=min(1,max(0,(x-a)/(b-a))); f=1-f if flip else f; d.line([(x,0),(x,H)],fill=int(240*f))
+        f=min(1,max(0,(x-a)/(b-a))); f=1-f if flip else f; d.line([(x,0),(x,H)],fill=int(255*f))
     return Image.composite(Image.new('RGB',(W,H),BG),im,m)
 def put(d,x,y,s,z,c,right=False):
     f=ImageFont.truetype(BEB,z); x=x-d.textlength(s,font=f) if right else x
@@ -20,10 +20,10 @@ def put(d,x,y,s,z,c,right=False):
 # The words never claim anything about the man himself.
 # A: sergeant with a fuzed bomb, Vietnam, film dated 24 Aug 1965 (342-USAF-40111C, reel 4). Subject is on the right.
 bomb=grab('342-usaf-40111c-r4.mp4',384,1.75)
-im=base(bomb,W-bomb.width+40,330,620,True); d=ImageDraw.Draw(im)
+im=base(bomb,W-bomb.width+40,370,640,True); d=ImageDraw.Draw(im)
 put(d,45,70,'BEAT THE',165,WH); put(d,45,230,'DRAFT?',165,WH); put(d,45,405,'NOT THE WAR.',125,Y)
 im.save(OUT+'THUMB_A_beat_the_draft_not_the_war.jpg',quality=93)
-im=base(bomb,W-bomb.width+40,330,620,True); d=ImageDraw.Draw(im)
+im=base(bomb,W-bomb.width+40,370,640,True); d=ImageDraw.Draw(im)
 put(d,45,80,'NOT THE',165,WH); put(d,45,240,'ARMY.',165,WH); put(d,45,410,'STILL THE WAR.',118,Y)
 im.save(OUT+'THUMB_B_not_the_army.jpg',quality=93)
 # C: the pilot on the cable near Khe Sanh, 1 June 1968 (111-DD-181-68). Subject is on the left.

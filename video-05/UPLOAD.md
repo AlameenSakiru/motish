@@ -19,7 +19,7 @@ Joined the Air Force to Beat the Draft? These 7 Jobs Put You in the War Anyway (
 No links. The chapter times are the real section starts in the draft.
 
 ```
-Thousands joined the US Air Force to beat the draft. These 7 Air Force jobs put you in the Vietnam War anyway, shown in real footage from the National Archives.
+Many young men joined the US Air Force to beat the draft. These 7 Air Force jobs put you in the Vietnam War anyway, shown in real footage from the National Archives.
 
 The bargain sounded simple: four years instead of two, learn a trade, stay out of the jungle. But some airmen fuzed bombs at night, guarded the fence in the dark, lived in the field with the Army, or rode a cable down through the trees to reach wounded men. We count down from the flight line to the jungle floor.
 

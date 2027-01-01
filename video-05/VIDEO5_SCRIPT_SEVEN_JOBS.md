@@ -4,7 +4,7 @@
 
 **Channel:** Flight Line Years
 
-**Length:** about 2,353 spoken words. At the narrator's measured pace (about 157 words a minute), that is about 15.0 minutes of voice, and about 16 minutes finished.
+**Length:** about 2,352 spoken words. At the narrator's measured pace (about 157 words a minute), that is about 15.0 minutes of voice, and about 16 minutes finished.
 
 **Why this video:** Video 4 ("the 7 places it sent you") reached 20,844 views within about a day and a half, against 4 to 901 for videos 1 to 3 (checked 1 January 2027). The draft is what brought people in. Near-copies of a winner mostly die, so this video keeps the same viewer and changes the promise: not where you were sent, but what you did there. In the comments, veterans introduce themselves by their job.
 
@@ -103,15 +103,15 @@ In 1965 and early 1966, the Air Force sent three to four thousand of them. Its o
 
 Here is what was out in the dark.
 
-One night in early May 1967, three men crawled toward the fence at Bien Hoa. They had taken off everything except a head cover and a small pair of camouflaged briefs. They had one submachine gun, a pistol and a grenade. And before they set out, they had been shown a map of the base, drawn from photographs taken on a mountain nearby.
+In early May 1967, three men set out for the fence at Bien Hoa. They had taken off everything except a head cover and a small pair of camouflaged briefs. They had one submachine gun, a pistol and a grenade. And before they went in, they had been shown a map of the base, drawn from photographs taken on a mountain nearby.
 
 They hadn't come to fight. They had come to count the cargo planes on one parking ramp, and to find out what was inside some barrels.
 
-We know all this because one of them lived to tell it. Air Force security police spotted them coming through the fence, and he was captured.
+They got as far as the fence. Air Force security police spotted them coming through it. One of the three was captured, and this is the story he told.
 
 > 🎞 Hold on a dark perimeter. Then card: "12 May 1967". Photo: security police at Bien Hoa (Fox).
 
-That was one team, on one night. The official history thinks others got in and out without being seen. Because on the twelfth of May, Bien Hoa was hit by what it calls a devastating attack.
+That was one team. The official history thinks others got in and out without being seen. Because on the twelfth of May, Bien Hoa was hit by what it calls a devastating attack.
 
 So that was the job. Look into the dark, and find three men who had trained not to be found. And do it again tomorrow night.
 

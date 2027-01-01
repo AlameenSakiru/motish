@@ -1,6 +1,6 @@
 # Video 5: where it stands
 
-**Topic:** 7 Air Force jobs that put you in the war anyway. Script, voice text and thumbnails are ready. Voice and edit are not done.
+**Topic:** 7 Air Force jobs that put you in the war anyway. Script, voice text and thumbnails are ready. The voice is recorded and cleaned. The edit is not started.
 
 | File | What it is |
 |---|---|
@@ -31,6 +31,6 @@ It was the earlier recommendation. On 1 January 2027 the B-52 videos doing well 
 
 ## Next
 
-1. Record the voice, one section at a time.
+1. Voice: done, see `voice/README.md`. Listen to Kham Duc and Cam My before the edit.
 2. Edit: film download links are in the script.
 3. Still to collect: official photos of Levitow, Pitsenbarger and an AC-47 gunship.

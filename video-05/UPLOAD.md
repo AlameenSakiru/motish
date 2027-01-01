@@ -1,6 +1,6 @@
 # Video 5: upload sheet
 
-Everything to paste into YouTube Studio. Written 1 January 2027 for draft 1 (14:46).
+Everything to paste into YouTube Studio. Written 1 January 2027 for draft 2 (14:46).
 
 ## Title (95 of 100 characters)
 

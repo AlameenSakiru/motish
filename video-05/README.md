@@ -1,6 +1,6 @@
 # Video 5: where it stands
 
-**Topic:** 7 Air Force jobs that put you in the war anyway. Script, voice text and thumbnails are ready. The voice is done. Draft 1 of the video is finished (14:46) and sent in chat.
+**Topic:** 7 Air Force jobs that put you in the war anyway. Script, voice text and thumbnails are ready. The voice is done. Draft 2 of the video is finished (14:46) and sent in chat.
 
 | File | What it is |
 |---|---|
@@ -31,7 +31,7 @@ It was the earlier recommendation. On 1 January 2027 the B-52 videos doing well 
 
 ## Next
 
-1. Watch draft 1 and note any changes by time stamp.
+1. Watch draft 2 and note any changes by time stamp.
 2. Upload as Private with `UPLOAD.md`, wait for the copyright check, then make it Public.
 
 Edit files: `edit/edl5.py` (shot list), `edit/gfx5.py` (graphics), `edit/render5.py` (render), `edit/docs5.py` (writes `CREDITS.md`, `SHOT_LIST.md`, `CONTENT_ID_TEST.md`).

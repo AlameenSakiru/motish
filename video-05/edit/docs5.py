@@ -13,6 +13,7 @@ INFO={'PAL':('Pilot rescue near Khe Sanh','1 June 1968','US Air Force','111-DD-1
 'CCT':('*Combat Control Team*, a later film (captioned so)','date uncertain','US Air Force','330-DIMOC-52762DF')}
 T=collections.Counter()
 for s in plan:
+    if s['src']=='L2F': s=dict(s,src='L2')
     if s['src'] in INFO: T[s['src']]+=s['frames']/30
 ph=[k for k in dict.fromkeys(s['src'] for s in plan if s['kind'].startswith('photo'))]
 o=['# Video 5 credits and rights','','Every picture is a US government work, as the National Archives record describes it, or a graphic made for this video. Captions give what the record gives.','','## Films','','| Key | Film | Date | Maker | National Archives | On screen |','|---|---|---|---|---|---|']

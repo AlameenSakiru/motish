@@ -47,7 +47,7 @@ if '--plan' in sys.argv: sys.exit()
 def esc(p): return p.replace(':','\\:')
 HD='crop=ih*4/3-12:ih-8'; SD='yadif=deint=interlaced,crop=iw-16:ih-8'
 SRC_FIT={'sd':SD,'load':HD+',eq=gamma=1.28:contrast=1.06:saturation=1.3','resc':HD+',eq=gamma=1.15:contrast=1.03','jol':HD+',eq=gamma=1.08:contrast=1.15:saturation=1.1','res':HD+',eq=gamma=1.12',
- 'dark':SD+',eq=gamma=1.45:contrast=1.05:saturation=1.1','over':SD+',eq=gamma=0.72:contrast=1.05:saturation=1.35','ks':SD+',eq=gamma=1.1,colorbalance=rm=-0.10:bm=-0.04:gm=0.03:rh=-0.08:bh=-0.03:rs=-0.05'}
+ 'dark':SD+',eq=gamma=1.45:contrast=1.05:saturation=1.1','over':SD+',eq=gamma=0.68:saturation=1.0,colorlevels=romax=0.90:gomax=0.88:bomax=0.82','fac':HD+',eq=gamma=0.95,colorlevels=rimin=0.16:gimin=0.20:bimin=0.20:rimax=0.86:gimax=0.86:bimax=0.84,eq=saturation=1.3','t66':SD+',eq=gamma=0.8:saturation=1.05,colorlevels=romax=0.90:gomax=0.88:bomax=0.84','ks':SD+',eq=gamma=1.1,colorbalance=rm=-0.10:bm=-0.04:gm=0.03:rh=-0.08:bh=-0.03:rs=-0.05'}
 def film(kind,sid):
     y=E4.YPOS.get(sid,E4.YDEF)
     return f"fps=30,{SRC_FIT[kind]},scale=1920:1440:flags=lanczos,setsar=1,crop=1920:1080:0:{y},unsharp=5:5:0.5"

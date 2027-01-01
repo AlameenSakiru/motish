@@ -32,11 +32,11 @@
 | 2:19 | 5.0 s | L1 | 1:44 | Arming aircraft, Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
 | 2:24 | 5.8 s | L1 | 2:08 | Arming aircraft, Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
 | 2:29 | 5.7 s | RUN | 7:56 | Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
-| 2:35 | 8.3 s | RUN | 8:06 | n6 · Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
-| 2:43 | 5.6 s | d_rel1 |  | graphic |
-| 2:49 | 4.4 s | RUN | 6:43 | Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
-| 2:53 | 7.4 s | d_rel2 |  | graphic |
-| 3:01 | 4.0 s | RUN | 7:18 | Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
+| 2:35 | 8.3 s | RUN | 8:05 | n6 · Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
+| 2:43 | 4.4 s | d_rel1 |  | graphic |
+| 2:48 | 3.4 s | RUN | 6:43 | Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
+| 2:51 | 8.6 s | d_rel2a |  | graphic |
+| 3:00 | 5.0 s | d_rel2b |  | graphic |
 | 3:05 | 8.6 s | RUN | 8:16 | o_redhorse · Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
 | 3:13 | 7.0 s | RUN | 8:29 | o_nhatrang · Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
 | 3:20 | 5.0 s | RUN | 8:38 | Runway construction, Cam Ranh Bay, October 1965 · U.S. Navy film · National Archives 428-NPC-35934 |
@@ -51,16 +51,17 @@
 | 4:04 | 8.0 s | T66 | 3:54 | o_training · Tan Son Nhut Air Base, the morning after the attack of 4 December 1966 · U.S. Air Force film · National Archives 342-USAF-41804A |
 | 4:12 | 4.6 s | T66 | 1:53 | Tan Son Nhut Air Base, the morning after the attack of 4 December 1966 · U.S. Air Force film · National Archives 342-USAF-41804A |
 | 4:17 | 4.7 s | T66 | 5:28 | Tan Son Nhut Air Base, the morning after the attack of 4 December 1966 · U.S. Air Force film · National Archives 342-USAF-41804A |
-| 4:21 | 5.0 s | DNG | 1:38 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
-| 4:26 | 8.0 s | DNG | 1:50 | o_scouts · Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
-| 4:34 | 5.0 s | m_bh |  | graphic |
-| 4:39 | 5.6 s | DNG | 2:33 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
+| 4:21 | 4.6 s | DNG | 1:38 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
+| 4:26 | 4.0 s | m_bh |  | graphic |
+| 4:30 | 3.6 s | DNG | 2:33 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
+| 4:33 | 11.4 s | DNG | 1:50 | o_scouts · Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
 | 4:45 | 8.3 s | L1 | 6:05 | o_orders · Arming aircraft, Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
 | 4:53 | 4.7 s | T66 | 5:02 | Tan Son Nhut Air Base, the morning after the attack of 4 December 1966 · U.S. Air Force film · National Archives 342-USAF-41804A |
 | 4:58 | 4.8 s | T66 | 5:18 | Tan Son Nhut Air Base, the morning after the attack of 4 December 1966 · U.S. Air Force film · National Archives 342-USAF-41804A |
 | 5:03 | 5.5 s | PSY | 4:31 | Near Bien Hoa, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 5:08 | 7.2 s | PSY | 4:44 | o_may12 · AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
-| 5:15 | 9.5 s | DNG | 2:10 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
+| 5:15 | 5.2 s | DNG | 2:10 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
+| 5:21 | 4.3 s | DNG | 1:00 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
 | 5:25 | 8.1 s | ATT | 46:20 | U.S. Army infantry, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
 | 5:33 | 6.8 s | ATT | 46:54 | U.S. Army infantry, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
 | 5:40 | 5.5 s | ATT | 50:20 | n4 · Dau Tieng airstrip, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
@@ -68,13 +69,14 @@
 | 5:51 | 4.2 s | L2F | 9:06 | Forward air controller over Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
 | 5:55 | 3.8 s | L2F | 7:42 | Forward air controller over Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
 | 5:59 | 4.2 s | ATT | 51:36 | Air Force ground control team, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
-| 6:03 | 4.4 s | m_dt |  | graphic |
-| 6:07 | 7.4 s | ATT | 50:50 | Air Force ground control team, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
+| 6:03 | 5.9 s | m_dt |  | graphic |
+| 6:09 | 2.8 s | ATT | 65:04 | U.S. Army infantry, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
+| 6:12 | 3.1 s | ATT | 50:54 | Air Force ground control team, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
 | 6:15 | 4.6 s | ATT | 23:56 | Army radio operators, Dau Tieng area, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
-| 6:19 | 8.0 s | ATT | 24:56 | o_delta · Dau Tieng airstrip, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
-| 6:27 | 4.8 s | ATT | 51:58 | Air Force ground control team, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
-| 6:32 | 4.1 s | L2F | 8:00 | Forward air controller over Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
-| 6:36 | 4.0 s | L2F | 8:32 | Forward air controller over Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
+| 6:19 | 4.4 s | ATT | 24:37 | Army radio operators, Dau Tieng area, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
+| 6:24 | 3.6 s | L2F | 8:32 | Forward air controller over Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
+| 6:27 | 4.3 s | ATT | 51:58 | Air Force ground control team, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
+| 6:32 | 8.6 s | L2F | 8:00 | o_delta · Forward air controller over Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
 | 6:40 | 4.5 s | ATT | 52:36 | Air Force ground control team, Dau Tieng, South Vietnam, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
 | 6:45 | 5.0 s | ATT | 66:54 | Army radio operators, Dau Tieng area, November 1966 · U.S. Air Force film · National Archives 342-USAF-42030 |
 | 6:50 | 7.0 s | L2F | 6:40 | o_seventy · Forward air controller over Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
@@ -90,8 +92,8 @@
 | 7:39 | 5.6 s | lev |  | Memorial to John Levitow, photographed 1987 · Defense Department photo · National Archives 6436864 |
 | 7:44 | 6.9 s | PSY | 2:22 | o_levitow · AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 7:51 | 5.3 s | ac47 |  | AC-47 gunship over South Vietnam, 1967 · U.S. Air Force photo · National Archives 6344045 |
-| 7:57 | 7.5 s | PSY | 2:51 | o_flare · AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
-| 8:04 | 6.0 s | PSY | 1:01 | Air Force crew dropping leaflets from an AC-47, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
+| 7:57 | 3.0 s | PSY | 1:01 | Air Force crew dropping leaflets from an AC-47, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
+| 8:00 | 10.6 s | PSY | 2:51 | o_flare · AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 8:10 | 4.6 s | m_lb |  | graphic |
 | 8:15 | 5.0 s | PSY | 2:24 | AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
 | 8:20 | 4.6 s | PSY | 2:39 | AC-47 over South Vietnam, December 1968 · U.S. Navy film · National Archives 428-NPC-41768 |
@@ -130,23 +132,23 @@
 | 11:26 | 8.1 s | d_cit |  | graphic |
 | 11:34 | 4.6 s | RES | 6:17 | Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
 | 11:38 | 5.2 s | THA | 1:00 | Air Force rescue helicopter crew, Southeast Asia, 1968 · U.S. Air Force film · National Archives 111-DD-18-68 |
-| 11:43 | 5.6 s | THA | 0:36 | n1 · Air Force rescue helicopter crew, Southeast Asia, 1968 · U.S. Air Force film · National Archives 111-DD-18-68 |
-| 11:49 | 3.1 s | JOL | 2:35 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
-| 11:52 | 6.5 s | RES | 5:46 | o_pj · Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
-| 11:59 | 4.0 s | JOL | 3:05 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
-| 12:03 | 6.2 s | RES | 4:11 | o_hackney · Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
-| 12:09 | 4.4 s | RES | 4:32 | Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
-| 12:13 | 4.8 s | RES | 5:47 | Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
-| 12:18 | 6.8 s | RES | 6:02 | Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
-| 12:25 | 4.4 s | JOL | 3:26 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
+| 11:43 | 4.7 s | THA | 0:36 | n1 · Air Force rescue helicopter crew, Southeast Asia, 1968 · U.S. Air Force film · National Archives 111-DD-18-68 |
+| 11:48 | 7.5 s | RES | 5:46 | o_pj · Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
+| 11:56 | 3.3 s | JOL | 2:35 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
+| 11:59 | 3.8 s | JOL | 3:05 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
+| 12:03 | 7.5 s | RES | 4:11 | o_hackney · Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
+| 12:10 | 3.8 s | JOL | 0:20 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
+| 12:14 | 4.6 s | RES | 5:47 | Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
+| 12:19 | 6.5 s | RES | 6:02 | Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
+| 12:25 | 4.2 s | JOL | 3:26 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
 | 12:29 | 7.9 s | RES | 6:33 | Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
 | 12:37 | 5.5 s | pfar |  | William Pitsenbarger on the cable, Bien Hoa, 7 March 1966 · U.S. Air Force photo · National Archives 6606402 |
-| 12:43 | 5.0 s | m_cm |  | graphic |
-| 12:48 | 5.2 s | RES | 4:38 | o_cammy · Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
-| 12:53 | 6.0 s | p2 |  | William Pitsenbarger on the cable, Bien Hoa, 7 March 1966 · U.S. Air Force photo · National Archives 6606402 |
-| 12:59 | 4.6 s | JOL | 2:44 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
-| 13:03 | 5.6 s | p4 |  | Pitsenbarger lifts a wounded soldier out of a minefield, Bien Hoa, 7 March 1966 · U.S. Air Force photo · National Archives 6606404 |
-| 13:09 | 4.0 s | pclose |  | Pitsenbarger and the soldier he lifted out, Bien Hoa, 7 March 1966 · U.S. Air Force photo · National Archives 6606405 |
+| 12:43 | 5.1 s | RES | 4:38 | o_cammy · Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
+| 12:48 | 4.7 s | m_cm |  | graphic |
+| 12:52 | 6.1 s | p2 |  | William Pitsenbarger on the cable, Bien Hoa, 7 March 1966 · U.S. Air Force photo · National Archives 6606402 |
+| 12:59 | 4.7 s | JOL | 2:44 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
+| 13:03 | 5.7 s | p4 |  | Pitsenbarger lifts a wounded soldier out of a minefield, Bien Hoa, 7 March 1966 · U.S. Air Force photo · National Archives 6606404 |
+| 13:09 | 4.1 s | pclose |  | Pitsenbarger and the soldier he lifted out, Bien Hoa, 7 March 1966 · U.S. Air Force photo · National Archives 6606405 |
 | 13:13 | 6.4 s | RES | 6:58 | Air Force rescue, Southeast Asia · film released March 1967 · National Archives 111-DD-66-67 |
 | 13:19 | 5.8 s | JOL | 2:59 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
 | 13:25 | 7.0 s | pclose |  | Pitsenbarger and the soldier he lifted out, Bien Hoa, 7 March 1966 · U.S. Air Force photo · National Archives 6606405 |
@@ -160,7 +162,7 @@
 | 14:11 | 3.8 s | JOL | 3:34 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
 | 14:15 | 2.8 s | JOL | 2:35 | Air Force rescue, Southeast Asia · film released April 1967 · National Archives 111-DD-109-67 |
 | 14:18 | 3.4 s | L4 | 6:51 | Arming aircraft, Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
-| 14:21 | 3.4 s | DNG | 1:31 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
+| 14:21 | 3.4 s | DNG | 1:30 | Sentry post near Da Nang, November 1967 · U.S. Navy film · National Archives 428-NPC-39254 |
 | 14:25 | 3.4 s | THA | 1:24 | Air Force rescue helicopter crew, Southeast Asia, 1968 · U.S. Air Force film · National Archives 111-DD-18-68 |
 | 14:28 | 5.0 s | L4 | 4:10 | Arming aircraft, Vietnam · U.S. Air Force film dated August 1965 · National Archives 342-USAF-40111C |
 | 14:33 | 12.0 s | endscreen |  | graphic |

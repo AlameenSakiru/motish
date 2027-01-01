@@ -6,21 +6,21 @@ Every picture is a US government work, as the National Archives record describes
 
 | Key | Film | Date | Maker | National Archives | On screen |
 |---|---|---|---|---|---|
-| ATT | Operation Attleboro, Dau Tieng (crash and casualties left out) | November 1966 | US Air Force | 342-USAF-42030 | 93 s |
+| ATT | Operation Attleboro, Dau Tieng (crash and casualties left out) | November 1966 | US Air Force | 342-USAF-42030 | 87 s |
 | PSY | Air Force leaflet flights, AC-47 | December 1968 | **US Navy** | 428-NPC-41768 | 85 s |
-| RES | Air rescue operations | released March 1967 | US Air Force | 111-DD-66-67 | 74 s |
 | KS | Airstrips and camps (not Kham Duc; captioned so) | early 1968 | **US Marine Corps** | 127-R-5102 | 74 s |
-| JOL | Air rescue operations | released April 1967 | US Air Force | 111-DD-109-67 | 55 s |
-| RUN | Runway construction, Cam Ranh Bay | October 1965 | **US Navy** | 428-NPC-35934 | 52 s |
+| RES | Air rescue operations | released March 1967 | US Air Force | 111-DD-66-67 | 72 s |
+| JOL | Air rescue operations | released April 1967 | US Air Force | 111-DD-109-67 | 58 s |
 | T66 | Tan Son Nhut, morning after the attack (non-graphic stretches only) | December 1966 | US Air Force | 342-USAF-41804A | 52 s |
+| L2 | same, reel 2 | dated August 1965 | US Air Force | 342-USAF-40111C | 48 s |
+| RUN | Runway construction, Cam Ranh Bay | October 1965 | **US Navy** | 428-NPC-35934 | 47 s |
 | L1 | *A Day in the War in Vietnam*, reel 1 | dated August 1965 | US Air Force | 342-USAF-40111C | 45 s |
-| L2 | same, reel 2 | dated August 1965 | US Air Force | 342-USAF-40111C | 44 s |
-| DNG | Sentry dogs near Da Nang | November 1967 | **US Navy** | 428-NPC-39254 | 36 s |
+| DNG | Sentry dogs near Da Nang | November 1967 | **US Navy** | 428-NPC-39254 | 37 s |
 | L4 | same, reel 4 | dated August 1965 | US Air Force | 342-USAF-40111C | 34 s |
 | L5 | same, reel 5 | dated August 1965 | US Air Force | 342-USAF-40111C | 26 s |
 | PAL | Pilot rescue near Khe Sanh | 1 June 1968 | US Air Force | 111-DD-181-68 | 25 s |
 | CCT | *Combat Control Team*, a later film (captioned so) | date uncertain | US Air Force | 330-DIMOC-52762DF | 23 s |
-| THA | Air rescue crew | 1968 | US Air Force | 111-DD-18-68 | 20 s |
+| THA | Air rescue crew | 1968 | US Air Force | 111-DD-18-68 | 19 s |
 
 ## Photographs and documents
 

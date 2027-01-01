@@ -35,7 +35,7 @@ card('romad',[L('ROMAD',190,'Bold',ACC),L('Radio Operator, Maintainer And Driver
 card('delta',[L('Mekong Delta · one operation',56,'SemiBold',GREY),L('6 weeks',140,'Bold',ACC),L('resupplied only by helicopter',60),L('about 4 air strikes a day',60),G,S(CHE)])
 card('seventy',[L('Late 1968',56,'SemiBold',GREY),L('about 70 places',140,'Bold',ACC),L('where the Air Force controlled strikes from',58),L('the field in Southeast Asia',58),G,S(CHE)])
 card('wearisome',[L('“wearisome and sometimes',84,'Bold'),L('especially dangerous”',84,'Bold'),G,S(BOW+', on the early C-123 crews')])
-card('levitow',[L('Airman First Class',52,'SemiBold',GREY),L('John L. Levitow',120,'Bold',ACC),L('Age 23 · about 180 combat missions',58),L('3rd Special Operations Squadron · Spooky 71',48,'Medium'),G,S(AFH)])
+card('levitow',[L('Airman First Class',52,'SemiBold',GREY),L('John L. Levitow',120,'Bold',ACC),L('Age 23 · about 180 combat missions',58),L('3rd Special Operations Squadron · Spooky 71',48,'Medium'),G,S(AFH+' · Ballard (1982)')])
 card('flare',[L('The flare',56,'SemiBold',GREY),L('3 feet long · 27 pounds',92,'Bold'),L('20 seconds after the pin is pulled',66),L('4,000 degrees',130,'Bold',ACC),G,S(AFH)])
 card('rounds',[L('19,000+',190,'Bold',ACC),L('rounds of live ammunition in the cabin',64),G,S(AFH)])
 card('holes',[L('3,500+',190,'Bold',ACC),L('holes in the aircraft',70),L('8 men on board, all alive',58,'Medium'),G,S(AFH)])
@@ -44,7 +44,7 @@ card('mday',[L('12 May 1968',140,'Bold',ACC),L('Mother’s Day',70),L('Kham Duc,
 card('backin',[L('The order',56,'SemiBold',GREY),L('GO BACK IN',170,'Bold',RED),G,S(BOW)])
 card('silence',[L('“stunned radio silence”',110,'Bold',ACC),G,S(BOW)])
 card('three',[L('Major John Gallagher',78,'Bold'),L('Technical Sergeant Mort Freedman',78,'Bold'),L('Sergeant Jim Lundie',78,'Bold'),G,L('11 magazines between them',64,'SemiBold',ACC),G,S(AFH)])
-card('quote',[L('“We figured no one would come back.',72,'Bold'),L('Either be taken prisoner or fight it out.”',72,'Bold'),G,L('Technical Sergeant Mort Freedman',46,'SemiBold',ACC),S(AFH)])
+card('quote',[L('“We figured no one would come back',72,'Bold'),L('and we had two choices.',72,'Bold'),L('Either be taken prisoner or fight it out.”',72,'Bold'),G,L('Technical Sergeant Mort Freedman',46,'SemiBold',ACC),S(AFH)])
 card('pj',[L('Diver',84,'Bold'),L('Medical technician',84,'Bold'),L('Parachutist',84,'Bold'),L('Small arms expert',84,'Bold',ACC),G,S(TIL)])
 card('hackney',[L('Airman First Class',50,'SemiBold',GREY),L('Duane Hackney',130,'Bold',ACC),L('North Vietnam · February 1967',60),G,S(TIL)])
 card('cammy',[L('11 April 1966',140,'Bold',ACC),L('Near Cam My, South Vietnam',66),G,S('Medal of Honor citation')])
@@ -81,7 +81,7 @@ def doc(name,img,box,hl=None):
         im=ImageChops.multiply(im,m)
     im.save(O+name+'.png')
 R=D+'sheets/102043198_0.jpg'
-doc('d_rel1',R,(0,0,2388,1343)); doc('d_rel2',R,(0,1794,2388,3137),[(345,2512,1725,2570)])
+doc('d_rel1',R,(0,0,2388,1343)); doc('d_rel2a',R,(0,1794,2388,3137)); doc('d_rel2b',R,(0,1794,2388,3137),[(345,2512,1725,2570)])
 pg=Image.open(PH+'595521_2.jpg'); print('page',pg.size)
 # --- Kham Duc photograph
 k=Image.open(PH+'595530_0.gif').convert('RGB'); bx=(44,130,460,364)

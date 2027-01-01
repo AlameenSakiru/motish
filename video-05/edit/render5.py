@@ -78,6 +78,7 @@ def render(s):
         vf=f'[0:v]{base}[b];[1:v]format=rgba,fade=t=in:st=0:d=0.4:alpha=1,fade=t=out:st={d-0.4:.2f}:d=0.4:alpha=1[o];[b][o]overlay=0:0:shortest=1'
         fc=True
     elif s['kind']=='map': inp,vf=zoom(V+f'gfx/out/{s["src"]}.png',N,0.035,'stretch')
+    elif s['kind']=='still': inp,vf=zoom(V+f'gfx/out/{s["src"]}.png',N,0,'stretch')
     elif s['kind']=='card': inp,vf=zoom(V+f'gfx/out/{s["src"]}.png',N,0.03,'stretch',fade=True)
     elif s['kind']=='photo': inp,vf=zoom(E4.PHOTOS[s['src']][0],N,0.06,'cover')
     elif s['kind']=='photop':
@@ -91,7 +92,7 @@ def render(s):
         inp=['-loop','1','-framerate','30','-i',V+f'gfx/out/{s["src"]}.png']; vf='scale=1920:1080,setsar=1,fade=t=in:st=0:d=0.5'
     if s.get('cap'):
         cp=OUT+f'cap/{s["id"]}.txt'; open(cp,'w').write(s['cap'])
-        vf+=f",drawtext=fontfile={FONT}:textfile={esc(cp)}:fontsize=24:fontcolor=white@0.85:shadowcolor=black@0.9:shadowx=2:shadowy=2:x=40:y=h-56"
+        vf+=f",drawtext=fontfile={FONT}:textfile={esc(cp)}:fontsize=24:fontcolor=white@0.95:borderw=2:bordercolor=black@0.7:shadowcolor=black@0.6:shadowx=1:shadowy=1:x=40:y=h-56"
     vf+=',format=yuv420p'
     flt=['-filter_complex',vf] if fc else ['-vf',vf]
     run(['ffmpeg','-v','error','-y']+inp+flt+['-frames:v',str(N),'-r',str(FPS),'-c:v','libx264','-crf','19','-preset','medium','-pix_fmt','yuv420p','-an',out+'.tmp.mp4'])

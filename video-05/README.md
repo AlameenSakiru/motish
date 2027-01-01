@@ -5,7 +5,8 @@
 | File | What it is |
 |---|---|
 | `VIDEO5_SCRIPT_SEVEN_JOBS.md` / `Video 5 script - Seven Jobs.docx` | Full script with picture notes, sources and footage links |
-| `Video 5 narration only - for ElevenLabs.docx` | Spoken words only |
+| `Video 5 narration only - for ElevenLabs.docx` | Spoken words only, no titles or tags |
+| `voice/VIDEO5_CLEAN_PART1.txt`, `PART2.txt` | The same words in two pastes, each under the 10,000-character limit |
 | `voice/VIDEO5_NARRATION_ELEVENLABS_V4.txt` | Spoken words with voice tags, in 9 sections |
 | `voice/elevenlabs_pronunciation_flightline.pls` | Pronunciation file, with the new names added |
 | `thumbnail/` | Three options. A is the recommendation |

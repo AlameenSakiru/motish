@@ -1,8 +1,8 @@
 import json,re,difflib,subprocess,numpy as np
 V='/home/user/motish/video-05/voice/'; SR=44100
-raw=subprocess.run(['ffmpeg','-v','error','-i','vo.mp3','-ar',str(SR),'-ac','2','-f','f32le','-'],capture_output=True,check=True).stdout
+raw=subprocess.run(['ffmpeg','-v','error','-i','vo_fixed.wav','-ar',str(SR),'-ac','2','-f','f32le','-'],capture_output=True,check=True).stdout
 a=np.frombuffer(raw,np.float32).reshape(-1,2).copy()
-W=json.load(open('words.json')); n=lambda w:re.sub(r'[^a-z0-9]','',w.lower())
+W=json.load(open('words_fixed.json')); n=lambda w:re.sub(r'[^a-z0-9]','',w.lower())
 P=[p for i in(1,2) for p in open(V+f'VIDEO5_CLEAN_PART{i}.txt').read().split('\n\n') if p.strip()]
 S=[];first=[]
 for p in P:

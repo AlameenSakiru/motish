@@ -29,9 +29,13 @@ Joined the Air Force to Beat the Draft? These 7 Jobs Put You in the War Anyway (
 
 It was the earlier recommendation. On 1 January 2027 the B-52 videos doing well were about aircrews, and nothing we found showed demand for ground crews. The draft angle has shown demand on two channels.
 
+## Status
+
+Live on YouTube (the owner confirmed it in chat on 1 January 2027). Draft 2 was the version sent for upload.
+
 ## Next
 
-1. Watch draft 2 and note any changes by time stamp.
-2. Upload as Private with `UPLOAD.md`, wait for the copyright check, then make it Public.
+1. Check after about 48 hours: impressions, click-through rate, average view duration, and the retention graph.
+2. Tell the video 4 commenters whose stories connect to it (RED HORSE, Long Binh).
 
 Edit files: `edit/edl5.py` (shot list), `edit/gfx5.py` (graphics), `edit/render5.py` (render), `edit/docs5.py` (writes `CREDITS.md`, `SHOT_LIST.md`, `CONTENT_ID_TEST.md`).

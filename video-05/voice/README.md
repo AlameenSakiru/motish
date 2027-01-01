@@ -13,5 +13,5 @@
 
 - The original and the clean file were each transcribed and compared with the script word by word. Apart from the stray line, the only differences are spellings and numerals.
 - Same voice as video 4 by measurement (spectrum match 0.992; median pitch 99 Hz against 105 Hz).
-- Listen for: Kham Duc (9:32, 9:56, 10:22) and Cam My (12:49), where the recognizer hears "My" as "Mai".
+- The user listened to the names (1 January 2027): all fine except Cam My, which is read as "my". That sentence is being recorded again without the name ("...caught in the jungle, and its wounded..."). Show "near Cam My" on screen instead. **`VO5_clean.mp3` still has the old sentence until the new take is dropped in.**
 - `../edit/paras.json` holds the start time of every paragraph in the clean file. `clean_vo.py` is the script used.

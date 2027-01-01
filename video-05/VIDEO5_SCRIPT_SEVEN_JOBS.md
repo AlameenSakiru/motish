@@ -4,7 +4,7 @@
 
 **Channel:** Flight Line Years
 
-**Length:** about 2,352 spoken words. At the narrator's measured pace (about 157 words a minute), that is about 15.0 minutes of voice, and about 16 minutes finished.
+**Length:** about 2,349 spoken words. At the narrator's measured pace (about 157 words a minute), that is about 15.0 minutes of voice, and about 16 minutes finished.
 
 **Why this video:** Video 4 ("the 7 places it sent you") reached 20,844 views within about a day and a half, against 4 to 901 for videos 1 to 3 (checked 1 January 2027). The draft is what brought people in. Near-copies of a winner mostly die, so this video keeps the same viewer and changes the promise: not where you were sent, but what you did there. In the comments, veterans introduce themselves by their job.
 
@@ -223,7 +223,7 @@ He was the only one they found. Less than a month later, he was on the cable aga
 
 And then there is Airman First Class William Pitsenbarger. He was twenty-one.
 
-On the eleventh of April, 1966, an Army company was caught in the jungle near Cam My, and its wounded couldn't be got out. The men down there were infantry. He wasn't there for a pilot. He wasn't there for the Air Force at all. He rode the cable down to them anyway, and started sending the wounded up to the helicopters. Nine men went out that way. Each time, he could have gone with them. Each time, the citation says, he refused, to get one more wounded man out.
+On the eleventh of April, 1966, an Army company was caught in the jungle, and its wounded couldn't be got out. The men down there were infantry. He wasn't there for a pilot. He wasn't there for the Air Force at all. He rode the cable down to them anyway, and started sending the wounded up to the helicopters. Nine men went out that way. Each time, he could have gone with them. Each time, the citation says, he refused, to get one more wounded man out.
 
 > 🎞 Stay on the portrait. No music, no combat sound.
 

@@ -4,13 +4,13 @@
 
 **Channel:** Flight Line Years
 
-**Length:** about 2,318 spoken words. At the narrator's measured pace (about 157 words a minute), that is about 14.8 minutes of voice, and about 16 minutes finished.
+**Length:** about 2,353 spoken words. At the narrator's measured pace (about 157 words a minute), that is about 15.0 minutes of voice, and about 16 minutes finished.
 
 **Why this video:** Video 4 ("the 7 places it sent you") reached 20,844 views within about a day and a half, against 4 to 901 for videos 1 to 3 (checked 1 January 2027). The draft is what brought people in. Near-copies of a winner mostly die, so this video keeps the same viewer and changes the promise: not where you were sent, but what you did there. In the comments, veterans introduce themselves by their job.
 
 **What holds it together:** the seven jobs are ordered by one thing anyone can follow: how far the job took you from the safety of the base. It starts on the flight line and ends on the jungle floor. That means we never have to claim casualty rates by job, because we found no reliable ones.
 
-**Written:** 1 January 2027. Every fact comes from a source in the table at the end, with its strength. No veteran, quote or scene is invented.
+**Written:** 1 January 2027. **Tightened** the same day: number 6 shortened, and the Tet story in number 5 (already told in videos 2 and 4) replaced with one new to the channel. Every fact comes from a source in the table at the end, with its strength. No veteran, quote or scene is invented.
 
 **Rules for this script:**
 - Lines starting with 🎞 are picture notes for the edit. They are not read out.
@@ -77,15 +77,13 @@ The next one sounds even safer. Until you see how they trained for it.
 
 Number six: the engineers. Carpenters, plumbers, electricians, men who drove bulldozers.
 
-In October 1966, the Pentagon released a short film of Air Force engineers in training in Kansas. The class list had what you would expect: water purification, and base construction. It also had first aid, jungle survival and small arms. And the film showed the students crawling across the ground, carrying weapons.
+In October 1966, the Pentagon released a short film of Air Force engineers in training in Kansas. The class list had base construction and water purification, as you would expect. It also had jungle survival and small arms. And the film showed the builders crawling across the ground, carrying weapons.
 
-They were going to a unit called RED HORSE. Its job was heavy repair after bomb damage or disaster, and it went out with its own equipment, for twelve months at a time.
+They were going to a unit called RED HORSE: heavy repair, after bomb damage or disaster, for twelve months at a time.
 
 > 🎞 Schlight photos: tents of the 555th, Cam Ranh Bay, February 1966; matting. Names on screen: "554th · Penny Short · Phan Rang" and "555th · Triple Nickel · Cam Ranh Bay".
 
-The first two squadrons called themselves Penny Short and Triple Nickel. At Cam Ranh Bay, where rain shifted the sand under the metal parking ramp, they were constantly tearing up sections and laying them again, with jets waiting to use it. At Nha Trang, one team finished twenty-two major projects in six months: roads, wells, workshops, and the buildings men slept in.
-
-In 1966, five of these squadrons were in the war. If you could build a house back home, the Air Force had a place for you. It just might come with a rifle.
+At Nha Trang, one team finished twenty-two major projects in six months: roads, wells, workshops, and the buildings men slept in. If you could build a house back home, the Air Force had a place for you. It just might come with a rifle.
 
 For the next job, the rifle was the whole point. And some of the men who got it had held one for just a few hours.
 
@@ -101,15 +99,23 @@ At home, this could mean checking identity cards at a gate. In Vietnam, you were
 
 In 1965 and early 1966, the Air Force sent three to four thousand of them. Its own official history says their training for it came to little more than a few hours on how to work and clean the new M16 rifle. Usually they got it on the way there, in California or the Philippines. In the Philippines there was one more thing: a recorded talk about Southeast Asia. It lasted fifteen minutes.
 
-> 🎞 DOG: night post and dog team. Then T66 bunkers.
+> 🎞 DOG: night post, the wire. Map: Bien Hoa and Buu Long Mountain. Card: "Bien Hoa Air Base · early May 1967". No re-enactment.
 
-A proper course did come later. It was five days long, and ten of its forty hours went on unarmed self-defense.
+Here is what was out in the dark.
 
-Then came Tet. Before dawn on the thirty-first of January, 1968, an assault force blew a gap in the fence at Tan Son Nhut. Fewer than two hundred and fifty security police and soldiers met it. They kept it off the runway. Four of those security policemen were killed, and eleven were wounded.
+One night in early May 1967, three men crawled toward the fence at Bien Hoa. They had taken off everything except a head cover and a small pair of camouflaged briefs. They had one submachine gun, a pistol and a grenade. And before they set out, they had been shown a map of the base, drawn from photographs taken on a mountain nearby.
 
-They were trained to guard a gate, and they fought as infantry.
+They hadn't come to fight. They had come to count the cargo planes on one parking ramp, and to find out what was inside some barrels.
 
-But at least they were still on an Air Force base. At number four, you weren't even living with the Air Force.
+We know all this because one of them lived to tell it. Air Force security police spotted them coming through the fence, and he was captured.
+
+> 🎞 Hold on a dark perimeter. Then card: "12 May 1967". Photo: security police at Bien Hoa (Fox).
+
+That was one team, on one night. The official history thinks others got in and out without being seen. Because on the twelfth of May, Bien Hoa was hit by what it calls a devastating attack.
+
+So that was the job. Look into the dark, and find three men who had trained not to be found. And do it again tomorrow night.
+
+But at least you were still on an Air Force base. At number four, you weren't even living with the Air Force.
 
 ## 5. Number 4: the airman who lived with the Army
 
@@ -269,9 +275,9 @@ Strength: **Good** = official history or document, read directly. Medium = confi
 | 412th Munitions Maintenance Squadron: 200 men, .38 bullets to 3,000-lb bombs, "hottest" items | DoD newsfilm release 280-67 (22 Sep 1967), NARA 102047642 | **Good** |
 | Bien Hoa explosion, May 1965: 8:15 Sunday morning, four loaded B-57s, towing and foam, 28 Americans killed, a hundred injured, time-delay fuze | Schlight, *The War in South Vietnam: The Years of the Offensive*, ch. 3. The book prints "May 15"; the Sunday was 16 May 1965, so the narration says "a Sunday morning in May" | **Good** |
 | RED HORSE training at Forbes AFB, Kansas; course list; crawling with weapons; Penny Short and Triple Nickel; 12-month tours; bases | DoD newsfilm release 233-66 (14 Oct 1966), NARA 102043198 | **Good** |
-| Five RED HORSE squadrons in theater by 1966; constant ramp repairs at Cam Ranh Bay; 22 major projects at Nha Trang, July to December 1966 | Schlight, ch. 7 | **Good** |
-| 3,000 to 4,000 security policemen in 1965 and early 1966; a few hours on the M16; Hamilton AFB or Clark AB; taped 15-minute orientation; later 5-day course with 10 of 40 hours on unarmed defense | Fox, *Air Base Defense in the Republic of Vietnam, 1961–1973* (1979) | **Good** |
-| Tet at Tan Son Nhut: fewer than 250 security police and soldiers; 4 security policemen killed, 11 wounded; kept off the runway | Nalty, *Air War over South Vietnam, 1968–1975*, ch. 1 (read for video 2) | **Good** |
+| 22 major projects at Nha Trang, July to December 1966 | Schlight, ch. 7 | **Good** |
+| 3,000 to 4,000 security policemen in 1965 and early 1966; a few hours on the M16; Hamilton AFB or Clark AB; taped 15-minute orientation | Fox, *Air Base Defense in the Republic of Vietnam, 1961–1973* (1979) | **Good** |
+| Three scouts at Bien Hoa, early May 1967: clothing, weapons, base map from photos taken on Buu Long Mountain, orders to count cargo aircraft and check barrels, spotted by security police at the fence, one captured; other scouting probably led to the "devastating standoff attack of 12 May 1967" | Fox, ch. III, "Ground Reconnaissance". Known from the prisoner's own account, so the detail is his | **Good** |
 | ROMAD: radio operator, maintainer and driver; enlisted; drove the jeep and kept the radios working for a pilot controller | National Museum of the US Air Force, AN/MRC-108 fact sheet (read through search extracts; the site is blocked from here) | Medium |
 | Delta operation: command post and radio jeep lifted in by helicopter, six weeks of helicopter resupply, controllers rotated every six days, about four strikes a day; about 70 locations | Project CHECO, *FAC Operations in Close Air Support Role in SVN* (31 Jan 1969) | **Good** |
 | Air Force ground control team with radio jeep at Dau Tieng, 6 to 9 November 1966 | NARA 342-USAF-42030 shot list | **Good** |
@@ -313,4 +319,4 @@ Direct download: put the last column after `https://catalog.archives.gov/medialz
 - Pitsenbarger: *PITS-en-bar-ger* (hard g). Levitow: *LEV-ih-toe*. Both are our best reading and need a check by ear.
 - Kham Duc: *kahm dook*. Dau Tieng: *dow tee-ENG*. Cam My: *kahm mee*. Long Binh: *long bin*.
 - ROMAD: *ROH-mad*. PJs: *pee-jays*. Lundie: *LUN-dee*.
-- Bien Hoa, Tan Son Nhut, Phan Rang, Cam Ranh, Nha Trang, Da Nang: as in earlier videos.
+- Bien Hoa, Cam Ranh, Nha Trang, Da Nang: as in earlier videos. Buu Long is only on the map, not spoken.
